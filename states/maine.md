@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maine (2027)"
-description: "393 open travel nurse jobs in Maine, at ARMStaffing, Supplemental Health Care, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "393 open travel nurse jobs in Maine, at Supplemental Health Care, ARMStaffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maine (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Texas (2027)"
-description: "3,188 open travel nurse jobs in Texas, at TotalMed, ARMStaffing, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "3,188 open travel nurse jobs in Texas, at TotalMed, Advantis Medical, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Texas (2027)

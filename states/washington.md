@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Washington (2027)"
-description: "1,132 open travel nurse jobs in Washington, at TRS Healthcare, TotalMed, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "1,132 open travel nurse jobs in Washington, at TotalMed, Advantis Medical, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Washington (2027)

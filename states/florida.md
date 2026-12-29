@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Florida (2027)"
-description: "1,884 open travel nurse jobs in Florida, at OneStaff Medical, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,884 open travel nurse jobs in Florida, at OneStaff Medical, Advantis Medical, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Florida (2027)

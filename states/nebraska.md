@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Nebraska (2027)"
-description: "294 open travel nurse jobs in Nebraska, at Prime Time Healthcare, Triage Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "294 open travel nurse jobs in Nebraska, at Triage Staffing, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Nebraska (2027)

@@ -262,7 +262,8 @@ def main():
             band = f" Half of the hourly pay in these postings is between {usd(g['hourly']['p25'])} and {usd(g['hourly']['p75'])}, with {usd(g['hourly']['median'])} in the middle." if g["hourly"] else ""
             near = g.get("areas") or []
             if near:
-                said += ["Every open job by city area, with pay and employers: " + ", ".join(f"[{text(a['name'])}]({link(a['url'])}) ({a['open']:,})" for a in near) + ".", ""]
+                said += [("What travel nurses are paid by city, the middle of the open postings: " if travel else "Every open job by city area, with pay and employers: ")
+                         + ", ".join(f"[{text(a['name'])}]({link(a['url'])}) ({'$' + format(round(a['weekly']), ',') + ' a week' if travel else format(a['open'], ',')})" for a in near) + ".", ""]
             said += [f"**{g['open']:,} open in {s['name']}. Updated {read}.**{band} The {len(g['jobs'])} below are some of them: [all of them, with filters]({link(g['url'])}).", "", *rows(g["jobs"]), ""]
         alert = f"[New {me['what']} in {s['name']} by email, three times a week]({link('/job-alerts?' + me['alert'] + '&state=' + s['code'])})"
         its = [f"[{text(t)}](../cities/{key}.md) ({len(some)})" for (key, t, code), some in cities if code == s["code"]]
@@ -277,6 +278,9 @@ def main():
         around = [(g, a) for g in s["groups"] for a in g.get("areas") or [] if t in a["cities"]]
         rest = " and ".join(f"[all {a['open']:,} {g['label'].lower().removesuffix('s') + ' jobs' if len(s['groups']) > 1 else me['what']} in the {text(a['name'])} area]({link(a['url'])})" for g, a in around) \
             or f"[all of them in {s['name']}, with filters]({link(s['groups'][0]['url'])})"
+        if travel and around:
+            a = around[0][1]
+            rest = f"[all of them in {s['name']}, with filters]({link(s['groups'][0]['url'])}). [What travel nurses are paid in {text(t)}]({link(a['url'])}): ${round(a['weekly']):,} a week in the middle of {a['open']:,} open postings, by specialty and by agency"
         page(f"cities/{key}.md", f"{me['short']} in {t}, {code} (2027)", f"{len(some)} open {me['what']} in {t}, {s['name']}, with the pay each posting states. Updated every day.",
              [f"**{len(some)} open {me['what']} in {text(t)}, {code}, are on this list. Updated {read}.** It holds some of each state's jobs: {rest}.", "", note, "",
               f"[This list in {s['name']}](../states/{s['slug']}.md) · [New ones by email, three times a week]({link('/job-alerts?' + me['alert'] + '&state=' + code)}) · {back}", "", *rows(first(some), place=False)])

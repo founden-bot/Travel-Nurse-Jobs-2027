@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Pennsylvania (2027)"
-description: "1,003 open travel nurse jobs in Pennsylvania, at TotalMed, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,003 open travel nurse jobs in Pennsylvania, at ARMStaffing, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Pennsylvania (2027)

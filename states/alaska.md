@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alaska (2027)"
-description: "273 open travel nurse jobs in Alaska, at Sunbelt Staffing, Soliant Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "273 open travel nurse jobs in Alaska, at Cross Country Healthcare, Soliant Health, Sunbelt Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alaska (2027)

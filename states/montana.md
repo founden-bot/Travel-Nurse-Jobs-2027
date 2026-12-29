@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Montana (2027)"
-description: "315 open travel nurse jobs in Montana, at Triage Staffing, TotalMed, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "315 open travel nurse jobs in Montana, at Triage Staffing, ARMStaffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Montana (2027)

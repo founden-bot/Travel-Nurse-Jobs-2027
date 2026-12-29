@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Tennessee (2027)"
-description: "1,182 open travel nurse jobs in Tennessee, at American Traveler, Advantis Medical, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "1,182 open travel nurse jobs in Tennessee, at Advantis Medical, American Traveler, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Tennessee (2027)

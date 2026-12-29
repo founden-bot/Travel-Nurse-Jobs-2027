@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in South Carolina (2027)"
-description: "762 open travel nurse jobs in South Carolina, at Advantis Medical, Trustaff, American Traveler and others, with the pay each posting states. Updated every day."
+description: "762 open travel nurse jobs in South Carolina, at Trustaff, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in South Carolina (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in South Carolina by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=SC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in South Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=SC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Columbia](../cities/columbia-sc.md) (22), [Charleston](../cities/charleston-sc.md) (9), [Fort Mill](../cities/fort-mill-sc.md) (7), [Rock Hill](../cities/rock-hill-sc.md) (6), [West Columbia](../cities/west-columbia-sc.md) (6), [Greenville](../cities/greenville-sc.md) (5)
 

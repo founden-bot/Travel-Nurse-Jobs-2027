@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Montana (2027)"
-description: "315 open travel nurse jobs in Montana, at Triage Staffing, ARMStaffing, TotalMed and others, with the pay each posting states. Updated every day."
+description: "315 open travel nurse jobs in Montana, at Triage Staffing, TotalMed, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Montana (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Montana by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Billings](../cities/billings-mt.md) (25), [Missoula](../cities/missoula-mt.md) (12), [Bozeman](../cities/bozeman-mt.md) (10), [Helena](../cities/helena-mt.md) (8), [Lewistown](../cities/lewistown-mt.md) (7), [Havre](../cities/havre-mt.md) (6), [Miles City](../cities/miles-city-mt.md) (5)
 

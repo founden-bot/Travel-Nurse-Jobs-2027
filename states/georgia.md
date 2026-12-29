@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Georgia (2027)"
-description: "1,547 open travel nurse jobs in Georgia, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, Sunbelt Staffing and others, with the pay each posting states. Updated every day."
+description: "1,547 open travel nurse jobs in Georgia, at Sunbelt Staffing, Stone Harbor Staffing Group (Tidepoint), Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Georgia (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Georgia by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=GA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Georgia by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=GA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Atlanta](../cities/atlanta-ga.md) (19), [Marietta](../cities/marietta-ga.md) (12), [Statesboro](../cities/statesboro-ga.md) (11), [Albany](../cities/albany-ga.md) (5)
 

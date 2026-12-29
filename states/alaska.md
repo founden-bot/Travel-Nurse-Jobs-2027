@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alaska (2027)"
-description: "273 open travel nurse jobs in Alaska, at Soliant Health, Sunbelt Staffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "273 open travel nurse jobs in Alaska, at Sunbelt Staffing, Soliant Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alaska (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Alaska by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=AK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (33), [Soldotna](../cities/soldotna-ak.md) (7), [Eagle River](../cities/eagle-river-ak.md) (6), [Fairbanks](../cities/fairbanks-ak.md) (6), [Ketchikan](../cities/ketchikan-ak.md) (5), [Kodiak](../cities/kodiak-ak.md) (5)
 

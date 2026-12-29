@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maryland (2027)"
-description: "533 open travel nurse jobs in Maryland, at ARMStaffing, American Traveler, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "533 open travel nurse jobs in Maryland, at ARMStaffing, American Traveler, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maryland (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Maryland by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MD&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MD&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Baltimore](../cities/baltimore-md.md) (28), [Bel Air](../cities/bel-air-md.md) (13), [Crisfield](../cities/crisfield-md.md) (5), [Easton](../cities/easton-md.md) (5), [Glen Burnie](../cities/glen-burnie-md.md) (5), [Randallstown](../cities/randallstown-md.md) (5)
 

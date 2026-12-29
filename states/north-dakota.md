@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in North Dakota by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=ND&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=ND&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Bismarck](../cities/bismarck-nd.md) (16), [Fargo](../cities/fargo-nd.md) (14), [Dickinson](../cities/dickinson-nd.md) (11), [Lakota](../cities/lakota-nd.md) (9), [Larimore](../cities/larimore-nd.md) (6), [Minot](../cities/minot-nd.md) (6), [Valley City](../cities/valley-city-nd.md) (5)
 

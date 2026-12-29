@@ -247,7 +247,7 @@ def main():
                 said += [f"## {g['label'] if not travel else {'nurses': 'RNs and LPNs', 'nurse-practitioners': 'Nurse practitioners'}.get(g['group'], g['label'])}", ""]
             band = f" Half of the hourly pay in these postings is between {usd(g['hourly']['p25'])} and {usd(g['hourly']['p75'])}, with {usd(g['hourly']['median'])} in the middle." if g["hourly"] else ""
             said += [f"**{g['open']:,} open in {s['name']}. Updated {read}.**{band} The {len(g['jobs'])} below are some of them: [all of them, with filters]({link(g['url'])}).", "", *rows(g["jobs"]), ""]
-        alert = f"[New {me['what']} in {s['name']} by email, once a week]({link('/job-alerts?' + me['alert'] + '&state=' + s['code'])})"
+        alert = f"[New {me['what']} in {s['name']} by email, three times a week]({link('/job-alerts?' + me['alert'] + '&state=' + s['code'])})"
         its = [f"[{text(t)}](../cities/{key}.md) ({len(some)})" for (key, t, code), some in cities if code == s["code"]]
         if its:
             said = ["By city: " + ", ".join(its), "", *said]
@@ -258,7 +258,7 @@ def main():
         s = of_code[code]
         page(f"cities/{key}.md", f"{me['short']} in {t}, {code} (2027)", f"{len(some)} open {me['what']} in {t}, {s['name']}, with the pay each posting states. Updated every day.",
              [f"**{len(some)} open {me['what']} in {text(t)}, {code}, are on this list. Updated {read}.** It holds some of each state's jobs: [all of them in {s['name']}, with filters]({link(s['groups'][0]['url'])}).", "", note, "",
-              f"[This list in {s['name']}](../states/{s['slug']}.md) · [New ones by email, once a week]({link('/job-alerts?' + me['alert'] + '&state=' + code)}) · {back}", "", *rows(first(some), place=False)])
+              f"[This list in {s['name']}](../states/{s['slug']}.md) · [New ones by email, three times a week]({link('/job-alerts?' + me['alert'] + '&state=' + code)}) · {back}", "", *rows(first(some), place=False)])
     for (key, name), some in employers:
         page(f"{'agencies' if travel else 'employers'}/{key}.md", f"{name}: {me['what']} (2027)", f"Open {me['what']} at {name}, with the pay each posting states. Updated every day.",
              [f"**{len(some)} open {me['what']} at {text(name)}, from its own job site. Updated {read}.** [{text(name)} on NursingJobs.Now]({link('/employers/' + key)}) has all of its jobs.", "", note, "", back, "", *rows(first(some), employer=False)])
@@ -308,7 +308,7 @@ def main():
     shown = employers[:80]
     readme += [f"## By {boss}", "", ", ".join(f"[{text(name)}]({'agencies' if travel else 'employers'}/{key}.md) ({len(some)})" for (key, name), some in shown), ""]
     readme += ["## Before you apply", ""] + [f"- [{label}]({link(path)})" for label, path in [me["wages"], *me["guides"]]] + [
-        f"- [New jobs by email, once a week]({link('/job-alerts?' + me['alert'])})",
+        f"- [New jobs by email, three times a week]({link('/job-alerts?' + me['alert'])})",
         "- No real employer asks you to pay for a job, or to buy equipment with a check it sends you.", "",
         "## Other lists", "", *[f"- [{LISTS[k]['title'].split(',')[0] if k else other[0]}](https://github.com/{OWNER}/{LISTS[k]['repo'] if k else other[1]})" for k, other in OTHERS if k != kind],
         *([f"- [Travel nurse pay by state and specialty](https://github.com/{OWNER}/Travel-Nurse-Pay-by-State-2027), read every day"] if travel else []), "",

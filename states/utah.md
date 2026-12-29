@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Utah (2027)"
-description: "150 open travel nurse jobs in Utah, at American Traveler, ARMStaffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "150 open travel nurse jobs in Utah, at ARMStaffing, Supplemental Health Care, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Utah (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Utah by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=UT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Utah by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=UT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Salt Lake City](../cities/salt-lake-city-ut.md) (42), [Ogden](../cities/ogden-ut.md) (11), [Payson](../cities/payson-ut.md) (11), [West Jordan](../cities/west-jordan-ut.md) (5)
 

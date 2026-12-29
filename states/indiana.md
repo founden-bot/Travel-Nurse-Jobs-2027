@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Indiana (2027)"
-description: "831 open travel nurse jobs in Indiana, at TotalMed, Advantis Medical, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "831 open travel nurse jobs in Indiana, at Triage Staffing, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Indiana (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Indiana by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=IN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Indiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=IN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Indianapolis](../cities/indianapolis-in.md) (19), [Evansville](../cities/evansville-in.md) (11), [Newburgh](../cities/newburgh-in.md) (10), [Fort Wayne](../cities/fort-wayne-in.md) (7), [Anderson](../cities/anderson-in.md) (5), [Lafayette](../cities/lafayette-in.md) (5), [Lebanon](../cities/lebanon-in.md) (5), [Mishawaka](../cities/mishawaka-in.md) (5)
 

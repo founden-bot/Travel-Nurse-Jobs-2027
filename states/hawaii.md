@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Hawaii by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=HI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=HI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Hilo](../cities/hilo-hi.md) (27), [Wailuku](../cities/wailuku-hi.md) (11), [Waimea](../cities/waimea-hi.md) (11), [Honolulu](../cities/honolulu-hi.md) (10), [Kealakekua](../cities/kealakekua-hi.md) (9), [Kailua](../cities/kailua-hi.md) (6), [Kapaau](../cities/kapaau-hi.md) (5)
 

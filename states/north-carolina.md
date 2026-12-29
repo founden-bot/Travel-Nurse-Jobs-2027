@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in North Carolina (2027)"
-description: "2,070 open travel nurse jobs in North Carolina, at Soliant Health, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "2,070 open travel nurse jobs in North Carolina, at Soliant Health, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in North Carolina (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in North Carolina by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in North Carolina by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Asheville](../cities/asheville-nc.md) (15), [Burlington](../cities/burlington-nc.md) (10), [Hickory](../cities/hickory-nc.md) (6), [Greensboro](../cities/greensboro-nc.md) (5), [Kinston](../cities/kinston-nc.md) (5)
 

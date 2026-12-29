@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Michigan by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Detroit](../cities/detroit-mi.md) (9), [Kalamazoo](../cities/kalamazoo-mi.md) (9), [Marquette](../cities/marquette-mi.md) (8), [Iron Mountain](../cities/iron-mountain-mi.md) (6), [Ishpeming](../cities/ishpeming-mi.md) (5), [Muskegon](../cities/muskegon-mi.md) (5)
 

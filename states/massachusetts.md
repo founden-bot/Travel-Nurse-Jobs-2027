@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Massachusetts (2027)"
-description: "1,194 open travel nurse jobs in Massachusetts, at Advantis Medical, TotalMed, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,194 open travel nurse jobs in Massachusetts, at TotalMed, OneStaff Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Massachusetts (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Massachusetts by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Massachusetts by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Boston](../cities/boston-ma.md) (20), [Worcester](../cities/worcester-ma.md) (10), [Winchester](../cities/winchester-ma.md) (8), [Beverly](../cities/beverly-ma.md) (6), [Burlington](../cities/burlington-ma.md) (5)
 

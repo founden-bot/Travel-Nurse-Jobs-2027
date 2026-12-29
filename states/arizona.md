@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Arizona (2027)"
-description: "1,305 open travel nurse jobs in Arizona, at Advantis Medical, Cross Country Healthcare, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,305 open travel nurse jobs in Arizona, at Cross Country Healthcare, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Arizona (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Arizona by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=AZ&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AZ&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Tucson](../cities/tucson-az.md) (16), [Phoenix](../cities/phoenix-az.md) (10), [Mesa](../cities/mesa-az.md) (8), [Fort Defiance](../cities/fort-defiance-az.md) (7), [Gilbert](../cities/gilbert-az.md) (6), [Prescott](../cities/prescott-az.md) (6), [Sierra Vista](../cities/sierra-vista-az.md) (5)
 

@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Arkansas by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=AR&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Arkansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AR&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Little Rock](../cities/little-rock-ar.md) (19), [Mountain Home](../cities/mountain-home-ar.md) (14), [Bentonville](../cities/bentonville-ar.md) (7), [Hot Springs](../cities/hot-springs-ar.md) (6), [Forrest City](../cities/forrest-city-ar.md) (5), [Pine Bluff](../cities/pine-bluff-ar.md) (5)
 

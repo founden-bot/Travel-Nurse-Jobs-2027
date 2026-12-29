@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Tennessee (2027)"
-description: "1,182 open travel nurse jobs in Tennessee, at Advantis Medical, American Traveler, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "1,182 open travel nurse jobs in Tennessee, at American Traveler, Advantis Medical, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Tennessee (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Tennessee by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=TN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Tennessee by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=TN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Columbia](../cities/columbia-tn.md) (19), [Nashville](../cities/nashville-tn.md) (18), [Jackson](../cities/jackson-tn.md) (10), [Memphis](../cities/memphis-tn.md) (6), [Athens](../cities/athens-tn.md) (5), [Chattanooga](../cities/chattanooga-tn.md) (5)
 

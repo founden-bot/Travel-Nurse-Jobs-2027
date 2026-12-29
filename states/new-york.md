@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New York (2027)"
-description: "1,711 open travel nurse jobs in New York, at TotalMed, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,711 open travel nurse jobs in New York, at ARMStaffing, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New York (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in New York by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in New York by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [New York](../cities/new-york-ny.md) (13), [Rochester](../cities/rochester-ny.md) (12), [Watertown](../cities/watertown-ny.md) (9), [Brooklyn](../cities/brooklyn-ny.md) (7), [Bronx](../cities/bronx-ny.md) (5), [Elmira](../cities/elmira-ny.md) (5)
 

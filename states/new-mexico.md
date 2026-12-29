@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Mexico (2027)"
-description: "513 open travel nurse jobs in New Mexico, at ARMStaffing, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "513 open travel nurse jobs in New Mexico, at TotalMed, ARMStaffing, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Mexico (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in New Mexico by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NM&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NM&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Albuquerque](../cities/albuquerque-nm.md) (24), [Las Cruces](../cities/las-cruces-nm.md) (13), [Roswell](../cities/roswell-nm.md) (13), [Santa Fe](../cities/santa-fe-nm.md) (9), [Deming](../cities/deming-nm.md) (5)
 

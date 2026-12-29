@@ -47,7 +47,7 @@ Only contracts whose posting gives a start day are counted here.
 - [Do you have a tax home?](https://nursingjobs.now/travel-nurse-tax-home-calculator?utm_source=github&utm_medium=travel-jobs-list)
 - [Skills tests agencies ask for, to practice free](https://nursingjobs.now/travel-nurse-skills-tests?utm_source=github&utm_medium=travel-jobs-list)
 - [The nurse license compact, state by state](https://nursingjobs.now/nurse-compact-states?utm_source=github&utm_medium=travel-jobs-list)
-- [New jobs by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&utm_source=github&utm_medium=travel-jobs-list)
+- [New jobs by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&utm_source=github&utm_medium=travel-jobs-list)
 - No real employer asks you to pay for a job, or to buy equipment with a check it sends you.
 
 ## Other lists

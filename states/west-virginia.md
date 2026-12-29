@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in West Virginia (2027)"
-description: "490 open travel nurse jobs in West Virginia, at ARMStaffing, Tact Medical Staffing, White Glove Placement and others, with the pay each posting states. Updated every day."
+description: "490 open travel nurse jobs in West Virginia, at Tact Medical Staffing, ARMStaffing, White Glove Placement and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in West Virginia (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in West Virginia by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=WV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Morgantown](../cities/morgantown-wv.md) (20), [Ranson](../cities/ranson-wv.md) (16), [Charleston](../cities/charleston-wv.md) (10), [Keyser](../cities/keyser-wv.md) (8), [Huntington](../cities/huntington-wv.md) (5), [Martinsburg](../cities/martinsburg-wv.md) (5)
 

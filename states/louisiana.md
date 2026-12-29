@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Louisiana (2027)"
-description: "362 open travel nurse jobs in Louisiana, at Gifted Healthcare, TRS Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "362 open travel nurse jobs in Louisiana, at TRS Healthcare, Gifted Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Louisiana (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Louisiana by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=LA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=LA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Alexandria](../cities/alexandria-la.md) (15), [Opelousas](../cities/opelousas-la.md) (14), [Shreveport](../cities/shreveport-la.md) (12), [Marrero](../cities/marrero-la.md) (8), [DeRidder](../cities/deridder-la.md) (7), [Lake Charles](../cities/lake-charles-la.md) (6)
 

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Illinois (2027)"
-description: "1,403 open travel nurse jobs in Illinois, at Tact Medical Staffing, Advantis Medical, Sunbelt Staffing and others, with the pay each posting states. Updated every day."
+description: "1,403 open travel nurse jobs in Illinois, at Sunbelt Staffing, TotalMed, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Illinois (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Illinois by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=IL&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Illinois by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=IL&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Peoria](../cities/peoria-il.md) (15), [Urbana](../cities/urbana-il.md) (14), [Rockford](../cities/rockford-il.md) (12), [Chicago](../cities/chicago-il.md) (5)
 

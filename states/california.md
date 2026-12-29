@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in California (2027)"
-description: "3,302 open travel nurse jobs in California, at ARMStaffing, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "3,302 open travel nurse jobs in California, at TotalMed, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in California (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in California by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=CA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in California by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=CA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Los Angeles](../cities/los-angeles-ca.md) (12), [Santa Rosa](../cities/santa-rosa-ca.md) (7), [Bakersfield](../cities/bakersfield-ca.md) (5), [Tracy](../cities/tracy-ca.md) (5)
 

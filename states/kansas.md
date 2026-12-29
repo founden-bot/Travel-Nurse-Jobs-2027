@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kansas (2027)"
-description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), Supplemental Health Care, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kansas (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Kansas by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=KS&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=KS&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Wichita](../cities/wichita-ks.md) (25), [Overland Park](../cities/overland-park-ks.md) (17), [Garden City](../cities/garden-city-ks.md) (13), [Olathe](../cities/olathe-ks.md) (5), [Shawnee Mission](../cities/shawnee-mission-ks.md) (5)
 

@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in New Hampshire by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NH&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in New Hampshire by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NH&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Lebanon](../cities/lebanon-nh.md) (34), [Keene](../cities/keene-nh.md) (11), [Claremont](../cities/claremont-nh.md) (10), [Nashua](../cities/nashua-nh.md) (8), [Manchester](../cities/manchester-nh.md) (5)
 

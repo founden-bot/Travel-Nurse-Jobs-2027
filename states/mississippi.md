@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Mississippi by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MS&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Mississippi by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MS&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Natchez](../cities/natchez-ms.md) (23), [Jackson](../cities/jackson-ms.md) (11), [Brandon](../cities/brandon-ms.md) (10), [Hattiesburg](../cities/hattiesburg-ms.md) (10), [Flowood](../cities/flowood-ms.md) (9), [Gulfport](../cities/gulfport-ms.md) (7)
 

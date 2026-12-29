@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Washington (2027)"
-description: "1,132 open travel nurse jobs in Washington, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,132 open travel nurse jobs in Washington, at TRS Healthcare, TotalMed, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Washington (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Washington by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=WA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Seattle](../cities/seattle-wa.md) (15), [Yakima](../cities/yakima-wa.md) (14), [Tacoma](../cities/tacoma-wa.md) (9), [Wenatchee](../cities/wenatchee-wa.md) (7), [Auburn](../cities/auburn-wa.md) (6), [Dayton](../cities/dayton-wa.md) (6), [Spokane](../cities/spokane-wa.md) (6)
 

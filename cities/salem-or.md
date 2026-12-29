@@ -9,7 +9,7 @@ description: "10 open travel nurse jobs in Salem, Oregon, with the pay each post
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[This list in Oregon](../states/oregon.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=OR&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
+[This list in Oregon](../states/oregon.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=OR&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|

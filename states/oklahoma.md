@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Oklahoma by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=OK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=OK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (49), [Tulsa](../cities/tulsa-ok.md) (14), [Lawton](../cities/lawton-ok.md) (8)
 

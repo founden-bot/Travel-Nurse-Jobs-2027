@@ -9,7 +9,7 @@ description: "5 open travel nurse jobs in Athens, Tennessee, with the pay each p
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[This list in Tennessee](../states/tennessee.md) · [New ones by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=TN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
+[This list in Tennessee](../states/tennessee.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=TN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|

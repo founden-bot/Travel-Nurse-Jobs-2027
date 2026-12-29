@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Nevada (2027)"
-description: "168 open travel nurse jobs in Nevada, at ARMStaffing, Triage Staffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "168 open travel nurse jobs in Nevada, at Triage Staffing, ARMStaffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Nevada (2027)
@@ -9,7 +9,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[New travel nurse jobs in Nevada by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+[New travel nurse jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Reno](../cities/reno-nv.md) (41), [Elko](../cities/elko-nv.md) (28), [Las Vegas](../cities/las-vegas-nv.md) (6)
 

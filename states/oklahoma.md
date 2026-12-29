@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oklahoma (2027)"
-description: "664 open travel nurse jobs in Oklahoma, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "664 open travel nurse jobs in Oklahoma, at Advantis Medical, Stone Harbor Staffing Group (Tidepoint), OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oklahoma (2027)

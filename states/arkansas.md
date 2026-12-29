@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Arkansas (2027)"
-description: "222 open travel nurse jobs in Arkansas, at Triage Staffing, Prime Time Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "222 open travel nurse jobs in Arkansas, at Supplemental Health Care, Prime Time Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Arkansas (2027)

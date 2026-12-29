@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in South Carolina (2027)"
-description: "762 open travel nurse jobs in South Carolina, at Advantis Medical, Trustaff, American Traveler and others, with the pay each posting states. Updated every day."
+description: "762 open travel nurse jobs in South Carolina, at Trustaff, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in South Carolina (2027)

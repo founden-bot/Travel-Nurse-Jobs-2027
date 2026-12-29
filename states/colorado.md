@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Colorado (2027)"
-description: "946 open travel nurse jobs in Colorado, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "946 open travel nurse jobs in Colorado, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Colorado (2027)

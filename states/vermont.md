@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Vermont (2027)"
-description: "267 open travel nurse jobs in Vermont, at Prime Time Healthcare, Cross Country Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "267 open travel nurse jobs in Vermont, at Cross Country Healthcare, Prime Time Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Vermont (2027)

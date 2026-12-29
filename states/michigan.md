@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Michigan (2027)"
-description: "722 open travel nurse jobs in Michigan, at ARMStaffing, TotalMed, White Glove Placement and others, with the pay each posting states. Updated every day."
+description: "722 open travel nurse jobs in Michigan, at ARMStaffing, TotalMed, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Michigan (2027)

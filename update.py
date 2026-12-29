@@ -260,6 +260,9 @@ def main():
             if len(s["groups"]) > 1:
                 said += [f"## {g['label'] if not travel else {'nurses': 'RNs and LPNs', 'nurse-practitioners': 'Nurse practitioners'}.get(g['group'], g['label'])}", ""]
             band = f" Half of the hourly pay in these postings is between {usd(g['hourly']['p25'])} and {usd(g['hourly']['p75'])}, with {usd(g['hourly']['median'])} in the middle." if g["hourly"] else ""
+            near = g.get("areas") or []
+            if near:
+                said += ["Every open job by city area, with pay and employers: " + ", ".join(f"[{text(a['name'])}]({link(a['url'])}) ({a['open']:,})" for a in near) + ".", ""]
             said += [f"**{g['open']:,} open in {s['name']}. Updated {read}.**{band} The {len(g['jobs'])} below are some of them: [all of them, with filters]({link(g['url'])}).", "", *rows(g["jobs"]), ""]
         alert = f"[New {me['what']} in {s['name']} by email, three times a week]({link('/job-alerts?' + me['alert'] + '&state=' + s['code'])})"
         its = [f"[{text(t)}](../cities/{key}.md) ({len(some)})" for (key, t, code), some in cities if code == s["code"]]
@@ -270,17 +273,23 @@ def main():
     of_code = {s["code"]: s for s in ordered}
     for (key, t, code), some in cities:
         s = of_code[code]
+        # The city's own page on the site holds every open job of its area; a town without one is sent to its state's.
+        around = [(g, a) for g in s["groups"] for a in g.get("areas") or [] if t in a["cities"]]
+        rest = " and ".join(f"[all {a['open']:,} {g['label'].lower().removesuffix('s') + ' jobs' if len(s['groups']) > 1 else me['what']} in the {text(a['name'])} area]({link(a['url'])})" for g, a in around) \
+            or f"[all of them in {s['name']}, with filters]({link(s['groups'][0]['url'])})"
         page(f"cities/{key}.md", f"{me['short']} in {t}, {code} (2027)", f"{len(some)} open {me['what']} in {t}, {s['name']}, with the pay each posting states. Updated every day.",
-             [f"**{len(some)} open {me['what']} in {text(t)}, {code}, are on this list. Updated {read}.** It holds some of each state's jobs: [all of them in {s['name']}, with filters]({link(s['groups'][0]['url'])}).", "", note, "",
+             [f"**{len(some)} open {me['what']} in {text(t)}, {code}, are on this list. Updated {read}.** It holds some of each state's jobs: {rest}.", "", note, "",
               f"[This list in {s['name']}](../states/{s['slug']}.md) · [New ones by email, three times a week]({link('/job-alerts?' + me['alert'] + '&state=' + code)}) · {back}", "", *rows(first(some), place=False)])
     for (key, name), some in employers:
         page(f"{'agencies' if travel else 'employers'}/{key}.md", f"{name}: {me['what']} (2027)", f"Open {me['what']} at {name}, with the pay each posting states. Updated every day.",
              [f"**{len(some)} open {me['what']} at {text(name)}, from its own job site. Updated {read}.** [{text(name)} on NursingJobs.Now]({link('/employers/' + key)}) has all of its jobs.", "", note, "", back, "", *rows(first(some), employer=False)])
     for (key, name), some in specialties:
         title = f"{'Travel ' if travel else ''}{headed(name)} Jobs (2027)"
+        near = (doc.get("specialty_areas") or {}).get(key) or []
+        near = ["Every open job by city area, with pay and employers: " + ", ".join(f"[{text(a['name'])}]({link(a['url'])}) ({a['open']:,})" for a in near) + ".", ""] if near else []
         page(f"specialties/{key}.md", title, f"{len(some)} open {'travel contracts' if travel else 'jobs'} whose title says {name}, with the place and the pay each posting states. Updated every day.",
              [f"**{len(some)} open jobs whose title names this work, in {across([c for j in some for c in j['states']])}. Updated {read}.**", "", note, "",
-              f"[{capital(name)} pay, state by state]({link('/travel-nurse-pay' if travel else '/salaries/' + key)}) · {back} · [Other specialties](../README.md#by-specialty)", "", *rows(first(some))])
+              f"[{capital(name)} pay, state by state]({link('/travel-nurse-pay' if travel else '/salaries/' + key)}) · {back} · [Other specialties](../README.md#by-specialty)", "", *near, *rows(first(some))])
     month = lambda m: f"{MONTHS[int(m[5:7]) - 1]} {m[:4]}"
     for m, some in starts:
         page(f"starts/{slug(month(m))}.md", f"Travel Nurse Jobs Starting {month(m)}", f"{len(some)} open travel nurse contracts that start in {month(m)}, with weekly pay, weeks and hours. Updated every day.",

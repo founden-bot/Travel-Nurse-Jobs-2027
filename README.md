@@ -58,6 +58,7 @@ Only contracts whose posting gives a start day are counted here.
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)
+- [Paid RN training programs (Periop 101, ICU, ER)](https://github.com/founden-bot/RN-Specialty-Training-Programs-2027)
 - [Paid CNA training](https://github.com/founden-bot/Paid-CNA-Training-by-State-2027)
 - [Remote nursing jobs](https://github.com/founden-bot/Remote-Nursing-Jobs)
 - [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events)

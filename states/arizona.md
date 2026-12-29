@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Arizona (2027)"
-description: "1,305 open travel nurse jobs in Arizona, at Advantis Medical, Cross Country Healthcare, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,305 open travel nurse jobs in Arizona, at Cross Country Healthcare, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Arizona (2027)

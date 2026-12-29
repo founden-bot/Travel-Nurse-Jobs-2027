@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in North Carolina (2027)"
-description: "2,070 open travel nurse jobs in North Carolina, at TotalMed, Advantis Medical, Soliant Health and others, with the pay each posting states. Updated every day."
+description: "2,070 open travel nurse jobs in North Carolina, at Soliant Health, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in North Carolina (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in North Carolina by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Asheville](../cities/asheville-nc.md) (15), [Burlington](../cities/burlington-nc.md) (10), [Hickory](../cities/hickory-nc.md) (6), [Greensboro](../cities/greensboro-nc.md) (5), [Kinston](../cities/kinston-nc.md) (5)
 
 ## RNs and LPNs
 
@@ -42,13 +44,13 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | High Point, NC and 55 more | $1,009-$3,158/wk |  | 13 weeks, nights | Dec 29 |
 | Supplemental Health Care | [Travel Med Surg Registered Nurse - RN - Oxford, NC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-registered-nurse-rn-oxford-nc?utm_source=github&utm_medium=travel-jobs-list) | Oxford, NC | $1,427-$1,532/wk |  | 13 weeks | Dec 29 |
 | Supplemental Health Care | [Travel Med Surg Registered Nurse - RN - Rutherfordton, NC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-registered-nurse-rn-rutherfordton-nc?utm_source=github&utm_medium=travel-jobs-list) | Rutherfordton, NC | $1,652-$2,183/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel LPN LTC — Reidsville, NC — $1352 Est. Wkly - Reidsville, NC](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-reidsville-nc-1352-est-wkly-reidsville-nc?utm_source=github&utm_medium=travel-jobs-list) | Reidsville, NC | $1,353/wk |  | 13 weeks, 36 hours a week, nights | Dec 29 |
-| ARMStaffing | [Travel RN Ambulatory — Greensboro, NC — $2117 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-ambulatory-greensboro-nc-2117-est-wkly-greensboro-nc?utm_source=github&utm_medium=travel-jobs-list) | Greensboro, NC | $2,117/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — Burlington, NC — $2117 Est. Wkly - Burlington, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-burlington-nc-2117-est-wkly-burlington-nc?utm_source=github&utm_medium=travel-jobs-list) | Burlington, NC | $2,117/wk |  | 13 weeks, 36 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg/Tele — Hickory, NC — $1833 Est. Wkly - Hickory, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-hickory-nc-1833-est-wkly-hickory-nc?utm_source=github&utm_medium=travel-jobs-list) | Hickory, NC | $1,834/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN Mother-Baby - Post Partum — Asheville, NC — $1728 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-mother-baby-post-partum-asheville-nc-1728-est-wkly-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | Asheville, NC | $1,729/wk |  | 13 weeks, days | Dec 29 |
-| ARMStaffing | [Travel RN PCU — Hickory, NC — $1925 Est. Wkly - Hickory, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-hickory-nc-1925-est-wkly-hickory-nc?utm_source=github&utm_medium=travel-jobs-list) | Hickory, NC | $1,926/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN PCU — Kinston, NC — $1979 Est. Wkly - Kinston, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-kinston-nc-1979-est-wkly-kinston-nc?utm_source=github&utm_medium=travel-jobs-list) | Kinston, NC | $1,980/wk |  | 13 weeks, 48 hours a week, nights | Dec 29 |
+| ARMStaffing | [Travel LPN LTC - Reidsville, NC - $1352 Est. Wkly - Reidsville, NC](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-reidsville-nc-1352-est-wkly-reidsville-nc?utm_source=github&utm_medium=travel-jobs-list) | Reidsville, NC | $1,353/wk |  | 13 weeks, 36 hours a week, nights | Dec 29 |
+| ARMStaffing | [Travel RN Ambulatory - Greensboro, NC - $2117 Est. Wkly - Greensboro, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-ambulatory-greensboro-nc-2117-est-wkly-greensboro-nc?utm_source=github&utm_medium=travel-jobs-list) | Greensboro, NC | $2,117/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Burlington, NC - $2117 Est. Wkly - Burlington, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-burlington-nc-2117-est-wkly-burlington-nc?utm_source=github&utm_medium=travel-jobs-list) | Burlington, NC | $2,117/wk |  | 13 weeks, 36 hours a week | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg/Tele - Hickory, NC - $1833 Est. Wkly - Hickory, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-hickory-nc-1833-est-wkly-hickory-nc?utm_source=github&utm_medium=travel-jobs-list) | Hickory, NC | $1,834/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN Mother-Baby - Post Partum - Asheville, NC - $1728 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-mother-baby-post-partum-asheville-nc-1728-est-wkly-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | Asheville, NC | $1,729/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN PCU - Hickory, NC - $1925 Est. Wkly - Hickory, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-hickory-nc-1925-est-wkly-hickory-nc?utm_source=github&utm_medium=travel-jobs-list) | Hickory, NC | $1,926/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN PCU - Kinston, NC - $1979 Est. Wkly - Kinston, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-kinston-nc-1979-est-wkly-kinston-nc?utm_source=github&utm_medium=travel-jobs-list) | Kinston, NC | $1,980/wk |  | 13 weeks, 48 hours a week, nights | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-psychiatric?utm_source=github&utm_medium=travel-jobs-list) | Ahoskie, NC and 29 more | $1,378-$2,855/wk |  | 13 weeks | Dec 29 |
 | Advantis Medical | [Mother-Baby/Couplet Care/Post Partum Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/mother-baby-couplet-care-post-partum-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Asheville, NC and 13 more | $1,646-$2,707/wk |  | 13 weeks, nights | Dec 28 |
 | Advantis Medical | [Med Surg Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/med-surg-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Oxford, NC and 258 more | $1,047-$3,170/wk |  | 13 weeks, nights | Dec 28 |

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Minnesota (2027)"
-description: "442 open travel nurse jobs in Minnesota, at TotalMed, TRS Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "442 open travel nurse jobs in Minnesota, at TRS Healthcare, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Minnesota (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Minnesota by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [St. Paul](../cities/st-paul-mn.md) (15), [Pine River](../cities/pine-river-mn.md) (8), [Minneapolis](../cities/minneapolis-mn.md) (6), [Shakopee](../cities/shakopee-mn.md) (5)
 
 ## RNs and LPNs
 

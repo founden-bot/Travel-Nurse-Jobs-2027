@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Rebuilds a public list of nursing jobs, state by state, from the file NursingJobs.Now publishes: README.md, one page per
-state, per employer and per specialty (per start month for travel contracts), and the same rows as data. Standard library only.
+state, per city, per employer and per specialty (per start month for travel contracts), and the same rows as data. Standard
+library only.
 
-    LIST=rn|lpn|cna|travel-jobs python3 update.py
+    LIST=rn|np|lpn|cna|travel-jobs python3 update.py
 
 Which jobs are on it, their order, pay and addresses come from that file (https://nursingjobs.now/nurse-jobs-by-state.json).
 This script only lays them out, and writes nothing when the file looks broken, so the last good list stays.
@@ -25,6 +26,7 @@ FEWEST = 400        # fewer jobs than this is a broken file, not a list
 FEWEST_STATES = 40
 OWN_PAGE = 5        # an employer, a specialty or a start month has its own page from this many jobs
 PAGE_ROWS = 150     # rows of a page that spans the country
+CITIES_SHOWN = 60   # cities the front page names; each state's page names all of its own
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
 LISTS = {
@@ -55,6 +57,19 @@ LISTS = {
             ("Free NCLEX-PN practice test, every answer explained", "/nclex-pn-practice-test"),
             ("Employers that pay for nursing school", "/tuition-reimbursement-and-student-loan-help"),
             ("The nurse license compact, state by state", "/nurse-compact-states"),
+        ],
+    },
+    "np": {
+        "repo": "Nurse-Practitioner-Jobs-2027", "file": "np", "tag": "np-jobs-list",
+        "title": "Nurse Practitioner (NP) Jobs by State, 2027", "what": "nurse practitioner jobs", "short": "Nurse Practitioner Jobs",
+        "intro": "Open nurse practitioner jobs at US hospitals, clinics, primary care and mental health practices, by state and by specialty (family, psychiatric, acute care and more), with the pay each posting states.",
+        "before": "What a nurse practitioner may do without a doctor's agreement differs from state to state, and so does the license: the nurse license compact covers your RN license, never the NP one. Many postings ask for a board certification (FNP, PMHNP, AGACNP) and a DEA registration, so read which.",
+        "alert": "alert=nurse-practitioner%2Frole", "wages": ("What nurse practitioners earn, state by state", "/salaries/nurse-practitioner"),
+        "guides": [
+            ("Fellowships for new nurse practitioners", "/nurse-practitioner-and-pa-fellowships"),
+            ("Travel contract or staff job: what each pays a nurse practitioner", "/travel-or-staff/nurse-practitioners"),
+            ("Sign-on bonuses compared, with what you pay back if you leave", "/sign-on-bonus-comparison"),
+            ("Employers that help pay back student loans", "/tuition-reimbursement-and-student-loan-help"),
         ],
     },
     "cna": {
@@ -88,7 +103,7 @@ LISTS = {
     },
 }
 OTHERS = [
-    ("rn", None), ("travel-jobs", None), ("lpn", None), ("cna", None),
+    ("rn", None), ("np", None), ("travel-jobs", None), ("lpn", None), ("cna", None),
     (None, ("New grad nurse jobs and residencies", "2027-New-Grad-Nurse-Jobs")), (None, ("Nurse externships and student nurse jobs", "Summer-2027-Nurse-Externships")),
     (None, ("Remote nursing jobs", "Remote-Nursing-Jobs")), (None, ("Nurse hiring events and job fairs", "Nurse-Hiring-Events")),
 ]
@@ -98,8 +113,14 @@ def text(value):
     """A title or a name as one plain table cell: no table, link, emphasis or template marks of its own."""
     value = re.sub(r"\s+", " ", str(value or "")).strip()
     value = value.replace("|", "/").replace("[", "(").replace("]", ")").replace("{", "(").replace("}", ")")
-    value = value.replace("<", "").replace(">", "").replace("`", "'")
+    value = value.replace("<", "").replace(">", "").replace("`", "'").replace("\u2014", "-")
     return re.sub(r"([*_~#\\])", r"\\\1", value)
+
+
+def towns(where, code):
+    """The cities of one state a row names: "Houston, TX", "Kansas City and Lee's Summit, MO", "Shelton, Wallingford and 1 more, CT"."""
+    m = re.fullmatch(r"(.+), " + code + r"(?: and \d+ more.*)?", where)
+    return [t for t in re.split(r", | and ", m.group(1)) if t and not re.fullmatch(r"\d+ more", t)] if m else []
 
 
 def slug(name):
@@ -199,18 +220,24 @@ def main():
     order = "Contracts that have already started are left out. The newest come first, with a few from each agency." if travel \
         else "Jobs whose page takes you straight to the application come first, then the newest."
     back = f"[All {me['what']}](../README.md)"
-    employers, specialties, starts = {}, {}, {}
+    employers, specialties, starts, cities = {}, {}, {}, {}
+    for s in ordered:
+        for j in {j["url"]: j for g in s["groups"] for j in g["jobs"]}.values():
+            for t in towns(j["where"], s["code"]):
+                cities.setdefault((f"{slug(t)}-{s['code'].lower()}", t, s["code"]), []).append(j)
     for j in everyone:
         employers.setdefault((j["employer_slug"], j["employer"]), []).append(j)
         if j.get("specialty"):
-            specialties.setdefault((j["specialty"]["slug"], j["specialty"]["name"]), []).append(j)
+            key, name = j["specialty"]["slug"], j["specialty"]["name"]
+            # A short form alone (PMHNP) is said in full, the way half the people write it.
+            specialties.setdefault((key, f"{key.replace('-', ' ')} ({name})" if name.isupper() and len(key) > len(name) + 4 else name), []).append(j)
         start = (j.get("contract") or {}).get("start")
         if start:
             starts.setdefault(start[:7], []).append(j)
     keep = lambda groups: sorted(((k, v) for k, v in groups.items() if len(v) >= OWN_PAGE), key=lambda x: (-len(x[1]), str(x[0])))
-    employers, specialties, starts = keep(employers), keep(specialties), sorted(keep(starts))[:6]
+    employers, specialties, cities, starts = keep(employers), keep(specialties), keep(cities), sorted(keep(starts))[:6]
     first = lambda some: sorted(some, key=lambda j: (not j["apply"], -dt.date.fromisoformat(j["posted"]).toordinal(), j["employer"], j["title"]))[:PAGE_ROWS]
-    hourly = lambda g: f"{usd(g['hourly']['p25'])} to {usd(g['hourly']['p75'])}" if g["hourly"] else ""
+    hourly = lambda g: " to ".join(dict.fromkeys((usd(g["hourly"]["p25"]), usd(g["hourly"]["p75"])))) if g["hourly"] else ""
 
     for s in ordered:
         many, said = sum(g["open"] for g in s["groups"]), []
@@ -221,8 +248,17 @@ def main():
             band = f" Half of the hourly pay in these postings is between {usd(g['hourly']['p25'])} and {usd(g['hourly']['p75'])}, with {usd(g['hourly']['median'])} in the middle." if g["hourly"] else ""
             said += [f"**{g['open']:,} open in {s['name']}. Updated {read}.**{band} The {len(g['jobs'])} below are some of them: [all of them, with filters]({link(g['url'])}).", "", *rows(g["jobs"]), ""]
         alert = f"[New {me['what']} in {s['name']} by email, once a week]({link('/job-alerts?' + me['alert'] + '&state=' + s['code'])})"
+        its = [f"[{text(t)}](../cities/{key}.md) ({len(some)})" for (key, t, code), some in cities if code == s["code"]]
+        if its:
+            said = ["By city: " + ", ".join(its), "", *said]
         page(f"states/{s['slug']}.md", f"{me['short']} in {s['name']} (2027)", f"{many:,} open {me['what']} in {s['name']}, at {names(biggest, 3)}, with the pay each posting states. Updated every day.",
              [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *said])
+    of_code = {s["code"]: s for s in ordered}
+    for (key, t, code), some in cities:
+        s = of_code[code]
+        page(f"cities/{key}.md", f"{me['short']} in {t}, {code} (2027)", f"{len(some)} open {me['what']} in {t}, {s['name']}, with the pay each posting states. Updated every day.",
+             [f"**{len(some)} open {me['what']} in {text(t)}, {code}, are on this list. Updated {read}.** It holds some of each state's jobs: [all of them in {s['name']}, with filters]({link(s['groups'][0]['url'])}).", "", note, "",
+              f"[This list in {s['name']}](../states/{s['slug']}.md) · [New ones by email, once a week]({link('/job-alerts?' + me['alert'] + '&state=' + code)}) · {back}", "", *rows(first(some), place=False)])
     for (key, name), some in employers:
         page(f"{'agencies' if travel else 'employers'}/{key}.md", f"{name}: {me['what']} (2027)", f"Open {me['what']} at {name}, with the pay each posting states. Updated every day.",
              [f"**{len(some)} open {me['what']} at {text(name)}, from its own job site. Updated {read}.** [{text(name)} on NursingJobs.Now]({link('/employers/' + key)}) has all of its jobs.", "", note, "", back, "", *rows(first(some), employer=False)])
@@ -243,7 +279,7 @@ def main():
         f"**{total:,} open {me['what']} in {across([s['code'] for s in ordered])}. Updated {read}.** This list holds {len(everyone):,} of them, {paid:,} with the pay in the posting: open your state for its jobs.", "",
         f"[NursingJobs.Now]({link('/')}) reads the {'agencies' + chr(39) if travel else 'employers' + chr(39)} own job sites every night, and this list follows once a day. A job leaves it when the {boss} takes it down.", "",
         f"> {note}", "", me["before"], "",
-        "Jump to: " + ", ".join(["[by state](#by-state)"] + (["[by specialty](#by-specialty)"] if specialties else []) + (["[by start month](#by-start-month)"] if starts else [])
+        "Jump to: " + ", ".join(["[by state](#by-state)"] + (["[by city](#by-city)"] if cities else []) + (["[by specialty](#by-specialty)"] if specialties else []) + (["[by start month](#by-start-month)"] if starts else [])
                                 + [f"[by {boss}](#by-{boss})", "[jobs](#jobs)"]), "",
         "## By state", "",
     ]
@@ -260,6 +296,10 @@ def main():
             cells = [x for g in doc["groups"] for x in ((f"{of(s, g)['open']:,}", hourly(of(s, g))) if of(s, g) else ("", ""))]
             readme.append(f"| [{s['name']}](states/{s['slug']}.md) | " + " | ".join(cells) + " |")
         readme.append("")
+    if cities:
+        readme += ["## By city", "", ", ".join(f"[{text(t)}, {code}](cities/{key}.md) ({len(some)})" for (key, t, code), some in cities[:CITIES_SHOWN]), ""]
+        if len(cities) > CITIES_SHOWN:
+            readme += [f"{len(cities) - CITIES_SHOWN} more cities have a page: each state's page names its own.", ""]
     if specialties:
         readme += ["## By specialty", "", ", ".join(f"[{capital(name)}](specialties/{key}.md) ({len(some)})" for (key, name), some in specialties), "",
                    "The counts are of the jobs on this list whose title names the work.", ""]
@@ -312,13 +352,13 @@ def main():
         with open(full, "w", encoding="utf-8") as f:
             f.write(body)
     # A page that no longer has enough jobs would show closed jobs as open.
-    for folder in ("states", "employers", "agencies", "starts", "specialties"):
+    for folder in ("states", "cities", "employers", "agencies", "starts", "specialties"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:
                 os.remove(os.path.join(full, name))
     big = max((len(b), p) for p, b in written.items() if p.endswith(".md"))
-    print(f"{len(everyone)} jobs of {total}, {len(ordered)} states, {len(employers)} {boss} pages, {len(specialties)} specialty pages, {len(starts)} start pages, "
+    print(f"{len(everyone)} jobs of {total}, {len(ordered)} states, {len(employers)} {boss} pages, {len(specialties)} specialty pages, {len(cities)} city pages, {len(starts)} start pages, "
           f"{each} jobs a state on the front page of {len(written['README.md'])} characters; longest page {big[1]} {big[0]}")
 
 

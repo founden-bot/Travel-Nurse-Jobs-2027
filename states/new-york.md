@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New York (2027)"
-description: "1,711 open travel nurse jobs in New York, at Advantis Medical, TotalMed, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "1,711 open travel nurse jobs in New York, at TotalMed, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New York (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in New York by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [New York](../cities/new-york-ny.md) (13), [Rochester](../cities/rochester-ny.md) (12), [Watertown](../cities/watertown-ny.md) (9), [Brooklyn](../cities/brooklyn-ny.md) (7), [Bronx](../cities/bronx-ny.md) (5), [Elmira](../cities/elmira-ny.md) (5)
 
 ## RNs and LPNs
 
@@ -48,16 +50,16 @@ Contracts that have already started are left out. The newest come first, with a 
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms?utm_source=github&utm_medium=travel-jobs-list) | Elmira, NY and 124 more |  |  |  | Dec 29 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=travel-jobs-list) | Utica, NY and 95 more |  |  |  | Dec 29 |
 | Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Watertown, NY and 153 more | $1,319-$3,289/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN ER — Bronx, NY — $2519 Est. Wkly - Bronx, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-bronx-ny-2519-est-wkly-bronx-ny?utm_source=github&utm_medium=travel-jobs-list) | Bronx, NY | $2,520/wk |  | 13 weeks, evenings | Dec 29 |
-| ARMStaffing | [Travel RN ICU — Rochester, NY — $2188 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-rochester-ny-2188-est-wkly-rochester-ny?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NY | $2,189/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN LTC — Penn Yan, NY — $1728 Est. Wkly - Penn Yan, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-ltc-penn-yan-ny-1728-est-wkly-penn-yan-ny?utm_source=github&utm_medium=travel-jobs-list) | Penn Yan, NY | $1,729/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Elmira, NY — $2267 Est. Wkly - Elmira, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-elmira-ny-2267-est-wkly-elmira-ny?utm_source=github&utm_medium=travel-jobs-list) | Elmira, NY | $2,268/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Rochester, NY — $2152 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-rochester-ny-2152-est-wkly-rochester-ny?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NY | $2,153/wk |  | 13 weeks, rotating | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Utica, NY — $2249 Est. Wkly - Utica, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-utica-ny-2249-est-wkly-utica-ny?utm_source=github&utm_medium=travel-jobs-list) | Utica, NY | $2,250/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN Oncology — Brooklyn, NY — $2768 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-brooklyn-ny-2768-est-wkly-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,768/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN Oncology — Brooklyn, NY — $2777 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-brooklyn-ny-2777-est-wkly-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,778/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN OR — Bronx, NY — $2841 Est. Wkly - Bronx, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-bronx-ny-2841-est-wkly-bronx-ny?utm_source=github&utm_medium=travel-jobs-list) | Bronx, NY | $2,841/wk |  | 13 weeks, 40 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN OR — Watertown, NY — $2719 Est. Wkly - Watertown, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-watertown-ny-2719-est-wkly-watertown-ny?utm_source=github&utm_medium=travel-jobs-list) | Watertown, NY | $2,719/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN ER - Bronx, NY - $2519 Est. Wkly - Bronx, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-bronx-ny-2519-est-wkly-bronx-ny?utm_source=github&utm_medium=travel-jobs-list) | Bronx, NY | $2,520/wk |  | 13 weeks, evenings | Dec 29 |
+| ARMStaffing | [Travel RN ICU - Rochester, NY - $2188 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-rochester-ny-2188-est-wkly-rochester-ny?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NY | $2,189/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN LTC - Penn Yan, NY - $1728 Est. Wkly - Penn Yan, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-ltc-penn-yan-ny-1728-est-wkly-penn-yan-ny?utm_source=github&utm_medium=travel-jobs-list) | Penn Yan, NY | $1,729/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Elmira, NY - $2267 Est. Wkly - Elmira, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-elmira-ny-2267-est-wkly-elmira-ny?utm_source=github&utm_medium=travel-jobs-list) | Elmira, NY | $2,268/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Rochester, NY - $2152 Est. Wkly - Rochester, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-rochester-ny-2152-est-wkly-rochester-ny?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NY | $2,153/wk |  | 13 weeks, rotating | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Utica, NY - $2249 Est. Wkly - Utica, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-utica-ny-2249-est-wkly-utica-ny?utm_source=github&utm_medium=travel-jobs-list) | Utica, NY | $2,250/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN Oncology - Brooklyn, NY - $2768 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-brooklyn-ny-2768-est-wkly-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,768/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN Oncology - Brooklyn, NY - $2777 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-brooklyn-ny-2777-est-wkly-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,778/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN OR - Bronx, NY - $2841 Est. Wkly - Bronx, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-bronx-ny-2841-est-wkly-bronx-ny?utm_source=github&utm_medium=travel-jobs-list) | Bronx, NY | $2,841/wk |  | 13 weeks, 40 hours a week | Dec 29 |
+| ARMStaffing | [Travel RN OR - Watertown, NY - $2719 Est. Wkly - Watertown, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-watertown-ny-2719-est-wkly-watertown-ny?utm_source=github&utm_medium=travel-jobs-list) | Watertown, NY | $2,719/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Buffalo, NY and 427 more | $1,367-$3,931/wk |  | 8 weeks | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – CVICU - New York, NY](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cvicu-new-york-ny?utm_source=github&utm_medium=travel-jobs-list) | New York, NY | $2,205/wk |  |  | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – CVOR - New York, NY](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cvor-new-york-ny?utm_source=github&utm_medium=travel-jobs-list) | New York, NY | $2,792/wk |  |  | Dec 29 |

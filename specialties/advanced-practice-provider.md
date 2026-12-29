@@ -1,15 +1,15 @@
 ---
-title: "Travel APP Jobs (2027)"
-description: "19 open travel contracts whose title says APP, with the place and the pay each posting states. Updated every day."
+title: "Travel Advanced Practice Provider (APP) Jobs (2027)"
+description: "19 open travel contracts whose title says advanced practice provider (APP), with the place and the pay each posting states. Updated every day."
 ---
 
-# Travel APP Jobs (2027)
+# Travel Advanced Practice Provider (APP) Jobs (2027)
 
 **19 open jobs whose title names this work, in 15 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[APP pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
+[Advanced practice provider (APP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|

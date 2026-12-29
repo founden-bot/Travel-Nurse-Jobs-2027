@@ -11,6 +11,8 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Arizona by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=AZ&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Tucson](../cities/tucson-az.md) (16), [Phoenix](../cities/phoenix-az.md) (10), [Mesa](../cities/mesa-az.md) (8), [Fort Defiance](../cities/fort-defiance-az.md) (7), [Gilbert](../cities/gilbert-az.md) (6), [Prescott](../cities/prescott-az.md) (6), [Sierra Vista](../cities/sierra-vista-az.md) (5)
+
 ## RNs and LPNs
 
 **1,302 open in Arizona. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/arizona?utm_source=github&utm_medium=travel-jobs-list).
@@ -48,7 +50,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Phoenix, AZ and 153 more | $1,319-$3,289/wk |  | 13 weeks | Dec 29 |
 | Nomad Health | [Travel Nurse - Step-Down $2,131/wk - San Tan Valley, AZ](https://nursingjobs.now/jobs/nomad-health/travel-nurse-step-down-2-131-wk-san-tan-valley-az?utm_source=github&utm_medium=travel-jobs-list) | San Tan Valley, AZ | $2,131/wk |  |  | Dec 29 |
 | Supplemental Health Care | [Travel Registered Nurse – Progressive/step-down/transitional Care Unit - Mesa, AZ](https://nursingjobs.now/jobs/supplemental-healthcare/travel-registered-nurse-progressive-step-down-transitional-care-unit-mesa-az?utm_source=github&utm_medium=travel-jobs-list) | Mesa, AZ | $2,016-$2,456/wk |  | 13 weeks, 36 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN Behavioral Health — Fort Defiance, AZ — $2393 Est. Wkly - Fort Defiance, AZ](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-fort-defiance-az-2393-est-wkly-fort-defiance-az?utm_source=github&utm_medium=travel-jobs-list) | Fort Defiance, AZ | $2,394/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN Behavioral Health - Fort Defiance, AZ - $2393 Est. Wkly - Fort Defiance, AZ](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-fort-defiance-az-2393-est-wkly-fort-defiance-az?utm_source=github&utm_medium=travel-jobs-list) | Fort Defiance, AZ | $2,394/wk |  | 13 weeks, nights | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Glendale, AZ and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - PCU - 3A](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-pcu-3a?utm_source=github&utm_medium=travel-jobs-list) | Phoenix, AZ | $2,150-$2,400/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - PCU - 3D](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-pcu-3d?utm_source=github&utm_medium=travel-jobs-list) | Phoenix, AZ | $2,150-$2,400/wk |  | 13 weeks | Dec 29 |

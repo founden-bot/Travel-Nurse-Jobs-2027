@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Mexico (2027)"
-description: "513 open travel nurse jobs in New Mexico, at TotalMed, ARMStaffing, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "513 open travel nurse jobs in New Mexico, at ARMStaffing, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Mexico (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in New Mexico by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NM&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Albuquerque](../cities/albuquerque-nm.md) (24), [Las Cruces](../cities/las-cruces-nm.md) (13), [Roswell](../cities/roswell-nm.md) (13), [Santa Fe](../cities/santa-fe-nm.md) (9), [Deming](../cities/deming-nm.md) (5)
 
 ## RNs and LPNs
 
@@ -35,9 +37,9 @@ Contracts that have already started are left out. The newest come first, with a 
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms?utm_source=github&utm_medium=travel-jobs-list) | Los Alamos, NM and 124 more |  |  |  | Dec 29 |
 | Supplemental Health Care | [Travel Med Surg LPN - LVN - Roswell, NM](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-lpn-lvn-roswell-nm?utm_source=github&utm_medium=travel-jobs-list) | Roswell, NM | $1,274-$1,393/wk |  | 13 weeks | Dec 29 |
 | Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Santa Fe, NM and 153 more | $1,319-$3,289/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Las Cruces, NM — $1833 Est. Wkly - Las Cruces, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-las-cruces-nm-1833-est-wkly-las-cruces-nm?utm_source=github&utm_medium=travel-jobs-list) | Las Cruces, NM | $1,834/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Roswell, NM — $1943 Est. Wkly - Roswell, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-roswell-nm-1943-est-wkly-roswell-nm?utm_source=github&utm_medium=travel-jobs-list) | Roswell, NM | $1,944/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN OR — Santa Fe, NM — $2562 Est. Wkly - Santa Fe, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-santa-fe-nm-2562-est-wkly-santa-fe-nm?utm_source=github&utm_medium=travel-jobs-list) | Santa Fe, NM | $2,563/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Las Cruces, NM - $1833 Est. Wkly - Las Cruces, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-las-cruces-nm-1833-est-wkly-las-cruces-nm?utm_source=github&utm_medium=travel-jobs-list) | Las Cruces, NM | $1,834/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Roswell, NM - $1943 Est. Wkly - Roswell, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-roswell-nm-1943-est-wkly-roswell-nm?utm_source=github&utm_medium=travel-jobs-list) | Roswell, NM | $1,944/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN OR - Santa Fe, NM - $2562 Est. Wkly - Santa Fe, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-santa-fe-nm-2562-est-wkly-santa-fe-nm?utm_source=github&utm_medium=travel-jobs-list) | Santa Fe, NM | $2,563/wk |  | 13 weeks | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – Cardiac Cath Lab/EP - Albuquerque, NM](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cardiac-cath-lab-ep-albuquerque-nm?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM | $2,720/wk |  |  | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – IMC/PCU/Stepdown - Albuquerque, NM](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-imc-pcu-stepdown-albuquerque-nm?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM | $1,854-$2,709/wk |  |  | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – Medical Surgical - Albuquerque, NM](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-medical-surgical-albuquerque-nm?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM | $2,611/wk |  |  | Dec 29 |
@@ -81,12 +83,12 @@ Contracts that have already started are left out. The newest come first, with a 
 | Prime Time Healthcare | [Travel RN Med Surg - Albuquerque, NM](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-albuquerque-nm?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM | $1,822-$2,037/wk |  |  | Dec 27 |
 | Prime Time Healthcare | [Travel RN Step Down/PCU/IMC - Farmington, NM](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-step-down-pcu-imc-farmington-nm?utm_source=github&utm_medium=travel-jobs-list) | Farmington, NM | $2,164-$2,419/wk |  |  | Dec 27 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | Las Cruces, NM and 16 more | $1,764-$2,806/wk |  |  | Dec 27 |
-| ARMStaffing | [Travel RN ER — Alamogordo, NM — $2159 Est. Wkly - Alamogordo, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-alamogordo-nm-2159-est-wkly-alamogordo-nm?utm_source=github&utm_medium=travel-jobs-list) | Alamogordo, NM | $2,160/wk |  | 13 weeks | Dec 27 |
-| ARMStaffing | [Travel RN ER — Carlsbad, NM — $2071 Est. Wkly - Carlsbad, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-carlsbad-nm-2071-est-wkly-carlsbad-nm?utm_source=github&utm_medium=travel-jobs-list) | Carlsbad, NM | $2,072/wk |  | 13 weeks | Dec 27 |
-| ARMStaffing | [Travel RN ER — Farmington, NM — $2069 Est. Wkly - Farmington, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-farmington-nm-2069-est-wkly-farmington-nm?utm_source=github&utm_medium=travel-jobs-list) | Farmington, NM | $2,070/wk |  | 13 weeks | Dec 27 |
-| ARMStaffing | [Travel RN ER — Las Cruces, NM — $1943 Est. Wkly - Las Cruces, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-las-cruces-nm-1943-est-wkly-las-cruces-nm?utm_source=github&utm_medium=travel-jobs-list) | Las Cruces, NM | $1,944/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN ICU — Carlsbad, NM — $1945 Est. Wkly - Carlsbad, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-carlsbad-nm-1945-est-wkly-carlsbad-nm?utm_source=github&utm_medium=travel-jobs-list) | Carlsbad, NM | $1,946/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN L&D — Silver City, NM — $2591 Est. Wkly - Silver City, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-silver-city-nm-2591-est-wkly-silver-city-nm?utm_source=github&utm_medium=travel-jobs-list) | Silver City, NM | $2,592/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN ER - Alamogordo, NM - $2159 Est. Wkly - Alamogordo, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-alamogordo-nm-2159-est-wkly-alamogordo-nm?utm_source=github&utm_medium=travel-jobs-list) | Alamogordo, NM | $2,160/wk |  | 13 weeks | Dec 27 |
+| ARMStaffing | [Travel RN ER - Carlsbad, NM - $2071 Est. Wkly - Carlsbad, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-carlsbad-nm-2071-est-wkly-carlsbad-nm?utm_source=github&utm_medium=travel-jobs-list) | Carlsbad, NM | $2,072/wk |  | 13 weeks | Dec 27 |
+| ARMStaffing | [Travel RN ER - Farmington, NM - $2069 Est. Wkly - Farmington, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-farmington-nm-2069-est-wkly-farmington-nm?utm_source=github&utm_medium=travel-jobs-list) | Farmington, NM | $2,070/wk |  | 13 weeks | Dec 27 |
+| ARMStaffing | [Travel RN ER - Las Cruces, NM - $1943 Est. Wkly - Las Cruces, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-las-cruces-nm-1943-est-wkly-las-cruces-nm?utm_source=github&utm_medium=travel-jobs-list) | Las Cruces, NM | $1,944/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN ICU - Carlsbad, NM - $1945 Est. Wkly - Carlsbad, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-carlsbad-nm-1945-est-wkly-carlsbad-nm?utm_source=github&utm_medium=travel-jobs-list) | Carlsbad, NM | $1,946/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN L&D - Silver City, NM - $2591 Est. Wkly - Silver City, NM](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-silver-city-nm-2591-est-wkly-silver-city-nm?utm_source=github&utm_medium=travel-jobs-list) | Silver City, NM | $2,592/wk |  | 13 weeks, nights | Dec 27 |
 | Triage Staffing | [Travel Registered Nurse ER RN - Albuquerque, NM](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-er-rn-albuquerque-nm?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM | $1,878-$2,634/wk |  | 13 weeks | Dec 27 |
 | Advantis Medical | [Clinic Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/clinic-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM and 22 more | $1,027-$2,664/wk |  | 13 weeks, days | Dec 26 |
 | Trustaff | [Travel Emergency Room RN - Rio Rancho, NM](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-rio-rancho-nm?utm_source=github&utm_medium=travel-jobs-list) | Rio Rancho, NM | $2,517/wk |  | 13 weeks, 48 hours a week, days | Dec 26 |

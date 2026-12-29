@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alaska (2027)"
-description: "273 open travel nurse jobs in Alaska, at Sunbelt Staffing, Soliant Health, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "273 open travel nurse jobs in Alaska, at Soliant Health, Sunbelt Staffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alaska (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Alaska by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=AK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Anchorage](../cities/anchorage-ak.md) (33), [Soldotna](../cities/soldotna-ak.md) (7), [Eagle River](../cities/eagle-river-ak.md) (6), [Fairbanks](../cities/fairbanks-ak.md) (6), [Ketchikan](../cities/ketchikan-ak.md) (5), [Kodiak](../cities/kodiak-ak.md) (5)
 
 **273 open in Alaska. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/alaska?utm_source=github&utm_medium=travel-jobs-list).
 
@@ -34,8 +36,8 @@ Contracts that have already started are left out. The newest come first, with a 
 | Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=travel-jobs-list) | Fairbanks, AK and 34 more | $957-$2,677/wk |  | 16 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - NICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | Fairbanks, AK and 39 more | $1,605-$3,573/wk |  | 13 weeks | Dec 28 |
 | Ventura MedStaff | [Travel Registered Nurse - L&D - Anchorage, AK](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-l-d-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,332-$2,338/wk |  |  | Dec 27 |
-| ARMStaffing | [Travel RN ER — Kodiak, AK — $2540 Est. Wkly - Kodiak, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-kodiak-ak-2540-est-wkly-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,541/wk |  | 13 weeks, 36 hours a week | Dec 26 |
-| ARMStaffing | [Travel RN OR — Kodiak, AK — $2920 Est. Wkly - Kodiak, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-kodiak-ak-2920-est-wkly-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,920/wk |  | 13 weeks | Dec 26 |
+| ARMStaffing | [Travel RN ER - Kodiak, AK - $2540 Est. Wkly - Kodiak, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-kodiak-ak-2540-est-wkly-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,541/wk |  | 13 weeks, 36 hours a week | Dec 26 |
+| ARMStaffing | [Travel RN OR - Kodiak, AK - $2920 Est. Wkly - Kodiak, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-kodiak-ak-2920-est-wkly-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,920/wk |  | 13 weeks | Dec 26 |
 | Trustaff | [Travel PICU RN - Anchorage, AK](https://nursingjobs.now/jobs/trustaff/travel-picu-rn-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,902-$3,902/wk |  | 13 weeks, 36 hours a week, days | Dec 25 |
 | Trustaff | [Travel Operating Room RN - Kodiak, AK](https://nursingjobs.now/jobs/trustaff/travel-operating-room-rn-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,834/wk |  | 13 weeks, 40 hours a week, days | Dec 25 |
 | Prime Time Healthcare | [Travel RN Case Manager - Juneau, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-case-manager-juneau-ak?utm_source=github&utm_medium=travel-jobs-list) | Juneau, AK | $3,136-$3,484/wk |  |  | Dec 25 |
@@ -45,7 +47,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Prime Time Healthcare | [Travel RN Psych - Juneau, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-psych-juneau-ak?utm_source=github&utm_medium=travel-jobs-list) | Juneau, AK | $2,392-$2,673/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Anchorage, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,471-$2,928/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN Wound Care - Soldotna, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-wound-care-soldotna-ak?utm_source=github&utm_medium=travel-jobs-list) | Soldotna, AK | $2,210-$2,470/wk |  |  | Dec 25 |
-| ARMStaffing | [Travel RN Case Management — Anchorage, AK — $2915 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-case-management-anchorage-ak-2915-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,915/wk |  | 13 weeks, 40 hours a week | Dec 25 |
+| ARMStaffing | [Travel RN Case Management - Anchorage, AK - $2915 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-case-management-anchorage-ak-2915-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,915/wk |  | 13 weeks, 40 hours a week | Dec 25 |
 | Triage Staffing | [Travel Case Management Case Manager RN - Anchorage, AK](https://nursingjobs.now/jobs/triage-staffing/travel-case-management-case-manager-rn-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,329-$2,702/wk |  | 13 weeks | Dec 25 |
 | Triage Staffing | [Travel Registered Nurse ER RN - Kodiak, AK](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-er-rn-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,599/wk |  | 13 weeks | Dec 25 |
 | Triage Staffing | [Travel Registered Nurse OR RN - Kodiak, AK](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-or-rn-kodiak-ak?utm_source=github&utm_medium=travel-jobs-list) | Kodiak, AK | $2,670/wk |  | 13 weeks | Dec 25 |
@@ -78,8 +80,8 @@ Contracts that have already started are left out. The newest come first, with a 
 | Prime Time Healthcare | [Travel RN L&D - Anchorage, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,164-$2,689/wk |  |  | Dec 24 |
 | TotalMed | [Travel LPN - Behavioral Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-behavioral-health?utm_source=github&utm_medium=travel-jobs-list) | Soldotna, AK and 1 more |  |  |  | Dec 24 |
 | TotalMed | [Travel RN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-rn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Bethel, AK and 12 more | $2,430-$3,282/wk |  |  | Dec 24 |
-| ARMStaffing | [Travel RN Cardiac Cath Lab — Anchorage, AK — $3222 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-anchorage-ak-3222-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $3,222/wk |  | 13 weeks, 40 hours a week, days | Dec 24 |
-| ARMStaffing | [Travel RN Wound Care — Anchorage, AK — $2784 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-wound-care-anchorage-ak-2784-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,785/wk |  | 13 weeks, 40 hours a week, days | Dec 24 |
+| ARMStaffing | [Travel RN Cardiac Cath Lab - Anchorage, AK - $3222 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-anchorage-ak-3222-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $3,222/wk |  | 13 weeks, 40 hours a week, days | Dec 24 |
+| ARMStaffing | [Travel RN Wound Care - Anchorage, AK - $2784 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-wound-care-anchorage-ak-2784-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,785/wk |  | 13 weeks, 40 hours a week, days | Dec 24 |
 | Triage Staffing | [Travel Registered Nurse Cath Lab RN - Anchorage, AK](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-cath-lab-rn-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,943-$3,287/wk |  | 13 weeks | Dec 24 |
 | Trustaff | [Travel Cath Lab RN - Anchorage, AK](https://nursingjobs.now/jobs/trustaff/travel-cath-lab-rn-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $3,087-$3,238/wk |  | 13 weeks, 40 hours a week, days | Dec 23 |
 | Cross Country Healthcare | [Travel Registered Nurse - Cardiac Cath Lab - Anchorage, AK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-cardiac-cath-lab-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,993-$3,396/wk | Jan 25 | 13 weeks, 40 hours a week, days | Dec 23 |

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Connecticut (2027)"
-description: "498 open travel nurse jobs in Connecticut, at TotalMed, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "498 open travel nurse jobs in Connecticut, at Advantis Medical, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Connecticut (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Connecticut by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=CT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [New Haven](../cities/new-haven-ct.md) (38), [Farmington](../cities/farmington-ct.md) (12), [Bridgeport](../cities/bridgeport-ct.md) (5), [Manchester](../cities/manchester-ct.md) (5), [Willimantic](../cities/willimantic-ct.md) (5)
 
 ## RNs and LPNs
 

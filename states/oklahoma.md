@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oklahoma (2027)"
-description: "664 open travel nurse jobs in Oklahoma, at Advantis Medical, Stone Harbor Staffing Group (Tidepoint), OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "664 open travel nurse jobs in Oklahoma, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oklahoma (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Oklahoma by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=OK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (49), [Tulsa](../cities/tulsa-ok.md) (14), [Lawton](../cities/lawton-ok.md) (8)
 
 ## RNs and LPNs
 
@@ -33,7 +35,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [Inpatient Rehab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/inpatient-rehab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK and 46 more | $1,033-$2,767/wk |  | 8 weeks, days | Dec 29 |
 | Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK and 55 more | $1,009-$3,158/wk |  | 13 weeks, nights | Dec 29 |
 | Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK and 153 more | $1,319-$3,289/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Lawton, OK — $1961 Est. Wkly - Lawton, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-lawton-ok-1961-est-wkly-lawton-ok?utm_source=github&utm_medium=travel-jobs-list) | Lawton, OK | $1,962/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Lawton, OK - $1961 Est. Wkly - Lawton, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-lawton-ok-1961-est-wkly-lawton-ok?utm_source=github&utm_medium=travel-jobs-list) | Lawton, OK | $1,962/wk |  | 13 weeks, nights | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – CVICU - Tulsa, OK](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cvicu-tulsa-ok?utm_source=github&utm_medium=travel-jobs-list) | Tulsa, OK | $2,424/wk |  |  | Dec 29 |
 | Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Oklahoma City, OK](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,412/wk |  | 13 weeks | Dec 29 |
@@ -62,7 +64,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Supplemental Health Care | [Travel Operating Room Registered Nurse - Tulsa, OK](https://nursingjobs.now/jobs/supplemental-healthcare/travel-operating-room-registered-nurse-tulsa-ok?utm_source=github&utm_medium=travel-jobs-list) | Tulsa, OK | $2,068-$2,245/wk |  | 13 weeks | Dec 28 |
 | Gifted Healthcare | [Travel IMC Registered Nurse (RN) job in Oklahoma City, OK - Oklahoma City, OK](https://nursingjobs.now/jobs/gifted-healthcare/travel-imc-registered-nurse-rn-job-in-oklahoma-city-ok-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK |  |  |  | Dec 28 |
 | Gifted Healthcare | [Travel IMC Registered Nurse (RN) job in Enid, OK - Enid, OK](https://nursingjobs.now/jobs/gifted-healthcare/travel-imc-registered-nurse-rn-job-in-enid-ok-enid-ok?utm_source=github&utm_medium=travel-jobs-list) | Enid, OK |  |  |  | Dec 28 |
-| ARMStaffing | [Travel RN ICU — Tulsa, OK — $2303 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tulsa-ok-2303-est-wkly-tulsa-ok?utm_source=github&utm_medium=travel-jobs-list) | Tulsa, OK | $2,304/wk |  |  | Dec 28 |
+| ARMStaffing | [Travel RN ICU - Tulsa, OK - $2303 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tulsa-ok-2303-est-wkly-tulsa-ok?utm_source=github&utm_medium=travel-jobs-list) | Tulsa, OK | $2,304/wk |  |  | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Cardiovascular ICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cardiovascular-icu?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $2,190-$2,560/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | Edmond, OK and 71 more | $1,692-$4,252/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ICU - Pediatrics](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-icu-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $3,230-$3,480/wk |  | 13 weeks | Dec 28 |
@@ -75,7 +77,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Triage Staffing | [Travel Registered Nurse PICU RN - Oklahoma City, OK](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-picu-rn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $3,301/wk |  | 13 weeks | Dec 28 |
 | Triage Staffing | [Travel Registered Nurse Stepdown/PCU RN - Oklahoma City, OK](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-stepdown-pcu-rn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $2,054-$2,953/wk |  | 13 weeks | Dec 28 |
 | Prime Time Healthcare | [Travel RN PEDS - Oklahoma City, OK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-peds-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $2,164-$2,419/wk |  |  | Dec 27 |
-| ARMStaffing | [Travel RN ICU — Tulsa, OK — $2141 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tulsa-ok-2141-est-wkly-tulsa-ok?utm_source=github&utm_medium=travel-jobs-list) | Tulsa, OK | $2,142/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN ICU - Tulsa, OK - $2141 Est. Wkly - Tulsa, OK](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-tulsa-ok-2141-est-wkly-tulsa-ok?utm_source=github&utm_medium=travel-jobs-list) | Tulsa, OK | $2,142/wk |  | 13 weeks, nights | Dec 27 |
 | Saint Francis Health System | [Registered Nurse (Internal Traveler), RN - ICU](https://nursingjobs.now/jobs/saint-francis-health-system/registered-nurse-internal-traveler-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | Muskogee, OK | $65.00/hr |  |  | Dec 27 |
 | Triage Staffing | [Travel Registered Nurse Peds RN - Oklahoma City, OK](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-peds-rn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $2,287-$2,458/wk |  | 13 weeks | Dec 27 |
 | Ventura MedStaff | [Travel Registered Nurse - L&D - Oklahoma City, OK](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-l-d-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $2,367/wk |  |  | Dec 27 |

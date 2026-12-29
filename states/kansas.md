@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kansas (2027)"
-description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), Triage Staffing, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kansas (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Kansas by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=KS&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Wichita](../cities/wichita-ks.md) (25), [Overland Park](../cities/overland-park-ks.md) (17), [Garden City](../cities/garden-city-ks.md) (13), [Olathe](../cities/olathe-ks.md) (5), [Shawnee Mission](../cities/shawnee-mission-ks.md) (5)
 
 ## RNs and LPNs
 
@@ -24,7 +26,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 145 more | $2,418-$3,788/wk |  |  | Dec 29 |
 | TotalMed | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/totalmed/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Garden City, KS and 161 more | $2,409-$4,385/wk |  |  | Dec 29 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Overland Park, KS and 128 more | $1,618-$3,149/wk |  | 26 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN TELE — Shawnee Mission, KS — $2071 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-shawnee-mission-ks-2071-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $2,072/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN TELE - Shawnee Mission, KS - $2071 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-shawnee-mission-ks-2071-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $2,072/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 427 more | $1,367-$3,931/wk |  | 8 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |
 | Advantis Medical | [Oncology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/oncology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 45 more | $1,156-$3,399/wk |  | 13 weeks, nights | Dec 28 |
@@ -57,11 +59,11 @@ Contracts that have already started are left out. The newest come first, with a 
 | Ventura MedStaff | [Travel Registered Nurse - NICU - Wichita, KS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-nicu-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $1,933-$2,041/wk |  |  | Dec 28 |
 | Supplemental Health Care | [Travel LTAC RN - Registered Nurse - Wichita, KS](https://nursingjobs.now/jobs/supplemental-healthcare/travel-ltac-rn-registered-nurse-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $1,793-$1,962/wk |  | 13 weeks | Dec 27 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 16 more | $1,764-$2,806/wk |  |  | Dec 27 |
-| ARMStaffing | [Travel RN ER — Shawnee Mission, KS — $1812 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-shawnee-mission-ks-1812-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $1,813/wk |  | 13 weeks, mids | Dec 27 |
-| ARMStaffing | [Travel RN ICU — Kansas City, KS — $2209 Est. Wkly - Kansas City, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-kansas-city-ks-2209-est-wkly-kansas-city-ks?utm_source=github&utm_medium=travel-jobs-list) | Kansas City, KS | $2,210/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN L&D — Shawnee Mission, KS — $1952 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-shawnee-mission-ks-1952-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $1,953/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN PACU — Wichita, KS — $1943 Est. Wkly - Wichita, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-pacu-wichita-ks-1943-est-wkly-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $1,944/wk |  | 13 weeks, days | Dec 27 |
-| ARMStaffing | [Travel RN Pediatric — Shawnee Mission, KS — $1812 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-pediatric-shawnee-mission-ks-1812-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $1,813/wk |  | 13 weeks, 36 hours a week | Dec 27 |
+| ARMStaffing | [Travel RN ER - Shawnee Mission, KS - $1812 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-shawnee-mission-ks-1812-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $1,813/wk |  | 13 weeks, mids | Dec 27 |
+| ARMStaffing | [Travel RN ICU - Kansas City, KS - $2209 Est. Wkly - Kansas City, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-kansas-city-ks-2209-est-wkly-kansas-city-ks?utm_source=github&utm_medium=travel-jobs-list) | Kansas City, KS | $2,210/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN L&D - Shawnee Mission, KS - $1952 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-l-d-shawnee-mission-ks-1952-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $1,953/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN PACU - Wichita, KS - $1943 Est. Wkly - Wichita, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-pacu-wichita-ks-1943-est-wkly-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $1,944/wk |  | 13 weeks, days | Dec 27 |
+| ARMStaffing | [Travel RN Pediatric - Shawnee Mission, KS - $1812 Est. Wkly - Shawnee Mission, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-pediatric-shawnee-mission-ks-1812-est-wkly-shawnee-mission-ks?utm_source=github&utm_medium=travel-jobs-list) | Shawnee Mission, KS | $1,813/wk |  | 13 weeks, 36 hours a week | Dec 27 |
 | Ventura MedStaff | [Travel Registered Nurse - ER - Wichita, KS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $2,149-$2,167/wk |  |  | Dec 27 |
 | Ventura MedStaff | [Travel Registered Nurse - Mother Baby/Post Partum - Overland Park, KS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-mother-baby-post-partum-overland-park-ks?utm_source=github&utm_medium=travel-jobs-list) | Overland Park, KS | $1,935/wk |  |  | Dec 27 |
 | Ventura MedStaff | [Travel Registered Nurse - PICU - Wichita, KS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-picu-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $1,802-$2,180/wk |  |  | Dec 27 |
@@ -92,7 +94,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Prime Time Healthcare | [Travel RN Telemetry - Garden City, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-telemetry-garden-city-ks?utm_source=github&utm_medium=travel-jobs-list) | Garden City, KS | $2,073-$2,317/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN ER - Overland Park, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-overland-park-ks?utm_source=github&utm_medium=travel-jobs-list) | Overland Park, KS | $1,709-$1,910/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN Med Tele - Kansas City, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-tele-kansas-city-ks?utm_source=github&utm_medium=travel-jobs-list) | Kansas City, KS | $2,050-$2,291/wk |  |  | Dec 25 |
-| ARMStaffing | [Travel RN Cardiac Cath Lab — Wichita, KS — $2379 Est. Wkly - Wichita, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-wichita-ks-2379-est-wkly-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $2,379/wk |  | 13 weeks, days | Dec 25 |
+| ARMStaffing | [Travel RN Cardiac Cath Lab - Wichita, KS - $2379 Est. Wkly - Wichita, KS](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-wichita-ks-2379-est-wkly-wichita-ks?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $2,379/wk |  | 13 weeks, days | Dec 25 |
 | Triage Staffing | [Travel Registered Nurse L&D RN - Garden City, KS](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-l-d-rn-garden-city-ks?utm_source=github&utm_medium=travel-jobs-list) | Garden City, KS | $2,673/wk |  | 13 weeks | Dec 25 |
 | Triage Staffing | [Travel Registered Nurse NICU RN - Garden City, KS](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-nicu-rn-garden-city-ks?utm_source=github&utm_medium=travel-jobs-list) | Garden City, KS | $2,117/wk |  | 13 weeks | Dec 25 |
 | Triage Staffing | [Travel Registered Nurse Peds RN - Leawood, KS](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-peds-rn-leawood-ks?utm_source=github&utm_medium=travel-jobs-list) | Leawood, KS | $2,141/wk |  | 13 weeks | Dec 25 |

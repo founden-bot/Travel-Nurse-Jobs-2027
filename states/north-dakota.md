@@ -11,6 +11,8 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in North Dakota by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=ND&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Bismarck](../cities/bismarck-nd.md) (16), [Fargo](../cities/fargo-nd.md) (14), [Dickinson](../cities/dickinson-nd.md) (11), [Lakota](../cities/lakota-nd.md) (9), [Larimore](../cities/larimore-nd.md) (6), [Minot](../cities/minot-nd.md) (6), [Valley City](../cities/valley-city-nd.md) (5)
+
 ## RNs and LPNs
 
 **292 open in North Dakota. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-dakota?utm_source=github&utm_medium=travel-jobs-list).

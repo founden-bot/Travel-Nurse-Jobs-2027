@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Colorado (2027)"
-description: "946 open travel nurse jobs in Colorado, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "946 open travel nurse jobs in Colorado, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Colorado (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Colorado by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=CO&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Aurora](../cities/aurora-co.md) (20), [Denver](../cities/denver-co.md) (16), [Glenwood Springs](../cities/glenwood-springs-co.md) (7), [Delta](../cities/delta-co.md) (5)
 
 ## RNs and LPNs
 
@@ -32,11 +34,11 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [PACU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pacu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Aspen, CO and 60 more | $1,751-$3,217/wk |  | 13 weeks | Dec 29 |
 | Advantis Medical | [Inpatient Rehab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/inpatient-rehab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO and 46 more | $1,033-$2,767/wk |  | 8 weeks, days | Dec 29 |
 | Advantis Medical | [Psych Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/psych-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Aurora, CO and 27 more | $1,580-$2,449/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN Behavioral Health — Aurora, CO — $1554 Est. Wkly - Aurora, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-aurora-co-1554-est-wkly-aurora-co?utm_source=github&utm_medium=travel-jobs-list) | Aurora, CO | $1,554/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN ER — Aurora, CO — $1701 Est. Wkly - Aurora, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-aurora-co-1701-est-wkly-aurora-co?utm_source=github&utm_medium=travel-jobs-list) | Aurora, CO | $1,701/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN ER — Denver, CO — $1701 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-denver-co-1701-est-wkly-denver-co?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO | $1,701/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Glenwood Springs, CO — $2249 Est. Wkly - Glenwood Springs, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-glenwood-springs-co-2249-est-wkly-glenwood-springs-co?utm_source=github&utm_medium=travel-jobs-list) | Glenwood Springs, CO | $2,250/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN Mother-Baby - Post Partum — Denver, CO — $1557 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-mother-baby-post-partum-denver-co-1557-est-wkly-denver-co?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO | $1,558/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN Behavioral Health - Aurora, CO - $1554 Est. Wkly - Aurora, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-aurora-co-1554-est-wkly-aurora-co?utm_source=github&utm_medium=travel-jobs-list) | Aurora, CO | $1,554/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN ER - Aurora, CO - $1701 Est. Wkly - Aurora, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-aurora-co-1701-est-wkly-aurora-co?utm_source=github&utm_medium=travel-jobs-list) | Aurora, CO | $1,701/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN ER - Denver, CO - $1701 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-denver-co-1701-est-wkly-denver-co?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO | $1,701/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Glenwood Springs, CO - $2249 Est. Wkly - Glenwood Springs, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-glenwood-springs-co-2249-est-wkly-glenwood-springs-co?utm_source=github&utm_medium=travel-jobs-list) | Glenwood Springs, CO | $2,250/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN Mother-Baby - Post Partum - Denver, CO - $1557 Est. Wkly - Denver, CO](https://nursingjobs.now/jobs/armstaffing/travel-rn-mother-baby-post-partum-denver-co-1557-est-wkly-denver-co?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO | $1,558/wk |  | 13 weeks, days | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Brighton, CO and 427 more | $1,367-$3,931/wk |  | 8 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Parker, CO and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-psychiatric?utm_source=github&utm_medium=travel-jobs-list) | Aurora, CO and 29 more | $1,378-$2,855/wk |  | 13 weeks | Dec 29 |

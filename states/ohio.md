@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Ohio (2027)"
-description: "1,346 open travel nurse jobs in Ohio, at Advantis Medical, Soliant Health, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,346 open travel nurse jobs in Ohio, at Soliant Health, Advantis Medical, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Ohio (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Ohio by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=OH&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Columbus](../cities/columbus-oh.md) (26), [Cincinnati](../cities/cincinnati-oh.md) (12), [Canton](../cities/canton-oh.md) (5), [Cleveland](../cities/cleveland-oh.md) (5), [Mayfield Heights](../cities/mayfield-heights-oh.md) (5)
 
 ## RNs and LPNs
 
@@ -42,15 +44,15 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Cincinnati, OH and 55 more | $1,009-$3,158/wk |  | 13 weeks, nights | Dec 29 |
 | American Traveler | [Travel RN - Emergency Dept - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,129-$2,426/wk |  | 36 hours a week | Dec 29 |
 | American Traveler | [Travel RN - Telemetry - Progressive Care Unit - Columbus, OH](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-progressive-care-unit-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,462-$2,534/wk |  | 36 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN ER — Columbus, OH — $2364 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-columbus-oh-2364-est-wkly-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,365/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ICU — Canton, OH — $1907 Est. Wkly - Canton, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-canton-oh-1907-est-wkly-canton-oh?utm_source=github&utm_medium=travel-jobs-list) | Canton, OH | $1,908/wk |  | 13 weeks, 36 hours a week, days | Dec 29 |
-| ARMStaffing | [Travel RN ICU — Columbus, OH — $2490 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-columbus-oh-2490-est-wkly-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,491/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Middleburg Heights, OH — $2295 Est. Wkly - Middleburg Heights, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-middleburg-heights-oh-2295-est-wkly-middleburg-heights-oh?utm_source=github&utm_medium=travel-jobs-list) | Middleburg Heights, OH | $2,296/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg/Tele — Cleveland, OH — $2295 Est. Wkly - Cleveland, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-cleveland-oh-2295-est-wkly-cleveland-oh?utm_source=github&utm_medium=travel-jobs-list) | Cleveland, OH | $2,296/wk |  | 13 weeks, 36 hours a week, days | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg/Tele — Columbus, OH — $2490 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-columbus-oh-2490-est-wkly-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,491/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN NICU — Cincinnati, OH — $2504 Est. Wkly - Cincinnati, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-nicu-cincinnati-oh-2504-est-wkly-cincinnati-oh?utm_source=github&utm_medium=travel-jobs-list) | Cincinnati, OH | $2,505/wk |  | 13 weeks, 36 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN OR — Mount Vernon, OH — $2299 Est. Wkly - Mount Vernon, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-mount-vernon-oh-2299-est-wkly-mount-vernon-oh?utm_source=github&utm_medium=travel-jobs-list) | Mount Vernon, OH | $2,299/wk |  | 13 weeks, days | Dec 29 |
-| ARMStaffing | [Travel RN TELE — Cleveland, OH — $2531 Est. Wkly - Cleveland, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-cleveland-oh-2531-est-wkly-cleveland-oh?utm_source=github&utm_medium=travel-jobs-list) | Cleveland, OH | $2,532/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Columbus, OH - $2364 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-columbus-oh-2364-est-wkly-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,365/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ICU - Canton, OH - $1907 Est. Wkly - Canton, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-canton-oh-1907-est-wkly-canton-oh?utm_source=github&utm_medium=travel-jobs-list) | Canton, OH | $1,908/wk |  | 13 weeks, 36 hours a week, days | Dec 29 |
+| ARMStaffing | [Travel RN ICU - Columbus, OH - $2490 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-columbus-oh-2490-est-wkly-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,491/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Middleburg Heights, OH - $2295 Est. Wkly - Middleburg Heights, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-middleburg-heights-oh-2295-est-wkly-middleburg-heights-oh?utm_source=github&utm_medium=travel-jobs-list) | Middleburg Heights, OH | $2,296/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg/Tele - Cleveland, OH - $2295 Est. Wkly - Cleveland, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-cleveland-oh-2295-est-wkly-cleveland-oh?utm_source=github&utm_medium=travel-jobs-list) | Cleveland, OH | $2,296/wk |  | 13 weeks, 36 hours a week, days | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg/Tele - Columbus, OH - $2490 Est. Wkly - Columbus, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-tele-columbus-oh-2490-est-wkly-columbus-oh?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH | $2,491/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN NICU - Cincinnati, OH - $2504 Est. Wkly - Cincinnati, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-nicu-cincinnati-oh-2504-est-wkly-cincinnati-oh?utm_source=github&utm_medium=travel-jobs-list) | Cincinnati, OH | $2,505/wk |  | 13 weeks, 36 hours a week | Dec 29 |
+| ARMStaffing | [Travel RN OR - Mount Vernon, OH - $2299 Est. Wkly - Mount Vernon, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-mount-vernon-oh-2299-est-wkly-mount-vernon-oh?utm_source=github&utm_medium=travel-jobs-list) | Mount Vernon, OH | $2,299/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN TELE - Cleveland, OH - $2531 Est. Wkly - Cleveland, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-cleveland-oh-2531-est-wkly-cleveland-oh?utm_source=github&utm_medium=travel-jobs-list) | Cleveland, OH | $2,532/wk |  | 13 weeks, nights | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH and 427 more | $1,367-$3,931/wk |  | 8 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Westerville, OH and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-psychiatric?utm_source=github&utm_medium=travel-jobs-list) | Cincinnati, OH and 29 more | $1,378-$2,855/wk |  | 13 weeks | Dec 29 |

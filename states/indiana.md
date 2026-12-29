@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Indiana (2027)"
-description: "831 open travel nurse jobs in Indiana, at Triage Staffing, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "831 open travel nurse jobs in Indiana, at TotalMed, Advantis Medical, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Indiana (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Indiana by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=IN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Indianapolis](../cities/indianapolis-in.md) (19), [Evansville](../cities/evansville-in.md) (11), [Newburgh](../cities/newburgh-in.md) (10), [Fort Wayne](../cities/fort-wayne-in.md) (7), [Anderson](../cities/anderson-in.md) (5), [Lafayette](../cities/lafayette-in.md) (5), [Lebanon](../cities/lebanon-in.md) (5), [Mishawaka](../cities/mishawaka-in.md) (5)
 
 ## RNs and LPNs
 
@@ -54,7 +56,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Supplemental Health Care | [Travel Med Surg Registered Nurse - RN - Indianapolis, IN](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-registered-nurse-rn-indianapolis-in?utm_source=github&utm_medium=travel-jobs-list) | Indianapolis, IN | $1,733-$1,896/wk |  | 13 weeks | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - OR - Operating Room - Newburgh, IN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-newburgh-in?utm_source=github&utm_medium=travel-jobs-list) | Newburgh, IN | $2,286-$2,411/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Evansville, IN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-evansville-in?utm_source=github&utm_medium=travel-jobs-list) | Evansville, IN | $1,855-$2,370/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 28 |
-| ARMStaffing | [Travel RN Cardiac Cath Lab — Mishawaka, IN — $2619 Est. Wkly - Mishawaka, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-mishawaka-in-2619-est-wkly-mishawaka-in?utm_source=github&utm_medium=travel-jobs-list) | Mishawaka, IN | $2,619/wk |  | 13 weeks | Dec 28 |
+| ARMStaffing | [Travel RN Cardiac Cath Lab - Mishawaka, IN - $2619 Est. Wkly - Mishawaka, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-cardiac-cath-lab-mishawaka-in-2619-est-wkly-mishawaka-in?utm_source=github&utm_medium=travel-jobs-list) | Mishawaka, IN | $2,619/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cardiac-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | Mishawaka, IN and 14 more | $2,114-$3,795/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - CVICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Evansville, IN and 73 more | $1,504-$3,573/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | Kokomo, IN and 282 more | $1,439-$3,468/wk |  | 13 weeks | Dec 28 |
@@ -73,10 +75,10 @@ Contracts that have already started are left out. The newest come first, with a 
 | Prime Time Healthcare | [Travel RN L&D - Fort Wayne, IN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-fort-wayne-in?utm_source=github&utm_medium=travel-jobs-list) | Fort Wayne, IN | $2,460-$2,750/wk |  |  | Dec 27 |
 | Prime Time Healthcare | [Travel RN L&D - Warsaw, IN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-warsaw-in?utm_source=github&utm_medium=travel-jobs-list) | Warsaw, IN | $2,460-$2,750/wk |  |  | Dec 27 |
 | Prime Time Healthcare | [Travel RN Sterile Processing - Lafayette, IN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-sterile-processing-lafayette-in?utm_source=github&utm_medium=travel-jobs-list) | Lafayette, IN | $1,139-$1,273/wk |  |  | Dec 27 |
-| ARMStaffing | [Travel RN PCU — Evansville, IN — $2015 Est. Wkly - Evansville, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-evansville-in-2015-est-wkly-evansville-in?utm_source=github&utm_medium=travel-jobs-list) | Evansville, IN | $2,016/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN PCU — Valparaiso, IN — $1943 Est. Wkly - Valparaiso, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-valparaiso-in-1943-est-wkly-valparaiso-in?utm_source=github&utm_medium=travel-jobs-list) | Valparaiso, IN | $1,944/wk |  | 13 weeks, evenings | Dec 27 |
-| ARMStaffing | [Travel RN Rehab — Fort Wayne, IN — $2033 Est. Wkly - Fort Wayne, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-rehab-fort-wayne-in-2033-est-wkly-fort-wayne-in?utm_source=github&utm_medium=travel-jobs-list) | Fort Wayne, IN | $2,034/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN Rehab — Greenwood, IN — $1889 Est. Wkly - Greenwood, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-rehab-greenwood-in-1889-est-wkly-greenwood-in?utm_source=github&utm_medium=travel-jobs-list) | Greenwood, IN | $1,890/wk |  | 13 weeks, 36 hours a week, nights | Dec 27 |
+| ARMStaffing | [Travel RN PCU - Evansville, IN - $2015 Est. Wkly - Evansville, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-evansville-in-2015-est-wkly-evansville-in?utm_source=github&utm_medium=travel-jobs-list) | Evansville, IN | $2,016/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN PCU - Valparaiso, IN - $1943 Est. Wkly - Valparaiso, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-valparaiso-in-1943-est-wkly-valparaiso-in?utm_source=github&utm_medium=travel-jobs-list) | Valparaiso, IN | $1,944/wk |  | 13 weeks, evenings | Dec 27 |
+| ARMStaffing | [Travel RN Rehab - Fort Wayne, IN - $2033 Est. Wkly - Fort Wayne, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-rehab-fort-wayne-in-2033-est-wkly-fort-wayne-in?utm_source=github&utm_medium=travel-jobs-list) | Fort Wayne, IN | $2,034/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN Rehab - Greenwood, IN - $1889 Est. Wkly - Greenwood, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-rehab-greenwood-in-1889-est-wkly-greenwood-in?utm_source=github&utm_medium=travel-jobs-list) | Greenwood, IN | $1,890/wk |  | 13 weeks, 36 hours a week, nights | Dec 27 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Franklin, IN](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-franklin-in?utm_source=github&utm_medium=travel-jobs-list) | Franklin, IN | $1,984-$2,053/wk |  |  | Dec 26 |
 | American Traveler | [Travel RN - Labor & Delivery - Indianapolis, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-indianapolis-in?utm_source=github&utm_medium=travel-jobs-list) | Indianapolis, IN | $3,240/wk |  | 13 weeks, 48 hours a week | Dec 26 |
 | American Traveler | [Travel RN - Med/Surg Tele - Lebanon, IN](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-lebanon-in?utm_source=github&utm_medium=travel-jobs-list) | Lebanon, IN | $1,888-$2,634/wk |  |  | Dec 26 |

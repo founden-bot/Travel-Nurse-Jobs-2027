@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in South Dakota (2027)"
-description: "235 open travel nurse jobs in South Dakota, at Triage Staffing, Prime Time Healthcare, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "235 open travel nurse jobs in South Dakota, at Cross Country Healthcare, Triage Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in South Dakota (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in South Dakota by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=SD&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Rapid City](../cities/rapid-city-sd.md) (29), [Sioux Falls](../cities/sioux-falls-sd.md) (22), [Aberdeen](../cities/aberdeen-sd.md) (9), [Canistota](../cities/canistota-sd.md) (9)
 
 **235 open in South Dakota. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/south-dakota?utm_source=github&utm_medium=travel-jobs-list).
 

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Washington (2027)"
-description: "1,132 open travel nurse jobs in Washington, at Stone Harbor Staffing Group (Tidepoint), TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,132 open travel nurse jobs in Washington, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Washington (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Washington by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=WA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Seattle](../cities/seattle-wa.md) (15), [Yakima](../cities/yakima-wa.md) (14), [Tacoma](../cities/tacoma-wa.md) (9), [Wenatchee](../cities/wenatchee-wa.md) (7), [Auburn](../cities/auburn-wa.md) (6), [Dayton](../cities/dayton-wa.md) (6), [Spokane](../cities/spokane-wa.md) (6)
 
 ## RNs and LPNs
 
@@ -76,9 +78,9 @@ Contracts that have already started are left out. The newest come first, with a 
 | TRS Healthcare | [Travel Registered Nurse - OR - Operating Room - Puyallup, WA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-puyallup-wa?utm_source=github&utm_medium=travel-jobs-list) | Puyallup, WA | $2,112/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - Progressive Care Unit - Yakima, WA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-progressive-care-unit-yakima-wa?utm_source=github&utm_medium=travel-jobs-list) | Yakima, WA | $2,241-$2,319/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 28 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): Clinic](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Burien, WA and 3 more | $2,392-$2,847/wk |  |  | Dec 28 |
-| ARMStaffing | [Travel RN OR — Seattle, WA — $2407 Est. Wkly - Seattle, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-seattle-wa-2407-est-wkly-seattle-wa?utm_source=github&utm_medium=travel-jobs-list) | Seattle, WA | $2,407/wk |  | 13 weeks, days | Dec 28 |
-| ARMStaffing | [Travel RN PACU — Seattle, WA — $1990 Est. Wkly - Seattle, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pacu-seattle-wa-1990-est-wkly-seattle-wa?utm_source=github&utm_medium=travel-jobs-list) | Seattle, WA | $1,990/wk |  | 13 weeks, 36 hours a week | Dec 28 |
-| ARMStaffing | [Travel RN PCU — Tonasket, WA — $2303 Est. Wkly - Tonasket, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-tonasket-wa-2303-est-wkly-tonasket-wa?utm_source=github&utm_medium=travel-jobs-list) | Tonasket, WA | $2,304/wk |  | 13 weeks | Dec 28 |
+| ARMStaffing | [Travel RN OR - Seattle, WA - $2407 Est. Wkly - Seattle, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-seattle-wa-2407-est-wkly-seattle-wa?utm_source=github&utm_medium=travel-jobs-list) | Seattle, WA | $2,407/wk |  | 13 weeks, days | Dec 28 |
+| ARMStaffing | [Travel RN PACU - Seattle, WA - $1990 Est. Wkly - Seattle, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pacu-seattle-wa-1990-est-wkly-seattle-wa?utm_source=github&utm_medium=travel-jobs-list) | Seattle, WA | $1,990/wk |  | 13 weeks, 36 hours a week | Dec 28 |
+| ARMStaffing | [Travel RN PCU - Tonasket, WA - $2303 Est. Wkly - Tonasket, WA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-tonasket-wa-2303-est-wkly-tonasket-wa?utm_source=github&utm_medium=travel-jobs-list) | Tonasket, WA | $2,304/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=travel-jobs-list) | Bellingham, WA and 34 more | $957-$2,677/wk |  | 16 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cardiac-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | Yakima, WA and 14 more | $2,114-$3,795/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - CVICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Vancouver, WA and 73 more | $1,504-$3,573/wk |  | 13 weeks | Dec 28 |

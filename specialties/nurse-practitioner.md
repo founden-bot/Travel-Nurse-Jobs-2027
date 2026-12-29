@@ -1,15 +1,15 @@
 ---
-title: "Travel NP Jobs (2027)"
-description: "43 open travel contracts whose title says NP, with the place and the pay each posting states. Updated every day."
+title: "Travel Nurse Practitioner (NP) Jobs (2027)"
+description: "43 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
 ---
 
-# Travel NP Jobs (2027)
+# Travel Nurse Practitioner (NP) Jobs (2027)
 
 **43 open jobs whose title names this work, in 28 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[NP pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
+[Nurse practitioner (NP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|

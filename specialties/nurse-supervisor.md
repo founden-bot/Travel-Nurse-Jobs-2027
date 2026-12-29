@@ -13,7 +13,7 @@ description: "16 open travel contracts whose title says Nurse supervisor, with t
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
-| ARMStaffing | [Travel RN House Supervisor — Missoula, MT — $2121 Est. Wkly - Missoula, MT](https://nursingjobs.now/jobs/armstaffing/travel-rn-house-supervisor-missoula-mt-2121-est-wkly-missoula-mt?utm_source=github&utm_medium=travel-jobs-list) | Missoula, MT | $2,122/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN House Supervisor - Missoula, MT - $2121 Est. Wkly - Missoula, MT](https://nursingjobs.now/jobs/armstaffing/travel-rn-house-supervisor-missoula-mt-2121-est-wkly-missoula-mt?utm_source=github&utm_medium=travel-jobs-list) | Missoula, MT | $2,122/wk |  | 13 weeks, days | Dec 29 |
 | American Traveler | [Travel RN - Leadership - Supervisor - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-leadership-supervisor-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,852-$2,888/wk |  | 9 weeks, 36 hours a week | Dec 28 |
 | Cross Country Healthcare | [Travel Registered Nurse - House Supervisor Level 1 - Missoula, MT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-house-supervisor-level-1-missoula-mt?utm_source=github&utm_medium=travel-jobs-list) | Missoula, MT | $2,173/wk | Jan 10 | 13 weeks, 36 hours a week, nights | Dec 28 |
 | Fastaff Travel Nursing | [Travel House Supervisor RN - Missoula, MT](https://nursingjobs.now/jobs/fastaff/travel-house-supervisor-rn-missoula-mt?utm_source=github&utm_medium=travel-jobs-list) | Missoula, MT | $2,179/wk |  | 13 weeks, 36 hours a week, nights | Dec 28 |

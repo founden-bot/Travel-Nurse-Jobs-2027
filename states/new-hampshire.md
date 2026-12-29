@@ -11,6 +11,8 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in New Hampshire by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NH&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Lebanon](../cities/lebanon-nh.md) (34), [Keene](../cities/keene-nh.md) (11), [Claremont](../cities/claremont-nh.md) (10), [Nashua](../cities/nashua-nh.md) (8), [Manchester](../cities/manchester-nh.md) (5)
+
 ## RNs and LPNs
 
 **580 open in New Hampshire. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-hampshire?utm_source=github&utm_medium=travel-jobs-list).
@@ -34,7 +36,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=travel-jobs-list) | Lebanon, NH and 95 more |  |  |  | Dec 29 |
 | Advantis Medical | [Inpatient Rehab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/inpatient-rehab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | New London, NH and 46 more | $1,033-$2,767/wk |  | 8 weeks, days | Dec 29 |
 | Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Nashua, NH and 153 more | $1,319-$3,289/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel LPN LTC — Claremont, NH — $1469 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1469-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,470/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel LPN LTC - Claremont, NH - $1469 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1469-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,470/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - MS/Tele - Float Pool](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-ms-tele-float-pool?utm_source=github&utm_medium=travel-jobs-list) | Exeter, NH and 9 more | $2,067-$2,945/wk |  | 8 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - OR 48's](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-or-48-s?utm_source=github&utm_medium=travel-jobs-list) | Lebanon, NH | $3,607-$3,857/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-psychiatric?utm_source=github&utm_medium=travel-jobs-list) | Hampstead, NH and 29 more | $1,378-$2,855/wk |  | 13 weeks | Dec 29 |
@@ -88,15 +90,15 @@ Contracts that have already started are left out. The newest come first, with a 
 | Triage Staffing | [Travel Registered Nurse OR RN - Lebanon, NH](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-or-rn-lebanon-nh?utm_source=github&utm_medium=travel-jobs-list) | Lebanon, NH | $2,714-$2,755/wk |  | 13 weeks | Dec 28 |
 | Triage Staffing | [Travel Registered Nurse OR RN - Nashua, NH](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-or-rn-nashua-nh?utm_source=github&utm_medium=travel-jobs-list) | Nashua, NH |  |  | 13 weeks | Dec 28 |
 | Triage Staffing | [Travel Registered Nurse Stepdown/PCU RN - Lebanon, NH](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-stepdown-pcu-rn-lebanon-nh?utm_source=github&utm_medium=travel-jobs-list) | Lebanon, NH | $2,486-$3,143/wk |  | 13 weeks | Dec 28 |
-| ARMStaffing | [Travel RN PCU — Derry, NH — $2187 Est. Wkly - Derry, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-derry-nh-2187-est-wkly-derry-nh?utm_source=github&utm_medium=travel-jobs-list) | Derry, NH | $2,188/wk |  | 13 weeks | Dec 27 |
+| ARMStaffing | [Travel RN PCU - Derry, NH - $2187 Est. Wkly - Derry, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-derry-nh-2187-est-wkly-derry-nh?utm_source=github&utm_medium=travel-jobs-list) | Derry, NH | $2,188/wk |  | 13 weeks | Dec 27 |
 | Prime Time Healthcare | [Travel RN ER - Manchester, NH](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-manchester-nh?utm_source=github&utm_medium=travel-jobs-list) | Manchester, NH | $1,936-$2,291/wk |  |  | Dec 27 |
 | Prime Time Healthcare | [Travel RN L&D - Lebanon, NH](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-lebanon-nh?utm_source=github&utm_medium=travel-jobs-list) | Lebanon, NH | $2,734-$3,055/wk |  |  | Dec 27 |
 | Prime Time Healthcare | [Travel RN Med Tele - Manchester, NH](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-tele-manchester-nh?utm_source=github&utm_medium=travel-jobs-list) | Manchester, NH | $2,050-$3,055/wk |  |  | Dec 27 |
 | TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=travel-jobs-list) | Portsmouth, NH and 78 more | $2,419-$3,933/wk |  |  | Dec 27 |
-| ARMStaffing | [Travel LPN LTC — Claremont, NH — $1630 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1630-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,630/wk |  | 13 weeks, evenings | Dec 27 |
-| ARMStaffing | [Travel RN ER — Claremont, NH — $2285 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-claremont-nh-2285-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $2,286/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel RN ER — Derry, NH — $2079 Est. Wkly - Derry, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-derry-nh-2079-est-wkly-derry-nh?utm_source=github&utm_medium=travel-jobs-list) | Derry, NH | $2,080/wk |  | 13 weeks | Dec 27 |
-| ARMStaffing | [Travel RN ER — Keene, NH — $2213 Est. Wkly - Keene, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-keene-nh-2213-est-wkly-keene-nh?utm_source=github&utm_medium=travel-jobs-list) | Keene, NH | $2,214/wk |  | 13 weeks, 36 hours a week, nights | Dec 27 |
+| ARMStaffing | [Travel LPN LTC - Claremont, NH - $1630 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1630-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,630/wk |  | 13 weeks, evenings | Dec 27 |
+| ARMStaffing | [Travel RN ER - Claremont, NH - $2285 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-claremont-nh-2285-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $2,286/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel RN ER - Derry, NH - $2079 Est. Wkly - Derry, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-derry-nh-2079-est-wkly-derry-nh?utm_source=github&utm_medium=travel-jobs-list) | Derry, NH | $2,080/wk |  | 13 weeks | Dec 27 |
+| ARMStaffing | [Travel RN ER - Keene, NH - $2213 Est. Wkly - Keene, NH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-keene-nh-2213-est-wkly-keene-nh?utm_source=github&utm_medium=travel-jobs-list) | Keene, NH | $2,214/wk |  | 13 weeks, 36 hours a week, nights | Dec 27 |
 
 ## Nurse practitioners
 

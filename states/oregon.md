@@ -11,6 +11,8 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Oregon by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=OR&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Portland](../cities/portland-or.md) (32), [Ontario](../cities/ontario-or.md) (10), [Salem](../cities/salem-or.md) (10), [Medford](../cities/medford-or.md) (7), [Corvallis](../cities/corvallis-or.md) (6)
+
 ## RNs and LPNs
 
 **496 open in Oregon. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/oregon?utm_source=github&utm_medium=travel-jobs-list).

@@ -11,6 +11,8 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in District of Columbia by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=DC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Washington](../cities/washington-dc.md) (80)
+
 **178 open in District of Columbia. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/district-of-columbia?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

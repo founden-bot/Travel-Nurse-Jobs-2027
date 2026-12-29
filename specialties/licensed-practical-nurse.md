@@ -1,22 +1,22 @@
 ---
-title: "Travel LPN Jobs (2027)"
-description: "108 open travel contracts whose title says LPN, with the place and the pay each posting states. Updated every day."
+title: "Travel Licensed Practical Nurse (LPN) Jobs (2027)"
+description: "108 open travel contracts whose title says licensed practical nurse (LPN), with the place and the pay each posting states. Updated every day."
 ---
 
-# Travel LPN Jobs (2027)
+# Travel Licensed Practical Nurse (LPN) Jobs (2027)
 
 **108 open jobs whose title names this work, in 38 states. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
-[LPN pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
+[Licensed practical nurse (LPN) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
-| ARMStaffing | [Travel LPN LTC — Claremont, NH — $1469 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1469-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,470/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel LPN LTC — Freehold, NJ — $1753 Est. Wkly - Freehold, NJ](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-freehold-nj-1753-est-wkly-freehold-nj?utm_source=github&utm_medium=travel-jobs-list) | Freehold, NJ | $1,753/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel LPN LTC — Muncy, PA — $1588 Est. Wkly - Muncy, PA](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-muncy-pa-1588-est-wkly-muncy-pa?utm_source=github&utm_medium=travel-jobs-list) | Muncy, PA | $1,589/wk |  | 13 weeks, rotating | Dec 29 |
-| ARMStaffing | [Travel LPN LTC — Reidsville, NC — $1352 Est. Wkly - Reidsville, NC](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-reidsville-nc-1352-est-wkly-reidsville-nc?utm_source=github&utm_medium=travel-jobs-list) | Reidsville, NC | $1,353/wk |  | 13 weeks, 36 hours a week, nights | Dec 29 |
+| ARMStaffing | [Travel LPN LTC - Claremont, NH - $1469 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1469-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,470/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel LPN LTC - Freehold, NJ - $1753 Est. Wkly - Freehold, NJ](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-freehold-nj-1753-est-wkly-freehold-nj?utm_source=github&utm_medium=travel-jobs-list) | Freehold, NJ | $1,753/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel LPN LTC - Muncy, PA - $1588 Est. Wkly - Muncy, PA](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-muncy-pa-1588-est-wkly-muncy-pa?utm_source=github&utm_medium=travel-jobs-list) | Muncy, PA | $1,589/wk |  | 13 weeks, rotating | Dec 29 |
+| ARMStaffing | [Travel LPN LTC - Reidsville, NC - $1352 Est. Wkly - Reidsville, NC](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-reidsville-nc-1352-est-wkly-reidsville-nc?utm_source=github&utm_medium=travel-jobs-list) | Reidsville, NC | $1,353/wk |  | 13 weeks, 36 hours a week, nights | Dec 29 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Quincy, CA and 47 more | $1,026-$1,839/wk |  | 8 weeks, days | Dec 29 |
 | American Traveler | [Travel LPN - Rehab - In Patient - Oklahoma City, OK](https://nursingjobs.now/jobs/american-traveler/travel-lpn-rehab-in-patient-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,483/wk |  | 13 weeks | Dec 29 |
 | OneStaff Medical | [Travel Licensed Practical Nurse LPN Medical Surgical - Oklahoma City, OK](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-medical-surgical-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,484/wk |  |  | Dec 29 |
@@ -26,7 +26,7 @@ description: "108 open travel contracts whose title says LPN, with the place and
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Hilo, HI and 48 more | $718-$1,972/wk |  |  | Dec 29 |
 | Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Oklahoma City, OK](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,412/wk |  | 13 weeks | Dec 29 |
 | Ventura MedStaff | [Travel LPN - Oklahoma City, OK](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,499/wk |  |  | Dec 29 |
-| ARMStaffing | [Travel LPN LTC — Girard, PA — $1644 Est. Wkly - Girard, PA](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-girard-pa-1644-est-wkly-girard-pa?utm_source=github&utm_medium=travel-jobs-list) | Girard, PA | $1,645/wk |  | 13 weeks, nights | Dec 28 |
+| ARMStaffing | [Travel LPN LTC - Girard, PA - $1644 Est. Wkly - Girard, PA](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-girard-pa-1644-est-wkly-girard-pa?utm_source=github&utm_medium=travel-jobs-list) | Girard, PA | $1,645/wk |  | 13 weeks, nights | Dec 28 |
 | Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | adf, KS and 37 more | $1,078-$1,977/wk |  | 13 weeks, nights | Dec 28 |
 | American Traveler | [Travel LPN - Fairbanks, AK](https://nursingjobs.now/jobs/american-traveler/travel-lpn-fairbanks-ak?utm_source=github&utm_medium=travel-jobs-list) | Fairbanks, AK | $1,984/wk |  | 16 weeks | Dec 28 |
 | American Traveler | [Travel LPN - Freehold, NJ](https://nursingjobs.now/jobs/american-traveler/travel-lpn-freehold-nj?utm_source=github&utm_medium=travel-jobs-list) | Freehold, NJ | $1,812/wk |  | 40 hours a week | Dec 28 |
@@ -64,10 +64,10 @@ description: "108 open travel contracts whose title says LPN, with the place and
 | Trustaff | [Travel LPN/LVN - Freehold, NJ](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-freehold-nj?utm_source=github&utm_medium=travel-jobs-list) | Freehold, NJ | $1,670/wk |  | 13 weeks, 40 hours a week, days | Dec 28 |
 | Trustaff | [Travel LPN/LVN - Oklahoma City, OK](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,582/wk |  | 13 weeks, 36 hours a week, days | Dec 28 |
 | Trustaff | [Travel LPN/LVN - Roswell, NM](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-roswell-nm?utm_source=github&utm_medium=travel-jobs-list) | Roswell, NM | $1,422/wk |  | 13 weeks, 36 hours a week, nights | Dec 28 |
-| ARMStaffing | [Travel LPN LTC — Billings, MT — $1560 Est. Wkly - Billings, MT](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-billings-mt-1560-est-wkly-billings-mt?utm_source=github&utm_medium=travel-jobs-list) | Billings, MT | $1,561/wk |  | 13 weeks, nights | Dec 27 |
-| ARMStaffing | [Travel LPN LTC — Claremont, NH — $1630 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1630-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,630/wk |  | 13 weeks, evenings | Dec 27 |
-| ARMStaffing | [Travel LPN LTC — Middlebury, VT — $1819 Est. Wkly - Middlebury, VT](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-middlebury-vt-1819-est-wkly-middlebury-vt?utm_source=github&utm_medium=travel-jobs-list) | Middlebury, VT | $1,820/wk |  | 13 weeks | Dec 27 |
-| ARMStaffing | [Travel LPN LTC — Petoskey, MI — $1522 Est. Wkly - Petoskey, MI](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-petoskey-mi-1522-est-wkly-petoskey-mi?utm_source=github&utm_medium=travel-jobs-list) | Petoskey, MI | $1,523/wk |  | 13 weeks, 24 hours a week | Dec 27 |
+| ARMStaffing | [Travel LPN LTC - Billings, MT - $1560 Est. Wkly - Billings, MT](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-billings-mt-1560-est-wkly-billings-mt?utm_source=github&utm_medium=travel-jobs-list) | Billings, MT | $1,561/wk |  | 13 weeks, nights | Dec 27 |
+| ARMStaffing | [Travel LPN LTC - Claremont, NH - $1630 Est. Wkly - Claremont, NH](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-claremont-nh-1630-est-wkly-claremont-nh?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH | $1,630/wk |  | 13 weeks, evenings | Dec 27 |
+| ARMStaffing | [Travel LPN LTC - Middlebury, VT - $1819 Est. Wkly - Middlebury, VT](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-middlebury-vt-1819-est-wkly-middlebury-vt?utm_source=github&utm_medium=travel-jobs-list) | Middlebury, VT | $1,820/wk |  | 13 weeks | Dec 27 |
+| ARMStaffing | [Travel LPN LTC - Petoskey, MI - $1522 Est. Wkly - Petoskey, MI](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-petoskey-mi-1522-est-wkly-petoskey-mi?utm_source=github&utm_medium=travel-jobs-list) | Petoskey, MI | $1,523/wk |  | 13 weeks, 24 hours a week | Dec 27 |
 | Prime Time Healthcare | [Travel LPN LTC - Canton, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-canton-sd?utm_source=github&utm_medium=travel-jobs-list) | Canton, SD | $1,193-$1,334/wk |  |  | Dec 27 |
 | Prime Time Healthcare | [Travel LPN LTC - Spring Grove, MN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-spring-grove-mn?utm_source=github&utm_medium=travel-jobs-list) | Spring Grove, MN | $1,434-$1,603/wk |  |  | Dec 27 |
 | American Traveler | [Travel LPN - Pine River, MN](https://nursingjobs.now/jobs/american-traveler/travel-lpn-pine-river-mn?utm_source=github&utm_medium=travel-jobs-list) | Pine River, MN | $1,742/wk |  | 40 hours a week | Dec 26 |

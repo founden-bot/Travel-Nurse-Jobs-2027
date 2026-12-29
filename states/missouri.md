@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Missouri (2027)"
-description: "1,024 open travel nurse jobs in Missouri, at Triage Staffing, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
+description: "1,024 open travel nurse jobs in Missouri, at Advantis Medical, Triage Staffing, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Missouri (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Missouri by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=MO&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [St. Louis](../cities/st-louis-mo.md) (26), [Springfield](../cities/springfield-mo.md) (11), [Kansas City](../cities/kansas-city-mo.md) (10), [Independence](../cities/independence-mo.md) (9)
 
 ## RNs and LPNs
 

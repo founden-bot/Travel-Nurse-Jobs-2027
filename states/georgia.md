@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Georgia (2027)"
-description: "1,547 open travel nurse jobs in Georgia, at Stone Harbor Staffing Group (Tidepoint), Sunbelt Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,547 open travel nurse jobs in Georgia, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, Sunbelt Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Georgia (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Georgia by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=GA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Atlanta](../cities/atlanta-ga.md) (19), [Marietta](../cities/marietta-ga.md) (12), [Statesboro](../cities/statesboro-ga.md) (11), [Albany](../cities/albany-ga.md) (5)
 
 ## RNs and LPNs
 
@@ -34,8 +36,8 @@ Contracts that have already started are left out. The newest come first, with a 
 | Supplemental Health Care | [Travel Med Surg Registered Nurse - RN - Statesboro, GA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-registered-nurse-rn-statesboro-ga?utm_source=github&utm_medium=travel-jobs-list) | Statesboro, GA | $1,604-$1,742/wk |  | 13 weeks | Dec 29 |
 | Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA and 55 more | $1,009-$3,158/wk |  | 13 weeks, nights | Dec 29 |
 | Advantis Medical | [Outpatient Clinic Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/outpatient-clinic-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Jonesboro, GA and 17 more | $1,449-$2,777/wk |  | 8 weeks, days | Dec 29 |
-| ARMStaffing | [Travel RN ER — Statesboro, GA — $2051 Est. Wkly - Statesboro, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-statesboro-ga-2051-est-wkly-statesboro-ga?utm_source=github&utm_medium=travel-jobs-list) | Statesboro, GA | $2,052/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Atlanta, GA — $1955 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-atlanta-ga-1955-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,955/wk |  |  | Dec 29 |
+| ARMStaffing | [Travel RN ER - Statesboro, GA - $2051 Est. Wkly - Statesboro, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-statesboro-ga-2051-est-wkly-statesboro-ga?utm_source=github&utm_medium=travel-jobs-list) | Statesboro, GA | $2,052/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Atlanta, GA - $1955 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-atlanta-ga-1955-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,955/wk |  |  | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Women's Health - OB/GYN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-women-s-health-ob-gyn?utm_source=github&utm_medium=travel-jobs-list) | Jonesboro, GA | $2,193-$2,443/wk |  | 13 weeks | Dec 29 |
 | Advantis Medical | [Mother-Baby/Couplet Care/Post Partum Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/mother-baby-couplet-care-post-partum-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Waycross, GA and 13 more | $1,646-$2,707/wk |  | 13 weeks, nights | Dec 28 |
 | Advantis Medical | [Labor and Delivery Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/labor-and-delivery-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Douglasville, GA and 134 more | $1,046-$3,407/wk |  | 13 weeks, nights | Dec 28 |
@@ -82,8 +84,8 @@ Contracts that have already started are left out. The newest come first, with a 
 | Supplemental Health Care | [Travel Med Surg Registered Nurse - RN - Atlanta, GA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-registered-nurse-rn-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,575-$2,211/wk |  | 13 weeks | Dec 28 |
 | Supplemental Health Care | [Travel Emergency Room Registered Nurse (ER RN) - Atlanta, GA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-emergency-room-registered-nurse-er-rn-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,818-$1,994/wk |  | 13 weeks | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - Telemetry Unit - Atlanta, GA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-telemetry-unit-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,627-$2,288/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 28 |
-| ARMStaffing | [Travel RN ER — Riverdale, GA — $1979 Est. Wkly - Riverdale, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-riverdale-ga-1979-est-wkly-riverdale-ga?utm_source=github&utm_medium=travel-jobs-list) | Riverdale, GA | $1,980/wk |  | 13 weeks | Dec 28 |
-| ARMStaffing | [Travel RN PCU — Atlanta, GA — $1955 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-atlanta-ga-1955-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,955/wk |  |  | Dec 28 |
+| ARMStaffing | [Travel RN ER - Riverdale, GA - $1979 Est. Wkly - Riverdale, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-riverdale-ga-1979-est-wkly-riverdale-ga?utm_source=github&utm_medium=travel-jobs-list) | Riverdale, GA | $1,980/wk |  | 13 weeks | Dec 28 |
+| ARMStaffing | [Travel RN PCU - Atlanta, GA - $1955 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-atlanta-ga-1955-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,955/wk |  |  | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel LPN/LVN](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-lpn-lvn?utm_source=github&utm_medium=travel-jobs-list) | Duluth, GA and 34 more | $957-$2,677/wk |  | 16 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Cardiac Cath Lab](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cardiac-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | Warner Robins, GA and 14 more | $2,114-$3,795/wk |  | 13 weeks | Dec 28 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Home Health Mobile](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-home-health-mobile?utm_source=github&utm_medium=travel-jobs-list) | Columbus, GA and 7 more | $1,841-$2,707/wk |  | 13 weeks | Dec 28 |

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in California (2027)"
-description: "3,302 open travel nurse jobs in California, at TotalMed, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "3,302 open travel nurse jobs in California, at ARMStaffing, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in California (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in California by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=CA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Los Angeles](../cities/los-angeles-ca.md) (12), [Santa Rosa](../cities/santa-rosa-ca.md) (7), [Bakersfield](../cities/bakersfield-ca.md) (5), [Tracy](../cities/tracy-ca.md) (5)
 
 ## RNs and LPNs
 
@@ -55,16 +57,16 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [Inpatient Rehab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/inpatient-rehab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA and 46 more | $1,033-$2,767/wk |  | 8 weeks, days | Dec 29 |
 | American Traveler | [Travel RN - Emergency Dept - Tracy, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-emergency-dept-tracy-ca?utm_source=github&utm_medium=travel-jobs-list) | Tracy, CA | $2,532/wk |  | 13 weeks, 36 hours a week | Dec 29 |
 | American Traveler | [Travel RN - ICU - Davis, CA](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-davis-ca?utm_source=github&utm_medium=travel-jobs-list) | Davis, CA | $2,611/wk |  | 13 weeks, 36 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN CVICU — Lodi, CA — $2728 Est. Wkly - Lodi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-lodi-ca-2728-est-wkly-lodi-ca?utm_source=github&utm_medium=travel-jobs-list) | Lodi, CA | $2,729/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN CVICU — Lodi, CA — $2938 Est. Wkly - Lodi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-lodi-ca-2938-est-wkly-lodi-ca?utm_source=github&utm_medium=travel-jobs-list) | Lodi, CA | $2,939/wk |  | 13 weeks, days | Dec 29 |
-| ARMStaffing | [Travel RN ER — Bakersfield, CA — $2644 Est. Wkly - Bakersfield, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-bakersfield-ca-2644-est-wkly-bakersfield-ca?utm_source=github&utm_medium=travel-jobs-list) | Bakersfield, CA | $2,645/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — Lodi, CA — $2623 Est. Wkly - Lodi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-lodi-ca-2623-est-wkly-lodi-ca?utm_source=github&utm_medium=travel-jobs-list) | Lodi, CA | $2,624/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — Los Angeles, CA — $2721 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-los-angeles-ca-2721-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,722/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — Tehachapi, CA — $2770 Est. Wkly - Tehachapi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-tehachapi-ca-2770-est-wkly-tehachapi-ca?utm_source=github&utm_medium=travel-jobs-list) | Tehachapi, CA | $2,771/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN OR — Los Angeles, CA — $2822 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-los-angeles-ca-2822-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,822/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN Outpatient Clinic — Glendale, CA — $2811 Est. Wkly - Glendale, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-outpatient-clinic-glendale-ca-2811-est-wkly-glendale-ca?utm_source=github&utm_medium=travel-jobs-list) | Glendale, CA | $2,811/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN Rehab — Los Angeles, CA — $2315 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-rehab-los-angeles-ca-2315-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,316/wk |  | 13 weeks, days | Dec 29 |
-| ARMStaffing | [Travel RN TELE — Los Angeles, CA — $2518 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-los-angeles-ca-2518-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,519/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN CVICU - Lodi, CA - $2728 Est. Wkly - Lodi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-lodi-ca-2728-est-wkly-lodi-ca?utm_source=github&utm_medium=travel-jobs-list) | Lodi, CA | $2,729/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN CVICU - Lodi, CA - $2938 Est. Wkly - Lodi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvicu-lodi-ca-2938-est-wkly-lodi-ca?utm_source=github&utm_medium=travel-jobs-list) | Lodi, CA | $2,939/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN ER - Bakersfield, CA - $2644 Est. Wkly - Bakersfield, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-bakersfield-ca-2644-est-wkly-bakersfield-ca?utm_source=github&utm_medium=travel-jobs-list) | Bakersfield, CA | $2,645/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Lodi, CA - $2623 Est. Wkly - Lodi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-lodi-ca-2623-est-wkly-lodi-ca?utm_source=github&utm_medium=travel-jobs-list) | Lodi, CA | $2,624/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Los Angeles, CA - $2721 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-los-angeles-ca-2721-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,722/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Tehachapi, CA - $2770 Est. Wkly - Tehachapi, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-tehachapi-ca-2770-est-wkly-tehachapi-ca?utm_source=github&utm_medium=travel-jobs-list) | Tehachapi, CA | $2,771/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN OR - Los Angeles, CA - $2822 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-los-angeles-ca-2822-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,822/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN Outpatient Clinic - Glendale, CA - $2811 Est. Wkly - Glendale, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-outpatient-clinic-glendale-ca-2811-est-wkly-glendale-ca?utm_source=github&utm_medium=travel-jobs-list) | Glendale, CA | $2,811/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN Rehab - Los Angeles, CA - $2315 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-rehab-los-angeles-ca-2315-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,316/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN TELE - Los Angeles, CA - $2518 Est. Wkly - Los Angeles, CA](https://nursingjobs.now/jobs/armstaffing/travel-rn-tele-los-angeles-ca-2518-est-wkly-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $2,519/wk |  | 13 weeks, nights | Dec 29 |
 | GHR Healthcare | [Travel RN Tele- Santa Rosa, California - Santa Rosa, CA](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-tele-santa-rosa-california-santa-rosa-ca?utm_source=github&utm_medium=travel-jobs-list) | Santa Rosa, CA | $2,700-$2,840/wk | Jan 12 | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Fresno, CA and 427 more | $1,367-$3,931/wk |  | 8 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Santa Clara, CA and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |

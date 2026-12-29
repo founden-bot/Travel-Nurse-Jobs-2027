@@ -11,6 +11,8 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Nebraska by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=NE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+By city: [Omaha](../cities/omaha-ne.md) (45), [Scottsbluff](../cities/scottsbluff-ne.md) (13), [Hastings](../cities/hastings-ne.md) (8)
+
 **294 open in Nebraska. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/nebraska?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
@@ -71,7 +73,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | Supplemental Health Care | [Travel PICU RN - Omaha, NE](https://nursingjobs.now/jobs/supplemental-healthcare/travel-picu-rn-omaha-ne?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE | $2,077-$2,439/wk |  | 13 weeks | Dec 24 |
 | Gifted Healthcare | [Travel Psych Registered Nurse (RN) job in Scottsbluff, NE - Scottsbluff, NE](https://nursingjobs.now/jobs/gifted-healthcare/travel-psych-registered-nurse-rn-job-in-scottsbluff-ne-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE |  |  |  | Dec 24 |
 | TotalMed | [Travel RN - Pediatric OR](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatric-or?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE and 12 more | $2,490-$3,785/wk |  |  | Dec 24 |
-| ARMStaffing | [Travel RN Behavioral Health — Scottsbluff, NE — $2177 Est. Wkly - Scottsbluff, NE](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-scottsbluff-ne-2177-est-wkly-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $2,178/wk |  | 13 weeks | Dec 24 |
+| ARMStaffing | [Travel RN Behavioral Health - Scottsbluff, NE - $2177 Est. Wkly - Scottsbluff, NE](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-scottsbluff-ne-2177-est-wkly-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $2,178/wk |  | 13 weeks | Dec 24 |
 | Triage Staffing | [Travel Registered Nurse Stepdown/PCU RN - Omaha, NE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-stepdown-pcu-rn-omaha-ne?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE | $2,178-$3,136/wk |  | 13 weeks | Dec 24 |
 | American Traveler | [Travel RN - Med/Surg - Orthopedics - Omaha, NE](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-orthopedics-omaha-ne?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE | $2,212/wk |  | 13 weeks, 48 hours a week | Dec 23 |
 | Supplemental Health Care | [Travel Psychiatry Adult Registered Nurse - Scottsbluff, NE](https://nursingjobs.now/jobs/supplemental-healthcare/travel-psychiatry-adult-registered-nurse-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $2,098-$2,269/wk |  | 40 hours a week | Dec 23 |
@@ -91,7 +93,7 @@ Contracts that have already started are left out. The newest come first, with a 
 | TotalMed | [Travel RN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-rn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Creighton, NE and 4 more | $2,420-$2,610/wk |  |  | Dec 22 |
 | Supplemental Health Care | [Travel Dialysis Registered Nurse - Scottsbluff, NE](https://nursingjobs.now/jobs/supplemental-healthcare/travel-dialysis-registered-nurse-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $1,784-$1,945/wk |  | 36 hours a week | Dec 22 |
 | Nomad Health | [Travel Nurse - Dialysis $2,203/wk - Scottsbluff, NE](https://nursingjobs.now/jobs/nomad-health/travel-nurse-dialysis-2-203-wk-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $2,203/wk |  |  | Dec 22 |
-| ARMStaffing | [Travel RN Dialysis — Scottsbluff, NE — $2069 Est. Wkly - Scottsbluff, NE](https://nursingjobs.now/jobs/armstaffing/travel-rn-dialysis-scottsbluff-ne-2069-est-wkly-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $2,070/wk |  | 13 weeks, days | Dec 22 |
+| ARMStaffing | [Travel RN Dialysis - Scottsbluff, NE - $2069 Est. Wkly - Scottsbluff, NE](https://nursingjobs.now/jobs/armstaffing/travel-rn-dialysis-scottsbluff-ne-2069-est-wkly-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | Scottsbluff, NE | $2,070/wk |  | 13 weeks, days | Dec 22 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE and 25 more | $1,570-$2,919/wk |  | 13 weeks | Dec 22 |
 | Triage Staffing | [Travel Registered Nurse Med Surg RN - Hastings, NE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-hastings-ne?utm_source=github&utm_medium=travel-jobs-list) | Hastings, NE | $2,049/wk |  | 13 weeks | Dec 22 |
 | Ventura MedStaff | [Travel Registered Nurse - PICU - Boys Town, NE](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-picu-boys-town-ne?utm_source=github&utm_medium=travel-jobs-list) | Boys Town, NE | $2,446/wk |  |  | Dec 22 |

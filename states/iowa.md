@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Iowa (2027)"
-description: "797 open travel nurse jobs in Iowa, at Advantis Medical, Stone Harbor Staffing Group (Tidepoint), TotalMed and others, with the pay each posting states. Updated every day."
+description: "797 open travel nurse jobs in Iowa, at Stone Harbor Staffing Group (Tidepoint), Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Iowa (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Iowa by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=IA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Des Moines](../cities/des-moines-ia.md) (20), [Mason City](../cities/mason-city-ia.md) (15), [West Burlington](../cities/west-burlington-ia.md) (10), [Waterloo](../cities/waterloo-ia.md) (6)
 
 ## RNs and LPNs
 

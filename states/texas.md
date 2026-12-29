@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Texas (2027)"
-description: "3,188 open travel nurse jobs in Texas, at TotalMed, ARMStaffing, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "3,188 open travel nurse jobs in Texas, at Gifted Healthcare, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Texas (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Texas by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=TX&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [San Antonio](../cities/san-antonio-tx.md) (11), [Dallas](../cities/dallas-tx.md) (9), [El Paso](../cities/el-paso-tx.md) (6), [Kyle](../cities/kyle-tx.md) (6), [Austin](../cities/austin-tx.md) (5)
 
 ## RNs and LPNs
 
@@ -53,16 +55,16 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [Outpatient Clinic Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/outpatient-clinic-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX and 17 more | $1,449-$2,777/wk |  | 8 weeks, days | Dec 29 |
 | OneStaff Medical | [Travel Registered Nurse RN Case Manager - Dallas, TX](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-case-manager-dallas-tx?utm_source=github&utm_medium=travel-jobs-list) | Dallas, TX | $1,595/wk |  |  | Dec 29 |
 | Supplemental Health Care | [Travel Doctors Office Registered Nurse - Dallas, TX](https://nursingjobs.now/jobs/supplemental-healthcare/travel-doctors-office-registered-nurse-dallas-tx?utm_source=github&utm_medium=travel-jobs-list) | Dallas, TX | $1,519-$1,669/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN ER — Austin, TX — $1690 Est. Wkly - Austin, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-austin-tx-1690-est-wkly-austin-tx?utm_source=github&utm_medium=travel-jobs-list) | Austin, TX | $1,690/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — Corpus Christi, TX — $1975 Est. Wkly - Corpus Christi, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-corpus-christi-tx-1975-est-wkly-corpus-christi-tx?utm_source=github&utm_medium=travel-jobs-list) | Corpus Christi, TX | $1,976/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — El Paso, TX — $1686 Est. Wkly - El Paso, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-el-paso-tx-1686-est-wkly-el-paso-tx?utm_source=github&utm_medium=travel-jobs-list) | El Paso, TX | $1,687/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — San Antonio, TX — $2201 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-san-antonio-tx-2201-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $2,202/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ER — San Antonio, TX — $2299 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-san-antonio-tx-2299-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $2,299/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ICU — Lewisville, TX — $1686 Est. Wkly - Lewisville, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-lewisville-tx-1686-est-wkly-lewisville-tx?utm_source=github&utm_medium=travel-jobs-list) | Lewisville, TX | $1,687/wk |  | 13 weeks, nights | Dec 29 |
-| ARMStaffing | [Travel RN ICU — San Antonio, TX — $1693 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-san-antonio-tx-1693-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $1,694/wk |  | 13 weeks, 36 hours a week | Dec 29 |
-| ARMStaffing | [Travel RN Interventional Radiology — San Antonio, TX — $2413 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-interventional-radiology-san-antonio-tx-2413-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $2,413/wk |  | 13 weeks, days | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — El Paso, TX — $1560 Est. Wkly - El Paso, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-el-paso-tx-1560-est-wkly-el-paso-tx?utm_source=github&utm_medium=travel-jobs-list) | El Paso, TX | $1,561/wk |  | 13 weeks, 36 hours a week, nights | Dec 29 |
-| ARMStaffing | [Travel RN MedSurg — Georgetown, TX — $1560 Est. Wkly - Georgetown, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-georgetown-tx-1560-est-wkly-georgetown-tx?utm_source=github&utm_medium=travel-jobs-list) | Georgetown, TX | $1,561/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Austin, TX - $1690 Est. Wkly - Austin, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-austin-tx-1690-est-wkly-austin-tx?utm_source=github&utm_medium=travel-jobs-list) | Austin, TX | $1,690/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - Corpus Christi, TX - $1975 Est. Wkly - Corpus Christi, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-corpus-christi-tx-1975-est-wkly-corpus-christi-tx?utm_source=github&utm_medium=travel-jobs-list) | Corpus Christi, TX | $1,976/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - El Paso, TX - $1686 Est. Wkly - El Paso, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-el-paso-tx-1686-est-wkly-el-paso-tx?utm_source=github&utm_medium=travel-jobs-list) | El Paso, TX | $1,687/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - San Antonio, TX - $2201 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-san-antonio-tx-2201-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $2,202/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ER - San Antonio, TX - $2299 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-san-antonio-tx-2299-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $2,299/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ICU - Lewisville, TX - $1686 Est. Wkly - Lewisville, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-lewisville-tx-1686-est-wkly-lewisville-tx?utm_source=github&utm_medium=travel-jobs-list) | Lewisville, TX | $1,687/wk |  | 13 weeks, nights | Dec 29 |
+| ARMStaffing | [Travel RN ICU - San Antonio, TX - $1693 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-san-antonio-tx-1693-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $1,694/wk |  | 13 weeks, 36 hours a week | Dec 29 |
+| ARMStaffing | [Travel RN Interventional Radiology - San Antonio, TX - $2413 Est. Wkly - San Antonio, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-interventional-radiology-san-antonio-tx-2413-est-wkly-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $2,413/wk |  | 13 weeks, days | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - El Paso, TX - $1560 Est. Wkly - El Paso, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-el-paso-tx-1560-est-wkly-el-paso-tx?utm_source=github&utm_medium=travel-jobs-list) | El Paso, TX | $1,561/wk |  | 13 weeks, 36 hours a week, nights | Dec 29 |
+| ARMStaffing | [Travel RN MedSurg - Georgetown, TX - $1560 Est. Wkly - Georgetown, TX](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-georgetown-tx-1560-est-wkly-georgetown-tx?utm_source=github&utm_medium=travel-jobs-list) | Georgetown, TX | $1,561/wk |  | 13 weeks, nights | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Houston, TX and 427 more | $1,367-$3,931/wk |  | 8 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Eagle Pass, TX and 163 more | $1,472-$4,049/wk |  | 13 weeks | Dec 29 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Psychiatric](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-psychiatric?utm_source=github&utm_medium=travel-jobs-list) | Big Spring, TX and 29 more | $1,378-$2,855/wk |  | 13 weeks | Dec 29 |

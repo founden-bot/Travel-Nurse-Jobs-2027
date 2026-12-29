@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Virginia (2027)"
-description: "1,506 open travel nurse jobs in Virginia, at Advantis Medical, TotalMed, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,506 open travel nurse jobs in Virginia, at TotalMed, Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Virginia (2027)
@@ -10,6 +10,8 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
 [New travel nurse jobs in Virginia by email, once a week](https://nursingjobs.now/job-alerts?alert=travel&state=VA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+By city: [Salem](../cities/salem-va.md) (25), [Richmond](../cities/richmond-va.md) (13), [Front Royal](../cities/front-royal-va.md) (6), [Chesapeake](../cities/chesapeake-va.md) (5)
 
 ## RNs and LPNs
 
@@ -39,8 +41,8 @@ Contracts that have already started are left out. The newest come first, with a 
 | Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Richmond, VA and 55 more | $1,009-$3,158/wk |  | 13 weeks, nights | Dec 29 |
 | Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Dulles, VA and 153 more | $1,319-$3,289/wk |  | 13 weeks | Dec 29 |
 | Supplemental Health Care | [Travel NICU RN - Registered Nurse - Warrenton, VA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-nicu-rn-registered-nurse-warrenton-va?utm_source=github&utm_medium=travel-jobs-list) | Warrenton, VA | $2,252-$2,423/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN OR — Richmond, VA — $2379 Est. Wkly - Richmond, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-richmond-va-2379-est-wkly-richmond-va?utm_source=github&utm_medium=travel-jobs-list) | Richmond, VA | $2,379/wk |  | 13 weeks | Dec 29 |
-| ARMStaffing | [Travel RN Pediatric — Richmond, VA — $1889 Est. Wkly - Richmond, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pediatric-richmond-va-1889-est-wkly-richmond-va?utm_source=github&utm_medium=travel-jobs-list) | Richmond, VA | $1,890/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN OR - Richmond, VA - $2379 Est. Wkly - Richmond, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-richmond-va-2379-est-wkly-richmond-va?utm_source=github&utm_medium=travel-jobs-list) | Richmond, VA | $2,379/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN Pediatric - Richmond, VA - $1889 Est. Wkly - Richmond, VA](https://nursingjobs.now/jobs/armstaffing/travel-rn-pediatric-richmond-va-1889-est-wkly-richmond-va?utm_source=github&utm_medium=travel-jobs-list) | Richmond, VA | $1,890/wk |  | 13 weeks | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – Home Health - Roanoke, VA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-home-health-roanoke-va?utm_source=github&utm_medium=travel-jobs-list) | Roanoke, VA | $2,103/wk |  |  | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – ICU - Hopewell, VA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-icu-hopewell-va?utm_source=github&utm_medium=travel-jobs-list) | Hopewell, VA | $2,032/wk |  |  | Dec 29 |
 | Tact Medical Staffing | [Travel Registered Nurse – ICU - Richmond, VA](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-icu-richmond-va?utm_source=github&utm_medium=travel-jobs-list) | Richmond, VA | $2,032/wk |  |  | Dec 29 |

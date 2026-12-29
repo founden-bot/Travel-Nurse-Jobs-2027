@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Minnesota (2027)"
-description: "442 open travel nurse jobs in Minnesota, at TRS Healthcare, TotalMed, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "442 open travel nurse jobs in Minnesota, at TotalMed, TRS Healthcare, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Minnesota (2027)

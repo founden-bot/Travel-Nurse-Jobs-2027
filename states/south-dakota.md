@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in South Dakota (2027)"
-description: "235 open travel nurse jobs in South Dakota, at Cross Country Healthcare, Triage Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "235 open travel nurse jobs in South Dakota, at American Traveler, Triage Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in South Dakota (2027)

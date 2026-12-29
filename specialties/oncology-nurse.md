@@ -1,0 +1,44 @@
+---
+title: "Travel Oncology Nurse Jobs (2027)"
+description: "29 open travel contracts whose title says Oncology nurse, with the place and the pay each posting states. Updated every day."
+---
+
+# Travel Oncology Nurse Jobs (2027)
+
+**29 open jobs whose title names this work, in 27 states and Washington, DC. Updated Dec 29, 2026.**
+
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+
+[Oncology nurse pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
+
+| Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
+|---|---|---|---|---|---|---|
+| ARMStaffing | [Travel RN Oncology — Brooklyn, NY — $2768 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-brooklyn-ny-2768-est-wkly-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,768/wk |  | 13 weeks | Dec 29 |
+| ARMStaffing | [Travel RN Oncology — Brooklyn, NY — $2777 Est. Wkly - Brooklyn, NY](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-brooklyn-ny-2777-est-wkly-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,778/wk |  | 13 weeks | Dec 29 |
+| Gifted Healthcare | [Travel Oncology Registered Nurse (RN) job in Baltimore, MD - Baltimore, MD](https://nursingjobs.now/jobs/gifted-healthcare/travel-oncology-registered-nurse-rn-job-in-baltimore-md-baltimore-md?utm_source=github&utm_medium=travel-jobs-list) | Baltimore, MD |  |  |  | Dec 29 |
+| Gifted Healthcare | [Travel Oncology Registered Nurse (RN) job in Dallas, TX - Dallas, TX](https://nursingjobs.now/jobs/gifted-healthcare/travel-oncology-registered-nurse-rn-job-in-dallas-tx-dallas-tx?utm_source=github&utm_medium=travel-jobs-list) | Dallas, TX |  |  |  | Dec 29 |
+| Supplemental Health Care | [Travel Oncology Registered Nurse - Columbia, TN](https://nursingjobs.now/jobs/supplemental-healthcare/travel-oncology-registered-nurse-columbia-tn?utm_source=github&utm_medium=travel-jobs-list) | Columbia, TN | $1,651-$1,798/wk |  | 8 weeks | Dec 29 |
+| TotalMed | [Travel RN - Oncology](https://nursingjobs.now/jobs/totalmed/travel-rn-oncology?utm_source=github&utm_medium=travel-jobs-list) | Tucson, AZ and 42 more | $2,407-$4,021/wk |  |  | Dec 29 |
+| ARMStaffing | [Travel RN Oncology — Newark, NJ — $2480 Est. Wkly - Newark, NJ](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-newark-nj-2480-est-wkly-newark-nj?utm_source=github&utm_medium=travel-jobs-list) | Newark, NJ | $2,481/wk |  | 13 weeks, 36 hours a week, nights | Dec 28 |
+| Advantis Medical | [Oncology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/oncology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK and 45 more | $1,156-$3,399/wk |  | 13 weeks, nights | Dec 28 |
+| Cross Country Healthcare | [Travel Registered Nurse - Oncology Clinic - Brooklyn, NY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-oncology-clinic-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,585-$2,868/wk | Jan 20 | 13 weeks, 34 hours a week, days | Dec 28 |
+| OneStaff Medical | [Travel Registered Nurse RN Oncology - Baltimore, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-oncology-baltimore-md?utm_source=github&utm_medium=travel-jobs-list) | Baltimore, MD | $1,925-$2,170/wk |  |  | Dec 28 |
+| OneStaff Medical | [Travel Registered Nurse RN Oncology - New Haven, CT](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-oncology-new-haven-ct?utm_source=github&utm_medium=travel-jobs-list) | New Haven, CT | $1,962-$3,461/wk |  |  | Dec 28 |
+| Supplemental Health Care | [Travel Oncology Registered Nurse - Baltimore, MD](https://nursingjobs.now/jobs/supplemental-healthcare/travel-oncology-registered-nurse-baltimore-md?utm_source=github&utm_medium=travel-jobs-list) | Baltimore, MD | $1,904-$2,099/wk |  | 13 weeks | Dec 28 |
+| Supplemental Health Care | [Travel Oncology Registered Nurse - Billings, MT](https://nursingjobs.now/jobs/supplemental-healthcare/travel-oncology-registered-nurse-billings-mt?utm_source=github&utm_medium=travel-jobs-list) | Billings, MT | $2,074-$2,252/wk |  | 13 weeks | Dec 28 |
+| Supplemental Health Care | [Travel Oncology Registered Nurse - Brooklyn, NY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-oncology-registered-nurse-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,275-$2,815/wk |  | 13 weeks | Dec 28 |
+| TRS Healthcare | [Travel Registered Nurse - Oncology - Saint Paul, MN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-oncology-saint-paul-mn?utm_source=github&utm_medium=travel-jobs-list) | St. Paul, MN | $2,327/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 28 |
+| Triage Staffing | [Travel Registered Nurse Oncology RN - New Haven, CT](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-oncology-rn-new-haven-ct?utm_source=github&utm_medium=travel-jobs-list) | New Haven, CT | $2,201-$3,787/wk |  | 8 weeks | Dec 28 |
+| Trustaff | [Travel Bone Marrow Transplant - RN - New Haven, CT](https://nursingjobs.now/jobs/trustaff/travel-bone-marrow-transplant-rn-new-haven-ct?utm_source=github&utm_medium=travel-jobs-list) | New Haven, CT | $3,098-$3,810/wk |  | 8 weeks, 48 hours a week, nights | Dec 28 |
+| ARMStaffing | [Travel RN Oncology — Hurricane, WV — $2059 Est. Wkly - Hurricane, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-hurricane-wv-2059-est-wkly-hurricane-wv?utm_source=github&utm_medium=travel-jobs-list) | Hurricane, WV | $2,059/wk |  | 13 weeks, 40 hours a week, days | Dec 27 |
+| Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Saint Paul, MN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-saint-paul-mn?utm_source=github&utm_medium=travel-jobs-list) | St. Paul, MN | $1,859-$2,078/wk |  |  | Dec 27 |
+| Supplemental Health Care | [Travel Oncology Registered Nurse - Grand Junction, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-oncology-registered-nurse-grand-junction-co?utm_source=github&utm_medium=travel-jobs-list) | Grand Junction, CO | $2,093-$2,264/wk |  | 13 weeks | Dec 27 |
+| Triage Staffing | [Travel Registered Nurse Oncology RN - Cheyenne, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-oncology-rn-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,409/wk |  | 13 weeks | Dec 25 |
+| OneStaff Medical | [Travel Registered Nurse RN Oncology - Lewiston, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-oncology-lewiston-me?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ME | $2,191/wk |  |  | Dec 24 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Oncology](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-oncology?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC and 77 more | $1,143-$3,448/wk |  | 13 weeks | Dec 23 |
+| Triage Staffing | [Travel Registered Nurse Oncology RN - Washington, DC](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-oncology-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $1,928-$2,193/wk |  | 13 weeks | Dec 20 |
+| Triage Staffing | [Travel Registered Nurse Oncology RN - Westerly, RI](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-oncology-rn-westerly-ri?utm_source=github&utm_medium=travel-jobs-list) | Westerly, RI | $2,309/wk |  | 13 weeks | Dec 20 |
+| Cross Country Healthcare | [Travel Registered Nurse - Oncology Clinic - Cheyenne, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-oncology-clinic-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,397/wk | Jan 11 | 13 weeks, 36 hours a week, days | Dec 17 |
+| OneStaff Medical | [Travel Registered Nurse RN Oncology - Westerly, RI](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-oncology-westerly-ri?utm_source=github&utm_medium=travel-jobs-list) | Westerly, RI | $2,188/wk |  |  | Dec 15 |
+| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Medical Oncology](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-medical-oncology?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,512-$2,762/wk |  | 13 weeks | Dec 15 |
+| Supplemental Health Care | [Travel Oncology Registered Nurse - Washington, DC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-oncology-registered-nurse-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,244-$2,487/wk |  | 13 weeks | Dec 14 |

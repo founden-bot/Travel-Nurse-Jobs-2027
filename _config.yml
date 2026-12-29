@@ -1,0 +1,11 @@
+title: "Travel Nurse Jobs by State, 2027"
+description: "Travel nurse jobs in every US state, 2027: open RN, LPN and NP travel contracts by state, specialty, agency and start month, with weekly pay, weeks and hours. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /Travel-Nurse-Jobs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py

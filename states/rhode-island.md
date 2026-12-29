@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Rhode Island (2027)"
-description: "72 open travel nurse jobs in Rhode Island, at Trustaff, Soliant Health, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "72 open travel nurse jobs in Rhode Island, at Soliant Health, Trustaff, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Rhode Island (2027)

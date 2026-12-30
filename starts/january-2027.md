@@ -1,11 +1,11 @@
 ---
 title: "Travel Nurse Jobs Starting January 2027"
-description: "428 open travel nurse contracts that start in January 2027, with weekly pay, weeks and hours. Updated every day."
+description: "429 open travel nurse contracts that start in January 2027, with weekly pay, weeks and hours. Updated every day."
 ---
 
 # Travel Nurse Jobs Starting January 2027
 
-**428 open contracts whose posting says they start in January 2027. Updated Dec 29, 2026.**
+**429 open contracts whose posting says they start in January 2027. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "5 open travel nurse jobs in Canton, Ohio, with the pay each postin
 
 # Travel Nurse Jobs in Canton, OH (2027)
 
-**5 open travel nurse jobs in Canton, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/travel-healthcare-jobs/ohio?utm_source=github&utm_medium=travel-jobs-list).
+**5 open travel nurse jobs in Canton, OH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Ohio, with filters](https://nursingjobs.now/travel-healthcare-jobs/ohio?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Canton](https://nursingjobs.now/travel-nurse-pay/ohio/canton?utm_source=github&utm_medium=travel-jobs-list): $2,240 a week in the middle of 32 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -15,6 +15,8 @@ By city: [Portland](../cities/portland-or.md) (32), [Ontario](../cities/ontario-
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Portland, OR](https://nursingjobs.now/travel-nurse-pay/oregon/portland?utm_source=github&utm_medium=travel-jobs-list) ($2,423 a week), [Salem, OR](https://nursingjobs.now/travel-nurse-pay/oregon/salem?utm_source=github&utm_medium=travel-jobs-list) ($2,214 a week), [Medford, OR](https://nursingjobs.now/travel-nurse-pay/oregon/medford?utm_source=github&utm_medium=travel-jobs-list) ($2,269 a week), [Hermiston, OR](https://nursingjobs.now/travel-nurse-pay/oregon/hermiston?utm_source=github&utm_medium=travel-jobs-list) ($2,647 a week).
+
 **496 open in Oregon. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/oregon?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

@@ -5,7 +5,7 @@ description: "12 open travel nurse jobs in Marietta, Georgia, with the pay each 
 
 # Travel Nurse Jobs in Marietta, GA (2027)
 
-**12 open travel nurse jobs in Marietta, GA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/travel-healthcare-jobs/georgia?utm_source=github&utm_medium=travel-jobs-list).
+**12 open travel nurse jobs in Marietta, GA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/travel-healthcare-jobs/georgia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Marietta](https://nursingjobs.now/travel-nurse-pay/georgia/marietta?utm_source=github&utm_medium=travel-jobs-list): $1,897 a week in the middle of 92 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

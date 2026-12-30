@@ -15,6 +15,8 @@ By city: [Bismarck](../cities/bismarck-nd.md) (16), [Fargo](../cities/fargo-nd.m
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Bismarck, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/bismarck?utm_source=github&utm_medium=travel-jobs-list) ($2,228 a week), [Fargo, ND](https://nursingjobs.now/travel-nurse-pay/north-dakota/fargo?utm_source=github&utm_medium=travel-jobs-list) ($2,561 a week).
+
 **292 open in North Dakota. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-dakota?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

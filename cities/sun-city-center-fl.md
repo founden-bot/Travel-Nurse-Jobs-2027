@@ -5,7 +5,7 @@ description: "6 open travel nurse jobs in Sun City Center, Florida, with the pay
 
 # Travel Nurse Jobs in Sun City Center, FL (2027)
 
-**6 open travel nurse jobs in Sun City Center, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/travel-healthcare-jobs/florida?utm_source=github&utm_medium=travel-jobs-list).
+**6 open travel nurse jobs in Sun City Center, FL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Florida, with filters](https://nursingjobs.now/travel-healthcare-jobs/florida?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Sun City Center](https://nursingjobs.now/travel-nurse-pay/florida/sun-city-center?utm_source=github&utm_medium=travel-jobs-list): $1,689 a week in the middle of 29 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

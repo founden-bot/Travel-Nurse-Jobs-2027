@@ -5,7 +5,7 @@ description: "10 open travel nurse jobs in Honolulu, Hawaii, with the pay each p
 
 # Travel Nurse Jobs in Honolulu, HI (2027)
 
-**10 open travel nurse jobs in Honolulu, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/travel-healthcare-jobs/hawaii?utm_source=github&utm_medium=travel-jobs-list).
+**10 open travel nurse jobs in Honolulu, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/travel-healthcare-jobs/hawaii?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Honolulu](https://nursingjobs.now/travel-nurse-pay/hawaii/honolulu?utm_source=github&utm_medium=travel-jobs-list): $2,856 a week in the middle of 36 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

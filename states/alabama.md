@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alabama (2027)"
-description: "318 open travel nurse jobs in Alabama, at Gifted Healthcare, Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "318 open travel nurse jobs in Alabama, at ARMStaffing, Supplemental Health Care, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alabama (2027)
@@ -12,6 +12,8 @@ Contracts that have already started are left out. The newest come first, with a 
 [New travel nurse jobs in Alabama by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AL&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Birmingham](../cities/birmingham-al.md) (16), [Gadsden](../cities/gadsden-al.md) (15), [Florence](../cities/florence-al.md) (12), [Dothan](../cities/dothan-al.md) (9), [Anniston](../cities/anniston-al.md) (6), [Enterprise](../cities/enterprise-al.md) (5), [Montgomery](../cities/montgomery-al.md) (5)
+
+What travel nurses are paid by city, the middle of the open postings: [Birmingham, AL](https://nursingjobs.now/travel-nurse-pay/alabama/birmingham?utm_source=github&utm_medium=travel-jobs-list) ($1,882 a week), [Gadsden, AL](https://nursingjobs.now/travel-nurse-pay/alabama/gadsden?utm_source=github&utm_medium=travel-jobs-list) ($1,915 a week), [Dothan, AL](https://nursingjobs.now/travel-nurse-pay/alabama/dothan?utm_source=github&utm_medium=travel-jobs-list) ($1,928 a week), [Florence, AL](https://nursingjobs.now/travel-nurse-pay/alabama/florence?utm_source=github&utm_medium=travel-jobs-list) ($1,770 a week), [Tuscaloosa, AL](https://nursingjobs.now/travel-nurse-pay/alabama/tuscaloosa?utm_source=github&utm_medium=travel-jobs-list) ($1,913 a week).
 
 **318 open in Alabama. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/alabama?utm_source=github&utm_medium=travel-jobs-list).
 

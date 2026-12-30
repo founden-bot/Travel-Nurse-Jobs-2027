@@ -5,7 +5,7 @@ description: "9 open travel nurse jobs in Kealakekua, Hawaii, with the pay each 
 
 # Travel Nurse Jobs in Kealakekua, HI (2027)
 
-**9 open travel nurse jobs in Kealakekua, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/travel-healthcare-jobs/hawaii?utm_source=github&utm_medium=travel-jobs-list).
+**9 open travel nurse jobs in Kealakekua, HI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Hawaii, with filters](https://nursingjobs.now/travel-healthcare-jobs/hawaii?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Kealakekua](https://nursingjobs.now/travel-nurse-pay/hawaii/kealakekua?utm_source=github&utm_medium=travel-jobs-list): $2,304 a week in the middle of 25 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

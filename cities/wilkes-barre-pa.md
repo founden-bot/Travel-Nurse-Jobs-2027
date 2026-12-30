@@ -5,7 +5,7 @@ description: "7 open travel nurse jobs in Wilkes-Barre, Pennsylvania, with the p
 
 # Travel Nurse Jobs in Wilkes-Barre, PA (2027)
 
-**7 open travel nurse jobs in Wilkes-Barre, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/travel-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=travel-jobs-list).
+**7 open travel nurse jobs in Wilkes-Barre, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/travel-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Wilkes-Barre](https://nursingjobs.now/travel-nurse-pay/pennsylvania/wilkes-barre?utm_source=github&utm_medium=travel-jobs-list): $2,314 a week in the middle of 26 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

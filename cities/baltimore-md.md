@@ -5,7 +5,7 @@ description: "28 open travel nurse jobs in Baltimore, Maryland, with the pay eac
 
 # Travel Nurse Jobs in Baltimore, MD (2027)
 
-**28 open travel nurse jobs in Baltimore, MD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Maryland, with filters](https://nursingjobs.now/travel-healthcare-jobs/maryland?utm_source=github&utm_medium=travel-jobs-list).
+**28 open travel nurse jobs in Baltimore, MD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Maryland, with filters](https://nursingjobs.now/travel-healthcare-jobs/maryland?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Baltimore](https://nursingjobs.now/travel-nurse-pay/maryland/baltimore?utm_source=github&utm_medium=travel-jobs-list): $2,257 a week in the middle of 187 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

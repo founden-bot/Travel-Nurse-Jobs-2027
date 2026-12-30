@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Wyoming (2027)"
-description: "125 open travel nurse jobs in Wyoming, at Cross Country Healthcare, Triage Staffing, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "125 open travel nurse jobs in Wyoming, at Cross Country Healthcare, OneStaff Medical, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wyoming (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Lander](../cities/lander-wy.md) (19), [Casper](../cities/casper-wy.md) (11), [Cody](../cities/cody-wy.md) (11), [Cheyenne](../cities/cheyenne-wy.md) (9), [Rock Springs](../cities/rock-springs-wy.md) (8), [Gillette](../cities/gillette-wy.md) (7)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Lander, WY](https://nursingjobs.now/travel-nurse-pay/wyoming/lander?utm_source=github&utm_medium=travel-jobs-list) ($2,040 a week).
 
 **124 open in Wyoming. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
 

@@ -5,7 +5,7 @@ description: "5 open travel nurse jobs in New Brunswick, New Jersey, with the pa
 
 # Travel Nurse Jobs in New Brunswick, NJ (2027)
 
-**5 open travel nurse jobs in New Brunswick, NJ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New Jersey, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-jersey?utm_source=github&utm_medium=travel-jobs-list).
+**5 open travel nurse jobs in New Brunswick, NJ, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New Jersey, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-jersey?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in New Brunswick](https://nursingjobs.now/travel-nurse-pay/new-jersey/new-brunswick?utm_source=github&utm_medium=travel-jobs-list): $2,357 a week in the middle of 102 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "15 open travel nurse jobs in Gadsden, Alabama, with the pay each p
 
 # Travel Nurse Jobs in Gadsden, AL (2027)
 
-**15 open travel nurse jobs in Gadsden, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/travel-healthcare-jobs/alabama?utm_source=github&utm_medium=travel-jobs-list).
+**15 open travel nurse jobs in Gadsden, AL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alabama, with filters](https://nursingjobs.now/travel-healthcare-jobs/alabama?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Gadsden](https://nursingjobs.now/travel-nurse-pay/alabama/gadsden?utm_source=github&utm_medium=travel-jobs-list): $1,915 a week in the middle of 59 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "42 open travel nurse jobs in Salt Lake City, Utah, with the pay ea
 
 # Travel Nurse Jobs in Salt Lake City, UT (2027)
 
-**42 open travel nurse jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/travel-healthcare-jobs/utah?utm_source=github&utm_medium=travel-jobs-list).
+**42 open travel nurse jobs in Salt Lake City, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/travel-healthcare-jobs/utah?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Salt Lake City](https://nursingjobs.now/travel-nurse-pay/utah/salt-lake-city?utm_source=github&utm_medium=travel-jobs-list): $1,926 a week in the middle of 53 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

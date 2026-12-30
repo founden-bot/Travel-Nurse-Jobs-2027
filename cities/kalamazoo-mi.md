@@ -5,7 +5,7 @@ description: "9 open travel nurse jobs in Kalamazoo, Michigan, with the pay each
 
 # Travel Nurse Jobs in Kalamazoo, MI (2027)
 
-**9 open travel nurse jobs in Kalamazoo, MI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Michigan, with filters](https://nursingjobs.now/travel-healthcare-jobs/michigan?utm_source=github&utm_medium=travel-jobs-list).
+**9 open travel nurse jobs in Kalamazoo, MI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Michigan, with filters](https://nursingjobs.now/travel-healthcare-jobs/michigan?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Kalamazoo](https://nursingjobs.now/travel-nurse-pay/michigan/kalamazoo?utm_source=github&utm_medium=travel-jobs-list): $2,118 a week in the middle of 41 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

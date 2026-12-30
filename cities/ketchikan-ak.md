@@ -5,7 +5,7 @@ description: "5 open travel nurse jobs in Ketchikan, Alaska, with the pay each p
 
 # Travel Nurse Jobs in Ketchikan, AK (2027)
 
-**5 open travel nurse jobs in Ketchikan, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/travel-healthcare-jobs/alaska?utm_source=github&utm_medium=travel-jobs-list).
+**5 open travel nurse jobs in Ketchikan, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/travel-healthcare-jobs/alaska?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Ketchikan](https://nursingjobs.now/travel-nurse-pay/alaska/ketchikan?utm_source=github&utm_medium=travel-jobs-list): $2,421 a week in the middle of 25 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

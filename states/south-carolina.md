@@ -15,6 +15,8 @@ By city: [Columbia](../cities/columbia-sc.md) (22), [Charleston](../cities/charl
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Charleston, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/charleston?utm_source=github&utm_medium=travel-jobs-list) ($1,864 a week), [Florence, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/florence?utm_source=github&utm_medium=travel-jobs-list) ($2,032 a week), [Columbia, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/columbia?utm_source=github&utm_medium=travel-jobs-list) ($2,004 a week), [Orangeburg, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/orangeburg?utm_source=github&utm_medium=travel-jobs-list) ($1,779 a week), [Sumter, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/sumter?utm_source=github&utm_medium=travel-jobs-list) ($2,252 a week), [Rock Hill, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/rock-hill?utm_source=github&utm_medium=travel-jobs-list) ($1,786 a week), [Aiken, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/aiken?utm_source=github&utm_medium=travel-jobs-list) ($2,019 a week), [Anderson, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/anderson?utm_source=github&utm_medium=travel-jobs-list) ($1,817 a week), [Seneca, SC](https://nursingjobs.now/travel-nurse-pay/south-carolina/seneca?utm_source=github&utm_medium=travel-jobs-list) ($1,944 a week).
+
 **758 open in South Carolina. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/south-carolina?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

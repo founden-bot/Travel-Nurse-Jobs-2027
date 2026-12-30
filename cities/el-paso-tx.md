@@ -5,7 +5,7 @@ description: "6 open travel nurse jobs in El Paso, Texas, with the pay each post
 
 # Travel Nurse Jobs in El Paso, TX (2027)
 
-**6 open travel nurse jobs in El Paso, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/travel-healthcare-jobs/texas?utm_source=github&utm_medium=travel-jobs-list).
+**6 open travel nurse jobs in El Paso, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/travel-healthcare-jobs/texas?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in El Paso](https://nursingjobs.now/travel-nurse-pay/texas/el-paso?utm_source=github&utm_medium=travel-jobs-list): $1,834 a week in the middle of 110 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

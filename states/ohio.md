@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Ohio (2027)"
-description: "1,346 open travel nurse jobs in Ohio, at Soliant Health, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,346 open travel nurse jobs in Ohio, at Advantis Medical, Soliant Health, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Ohio (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Columbus](../cities/columbus-oh.md) (26), [Cincinnati](../cities/cincinnati-oh.md) (12), [Canton](../cities/canton-oh.md) (5), [Cleveland](../cities/cleveland-oh.md) (5), [Mayfield Heights](../cities/mayfield-heights-oh.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Columbus, OH](https://nursingjobs.now/travel-nurse-pay/ohio/columbus?utm_source=github&utm_medium=travel-jobs-list) ($2,322 a week), [Cleveland, OH](https://nursingjobs.now/travel-nurse-pay/ohio/cleveland?utm_source=github&utm_medium=travel-jobs-list) ($2,195 a week), [Cincinnati, OH](https://nursingjobs.now/travel-nurse-pay/ohio/cincinnati?utm_source=github&utm_medium=travel-jobs-list) ($2,302 a week), [Zanesville, OH](https://nursingjobs.now/travel-nurse-pay/ohio/zanesville?utm_source=github&utm_medium=travel-jobs-list) ($2,070 a week), [Dayton, OH](https://nursingjobs.now/travel-nurse-pay/ohio/dayton?utm_source=github&utm_medium=travel-jobs-list) ($2,304 a week), [Lima, OH](https://nursingjobs.now/travel-nurse-pay/ohio/lima?utm_source=github&utm_medium=travel-jobs-list) ($2,128 a week), [Akron, OH](https://nursingjobs.now/travel-nurse-pay/ohio/akron?utm_source=github&utm_medium=travel-jobs-list) ($2,391 a week), [Canton, OH](https://nursingjobs.now/travel-nurse-pay/ohio/canton?utm_source=github&utm_medium=travel-jobs-list) ($2,240 a week), [Warrensville Heights, OH](https://nursingjobs.now/travel-nurse-pay/ohio/warrensville-heights?utm_source=github&utm_medium=travel-jobs-list) ($2,068 a week), [Mayfield Heights, OH](https://nursingjobs.now/travel-nurse-pay/ohio/mayfield-heights?utm_source=github&utm_medium=travel-jobs-list) ($2,081 a week), [Youngstown, OH](https://nursingjobs.now/travel-nurse-pay/ohio/youngstown?utm_source=github&utm_medium=travel-jobs-list) ($2,102 a week), [Springfield, OH](https://nursingjobs.now/travel-nurse-pay/ohio/springfield?utm_source=github&utm_medium=travel-jobs-list) ($1,953 a week), [Westerville, OH](https://nursingjobs.now/travel-nurse-pay/ohio/westerville?utm_source=github&utm_medium=travel-jobs-list) ($2,026 a week), [Mason, OH](https://nursingjobs.now/travel-nurse-pay/ohio/mason?utm_source=github&utm_medium=travel-jobs-list) ($2,184 a week), [Middletown, OH](https://nursingjobs.now/travel-nurse-pay/ohio/middletown?utm_source=github&utm_medium=travel-jobs-list) ($2,189 a week), [Toledo, OH](https://nursingjobs.now/travel-nurse-pay/ohio/toledo?utm_source=github&utm_medium=travel-jobs-list) ($2,292 a week).
 
 **1,340 open in Ohio. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/ohio?utm_source=github&utm_medium=travel-jobs-list).
 

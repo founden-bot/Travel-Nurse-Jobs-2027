@@ -5,7 +5,7 @@ description: "25 open travel nurse jobs in Wichita, Kansas, with the pay each po
 
 # Travel Nurse Jobs in Wichita, KS (2027)
 
-**25 open travel nurse jobs in Wichita, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kansas, with filters](https://nursingjobs.now/travel-healthcare-jobs/kansas?utm_source=github&utm_medium=travel-jobs-list).
+**25 open travel nurse jobs in Wichita, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kansas, with filters](https://nursingjobs.now/travel-healthcare-jobs/kansas?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Wichita](https://nursingjobs.now/travel-nurse-pay/kansas/wichita?utm_source=github&utm_medium=travel-jobs-list): $2,126 a week in the middle of 143 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

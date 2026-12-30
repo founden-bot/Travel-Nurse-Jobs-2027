@@ -5,7 +5,7 @@ description: "18 open travel nurse jobs in Philadelphia, Pennsylvania, with the 
 
 # Travel Nurse Jobs in Philadelphia, PA (2027)
 
-**18 open travel nurse jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/travel-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=travel-jobs-list).
+**18 open travel nurse jobs in Philadelphia, PA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Pennsylvania, with filters](https://nursingjobs.now/travel-healthcare-jobs/pennsylvania?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Philadelphia](https://nursingjobs.now/travel-nurse-pay/pennsylvania/philadelphia?utm_source=github&utm_medium=travel-jobs-list): $2,230 a week in the middle of 102 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

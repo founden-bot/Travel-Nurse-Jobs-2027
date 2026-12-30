@@ -5,7 +5,7 @@ description: "8 open travel nurse jobs in Winchester, Massachusetts, with the pa
 
 # Travel Nurse Jobs in Winchester, MA (2027)
 
-**8 open travel nurse jobs in Winchester, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/travel-healthcare-jobs/massachusetts?utm_source=github&utm_medium=travel-jobs-list).
+**8 open travel nurse jobs in Winchester, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/travel-healthcare-jobs/massachusetts?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Winchester](https://nursingjobs.now/travel-nurse-pay/massachusetts/winchester?utm_source=github&utm_medium=travel-jobs-list): $2,536 a week in the middle of 20 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

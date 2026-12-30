@@ -5,7 +5,7 @@ description: "26 open travel nurse jobs in St. Louis, Missouri, with the pay eac
 
 # Travel Nurse Jobs in St. Louis, MO (2027)
 
-**26 open travel nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/travel-healthcare-jobs/missouri?utm_source=github&utm_medium=travel-jobs-list).
+**26 open travel nurse jobs in St. Louis, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/travel-healthcare-jobs/missouri?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in St. Louis](https://nursingjobs.now/travel-nurse-pay/missouri/st-louis?utm_source=github&utm_medium=travel-jobs-list): $2,246 a week in the middle of 202 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

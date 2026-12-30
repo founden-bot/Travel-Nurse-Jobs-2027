@@ -5,7 +5,7 @@ description: "14 open travel nurse jobs in Rutland, Vermont, with the pay each p
 
 # Travel Nurse Jobs in Rutland, VT (2027)
 
-**14 open travel nurse jobs in Rutland, VT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/travel-healthcare-jobs/vermont?utm_source=github&utm_medium=travel-jobs-list).
+**14 open travel nurse jobs in Rutland, VT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Vermont, with filters](https://nursingjobs.now/travel-healthcare-jobs/vermont?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Rutland](https://nursingjobs.now/travel-nurse-pay/vermont/rutland?utm_source=github&utm_medium=travel-jobs-list): $2,768 a week in the middle of 35 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -5,7 +5,7 @@ description: "41 open travel nurse jobs in Reno, Nevada, with the pay each posti
 
 # Travel Nurse Jobs in Reno, NV (2027)
 
-**41 open travel nurse jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/travel-healthcare-jobs/nevada?utm_source=github&utm_medium=travel-jobs-list).
+**41 open travel nurse jobs in Reno, NV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Nevada, with filters](https://nursingjobs.now/travel-healthcare-jobs/nevada?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Reno](https://nursingjobs.now/travel-nurse-pay/nevada/reno?utm_source=github&utm_medium=travel-jobs-list): $2,353 a week in the middle of 89 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

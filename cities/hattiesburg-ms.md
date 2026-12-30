@@ -5,7 +5,7 @@ description: "10 open travel nurse jobs in Hattiesburg, Mississippi, with the pa
 
 # Travel Nurse Jobs in Hattiesburg, MS (2027)
 
-**10 open travel nurse jobs in Hattiesburg, MS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/travel-healthcare-jobs/mississippi?utm_source=github&utm_medium=travel-jobs-list).
+**10 open travel nurse jobs in Hattiesburg, MS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Mississippi, with filters](https://nursingjobs.now/travel-healthcare-jobs/mississippi?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Hattiesburg](https://nursingjobs.now/travel-nurse-pay/mississippi/hattiesburg?utm_source=github&utm_medium=travel-jobs-list): $1,630 a week in the middle of 26 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

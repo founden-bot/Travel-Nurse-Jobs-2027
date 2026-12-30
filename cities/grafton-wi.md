@@ -5,7 +5,7 @@ description: "6 open travel nurse jobs in Grafton, Wisconsin, with the pay each 
 
 # Travel Nurse Jobs in Grafton, WI (2027)
 
-**6 open travel nurse jobs in Grafton, WI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Wisconsin, with filters](https://nursingjobs.now/travel-healthcare-jobs/wisconsin?utm_source=github&utm_medium=travel-jobs-list).
+**6 open travel nurse jobs in Grafton, WI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Wisconsin, with filters](https://nursingjobs.now/travel-healthcare-jobs/wisconsin?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Grafton](https://nursingjobs.now/travel-nurse-pay/wisconsin/grafton?utm_source=github&utm_medium=travel-jobs-list): $2,154 a week in the middle of 20 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

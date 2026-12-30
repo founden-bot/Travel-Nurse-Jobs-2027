@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Indiana (2027)"
-description: "831 open travel nurse jobs in Indiana, at Advantis Medical, TotalMed, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "831 open travel nurse jobs in Indiana, at Advantis Medical, Triage Staffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Indiana (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Indianapolis](../cities/indianapolis-in.md) (19), [Evansville](../cities/evansville-in.md) (11), [Newburgh](../cities/newburgh-in.md) (10), [Fort Wayne](../cities/fort-wayne-in.md) (7), [Anderson](../cities/anderson-in.md) (5), [Lafayette](../cities/lafayette-in.md) (5), [Lebanon](../cities/lebanon-in.md) (5), [Mishawaka](../cities/mishawaka-in.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Indianapolis, IN](https://nursingjobs.now/travel-nurse-pay/indiana/indianapolis?utm_source=github&utm_medium=travel-jobs-list) ($2,074 a week), [Evansville, IN](https://nursingjobs.now/travel-nurse-pay/indiana/evansville?utm_source=github&utm_medium=travel-jobs-list) ($1,987 a week), [Fort Wayne, IN](https://nursingjobs.now/travel-nurse-pay/indiana/fort-wayne?utm_source=github&utm_medium=travel-jobs-list) ($2,210 a week), [Lafayette, IN](https://nursingjobs.now/travel-nurse-pay/indiana/lafayette?utm_source=github&utm_medium=travel-jobs-list) ($2,069 a week), [Newburgh, IN](https://nursingjobs.now/travel-nurse-pay/indiana/newburgh?utm_source=github&utm_medium=travel-jobs-list) ($2,256 a week), [Terre Haute, IN](https://nursingjobs.now/travel-nurse-pay/indiana/terre-haute?utm_source=github&utm_medium=travel-jobs-list) ($2,308 a week), [Jeffersonville, IN](https://nursingjobs.now/travel-nurse-pay/indiana/jeffersonville?utm_source=github&utm_medium=travel-jobs-list) ($2,339 a week), [Bloomington, IN](https://nursingjobs.now/travel-nurse-pay/indiana/bloomington?utm_source=github&utm_medium=travel-jobs-list) ($2,112 a week), [Muncie, IN](https://nursingjobs.now/travel-nurse-pay/indiana/muncie?utm_source=github&utm_medium=travel-jobs-list) ($2,095 a week), [Mishawaka, IN](https://nursingjobs.now/travel-nurse-pay/indiana/mishawaka?utm_source=github&utm_medium=travel-jobs-list) ($2,124 a week).
 
 **818 open in Indiana. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/indiana?utm_source=github&utm_medium=travel-jobs-list).
 

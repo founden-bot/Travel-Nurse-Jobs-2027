@@ -15,6 +15,8 @@ By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (49), [Tulsa](../cities/
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Oklahoma City, OK](https://nursingjobs.now/travel-nurse-pay/oklahoma/oklahoma-city?utm_source=github&utm_medium=travel-jobs-list) ($2,315 a week), [Tulsa, OK](https://nursingjobs.now/travel-nurse-pay/oklahoma/tulsa?utm_source=github&utm_medium=travel-jobs-list) ($2,033 a week), [Lawton, OK](https://nursingjobs.now/travel-nurse-pay/oklahoma/lawton?utm_source=github&utm_medium=travel-jobs-list) ($1,964 a week), [Enid, OK](https://nursingjobs.now/travel-nurse-pay/oklahoma/enid?utm_source=github&utm_medium=travel-jobs-list) ($2,095 a week).
+
 **663 open in Oklahoma. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/oklahoma?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

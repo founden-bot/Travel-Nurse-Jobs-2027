@@ -5,7 +5,7 @@ description: "24 open travel nurse jobs in Warwick, Rhode Island, with the pay e
 
 # Travel Nurse Jobs in Warwick, RI (2027)
 
-**24 open travel nurse jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list).
+**24 open travel nurse jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Warwick](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-jobs-list): $2,655 a week in the middle of 23 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

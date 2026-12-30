@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Hampshire (2027)"
-description: "581 open travel nurse jobs in New Hampshire, at Tact Medical Staffing, Advantis Medical, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "581 open travel nurse jobs in New Hampshire, at Advantis Medical, Tact Medical Staffing, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Hampshire (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Lebanon](../cities/lebanon-nh.md) (34), [Keene](../cities/keene-nh.md) (11), [Claremont](../cities/claremont-nh.md) (10), [Nashua](../cities/nashua-nh.md) (8), [Manchester](../cities/manchester-nh.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Lebanon, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/lebanon?utm_source=github&utm_medium=travel-jobs-list) ($2,710 a week), [Manchester, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/manchester?utm_source=github&utm_medium=travel-jobs-list) ($2,161 a week), [Portsmouth, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/portsmouth?utm_source=github&utm_medium=travel-jobs-list) ($2,257 a week), [Keene, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/keene?utm_source=github&utm_medium=travel-jobs-list) ($2,408 a week), [Derry, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/derry?utm_source=github&utm_medium=travel-jobs-list) ($2,108 a week), [Exeter, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/exeter?utm_source=github&utm_medium=travel-jobs-list) ($2,533 a week), [Claremont, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/claremont?utm_source=github&utm_medium=travel-jobs-list) ($2,297 a week), [Concord, NH](https://nursingjobs.now/travel-nurse-pay/new-hampshire/concord?utm_source=github&utm_medium=travel-jobs-list) ($2,246 a week).
 
 **580 open in New Hampshire. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-hampshire?utm_source=github&utm_medium=travel-jobs-list).
 

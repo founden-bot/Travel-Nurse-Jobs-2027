@@ -5,7 +5,7 @@ description: "7 open travel nurse jobs in Bentonville, Arkansas, with the pay ea
 
 # Travel Nurse Jobs in Bentonville, AR (2027)
 
-**7 open travel nurse jobs in Bentonville, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/travel-healthcare-jobs/arkansas?utm_source=github&utm_medium=travel-jobs-list).
+**7 open travel nurse jobs in Bentonville, AR, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Arkansas, with filters](https://nursingjobs.now/travel-healthcare-jobs/arkansas?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Bentonville](https://nursingjobs.now/travel-nurse-pay/arkansas/bentonville?utm_source=github&utm_medium=travel-jobs-list): $2,023 a week in the middle of 24 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

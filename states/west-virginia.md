@@ -15,6 +15,8 @@ By city: [Morgantown](../cities/morgantown-wv.md) (20), [Ranson](../cities/ranso
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Morgantown, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/morgantown?utm_source=github&utm_medium=travel-jobs-list) ($2,328 a week), [Charleston, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/charleston?utm_source=github&utm_medium=travel-jobs-list) ($2,307 a week), [Parkersburg, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/parkersburg?utm_source=github&utm_medium=travel-jobs-list) ($2,279 a week), [Wheeling, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/wheeling?utm_source=github&utm_medium=travel-jobs-list) ($2,352 a week), [Bridgeport, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/bridgeport?utm_source=github&utm_medium=travel-jobs-list) ($2,252 a week), [Martinsburg, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/martinsburg?utm_source=github&utm_medium=travel-jobs-list) ($2,472 a week), [Weirton, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/weirton?utm_source=github&utm_medium=travel-jobs-list) ($2,252 a week), [Ranson, WV](https://nursingjobs.now/travel-nurse-pay/west-virginia/ranson?utm_source=github&utm_medium=travel-jobs-list) ($2,298 a week).
+
 **486 open in West Virginia. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/west-virginia?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

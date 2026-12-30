@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Mississippi (2027)"
-description: "231 open travel nurse jobs in Mississippi, at Gifted Healthcare, Prime Time Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "231 open travel nurse jobs in Mississippi, at Prime Time Healthcare, Gifted Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Mississippi (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Natchez](../cities/natchez-ms.md) (23), [Jackson](../cities/jackson-ms.md) (11), [Brandon](../cities/brandon-ms.md) (10), [Hattiesburg](../cities/hattiesburg-ms.md) (10), [Flowood](../cities/flowood-ms.md) (9), [Gulfport](../cities/gulfport-ms.md) (7)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Natchez, MS](https://nursingjobs.now/travel-nurse-pay/mississippi/natchez?utm_source=github&utm_medium=travel-jobs-list) ($1,796 a week), [Jackson, MS](https://nursingjobs.now/travel-nurse-pay/mississippi/jackson?utm_source=github&utm_medium=travel-jobs-list) ($1,897 a week), [Flowood, MS](https://nursingjobs.now/travel-nurse-pay/mississippi/flowood?utm_source=github&utm_medium=travel-jobs-list) ($1,729 a week), [Hattiesburg, MS](https://nursingjobs.now/travel-nurse-pay/mississippi/hattiesburg?utm_source=github&utm_medium=travel-jobs-list) ($1,630 a week), [Vicksburg, MS](https://nursingjobs.now/travel-nurse-pay/mississippi/vicksburg?utm_source=github&utm_medium=travel-jobs-list) ($1,836 a week).
 
 **230 open in Mississippi. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/mississippi?utm_source=github&utm_medium=travel-jobs-list).
 

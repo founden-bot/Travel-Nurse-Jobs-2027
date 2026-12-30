@@ -15,6 +15,8 @@ By city: [St. Louis](../cities/st-louis-mo.md) (26), [Springfield](../cities/spr
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [St. Louis, MO](https://nursingjobs.now/travel-nurse-pay/missouri/st-louis?utm_source=github&utm_medium=travel-jobs-list) ($2,246 a week), [Kansas City, MO](https://nursingjobs.now/travel-nurse-pay/missouri/kansas-city?utm_source=github&utm_medium=travel-jobs-list) ($2,088 a week), [Columbia, MO](https://nursingjobs.now/travel-nurse-pay/missouri/columbia?utm_source=github&utm_medium=travel-jobs-list) ($2,164 a week), [Springfield, MO](https://nursingjobs.now/travel-nurse-pay/missouri/springfield?utm_source=github&utm_medium=travel-jobs-list) ($2,044 a week), [Cape Girardeau, MO](https://nursingjobs.now/travel-nurse-pay/missouri/cape-girardeau?utm_source=github&utm_medium=travel-jobs-list) ($1,935 a week), [Independence, MO](https://nursingjobs.now/travel-nurse-pay/missouri/independence?utm_source=github&utm_medium=travel-jobs-list) ($2,108 a week), [Lee's Summit, MO](https://nursingjobs.now/travel-nurse-pay/missouri/lees-summit?utm_source=github&utm_medium=travel-jobs-list) ($1,982 a week), [Chesterfield, MO](https://nursingjobs.now/travel-nurse-pay/missouri/chesterfield?utm_source=github&utm_medium=travel-jobs-list) ($2,241 a week), [St. Charles, MO](https://nursingjobs.now/travel-nurse-pay/missouri/st-charles?utm_source=github&utm_medium=travel-jobs-list) ($2,252 a week).
+
 **1,023 open in Missouri. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/missouri?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

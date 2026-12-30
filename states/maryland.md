@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maryland (2027)"
-description: "533 open travel nurse jobs in Maryland, at American Traveler, ARMStaffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "533 open travel nurse jobs in Maryland, at ARMStaffing, American Traveler, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maryland (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Baltimore](../cities/baltimore-md.md) (28), [Bel Air](../cities/bel-air-md.md) (13), [Crisfield](../cities/crisfield-md.md) (5), [Easton](../cities/easton-md.md) (5), [Glen Burnie](../cities/glen-burnie-md.md) (5), [Randallstown](../cities/randallstown-md.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Baltimore, MD](https://nursingjobs.now/travel-nurse-pay/maryland/baltimore?utm_source=github&utm_medium=travel-jobs-list) ($2,257 a week), [Leonardtown, MD](https://nursingjobs.now/travel-nurse-pay/maryland/leonardtown?utm_source=github&utm_medium=travel-jobs-list) ($2,097 a week), [Clinton, MD](https://nursingjobs.now/travel-nurse-pay/maryland/clinton?utm_source=github&utm_medium=travel-jobs-list) ($2,096 a week), [Towson, MD](https://nursingjobs.now/travel-nurse-pay/maryland/towson?utm_source=github&utm_medium=travel-jobs-list) ($2,218 a week), [Hagerstown, MD](https://nursingjobs.now/travel-nurse-pay/maryland/hagerstown?utm_source=github&utm_medium=travel-jobs-list) ($2,313 a week).
 
 **530 open in Maryland. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/maryland?utm_source=github&utm_medium=travel-jobs-list).
 

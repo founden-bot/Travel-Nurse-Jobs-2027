@@ -15,6 +15,8 @@ By city: [Boise](../cities/boise-id.md) (28), [Pocatello](../cities/pocatello-id
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Boise, ID](https://nursingjobs.now/travel-nurse-pay/idaho/boise?utm_source=github&utm_medium=travel-jobs-list) ($2,185 a week), [Meridian, ID](https://nursingjobs.now/travel-nurse-pay/idaho/meridian?utm_source=github&utm_medium=travel-jobs-list) ($2,538 a week), [Pocatello, ID](https://nursingjobs.now/travel-nurse-pay/idaho/pocatello?utm_source=github&utm_medium=travel-jobs-list) ($2,136 a week).
+
 **210 open in Idaho. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/idaho?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

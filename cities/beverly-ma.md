@@ -5,7 +5,7 @@ description: "6 open travel nurse jobs in Beverly, Massachusetts, with the pay e
 
 # Travel Nurse Jobs in Beverly, MA (2027)
 
-**6 open travel nurse jobs in Beverly, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/travel-healthcare-jobs/massachusetts?utm_source=github&utm_medium=travel-jobs-list).
+**6 open travel nurse jobs in Beverly, MA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Massachusetts, with filters](https://nursingjobs.now/travel-healthcare-jobs/massachusetts?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Beverly](https://nursingjobs.now/travel-nurse-pay/massachusetts/beverly?utm_source=github&utm_medium=travel-jobs-list): $2,734 a week in the middle of 47 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

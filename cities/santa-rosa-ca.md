@@ -5,7 +5,7 @@ description: "7 open travel nurse jobs in Santa Rosa, California, with the pay e
 
 # Travel Nurse Jobs in Santa Rosa, CA (2027)
 
-**7 open travel nurse jobs in Santa Rosa, CA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/travel-healthcare-jobs/california?utm_source=github&utm_medium=travel-jobs-list).
+**7 open travel nurse jobs in Santa Rosa, CA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in California, with filters](https://nursingjobs.now/travel-healthcare-jobs/california?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Santa Rosa](https://nursingjobs.now/travel-nurse-pay/california/santa-rosa?utm_source=github&utm_medium=travel-jobs-list): $2,438 a week in the middle of 66 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

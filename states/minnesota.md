@@ -15,6 +15,8 @@ By city: [St. Paul](../cities/st-paul-mn.md) (15), [Pine River](../cities/pine-r
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Minneapolis, MN](https://nursingjobs.now/travel-nurse-pay/minnesota/minneapolis?utm_source=github&utm_medium=travel-jobs-list) ($2,605 a week), [St. Paul, MN](https://nursingjobs.now/travel-nurse-pay/minnesota/st-paul?utm_source=github&utm_medium=travel-jobs-list) ($2,568 a week), [Duluth, MN](https://nursingjobs.now/travel-nurse-pay/minnesota/duluth?utm_source=github&utm_medium=travel-jobs-list) ($2,278 a week).
+
 **440 open in Minnesota. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/minnesota?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

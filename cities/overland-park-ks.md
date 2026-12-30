@@ -5,7 +5,7 @@ description: "17 open travel nurse jobs in Overland Park, Kansas, with the pay e
 
 # Travel Nurse Jobs in Overland Park, KS (2027)
 
-**17 open travel nurse jobs in Overland Park, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kansas, with filters](https://nursingjobs.now/travel-healthcare-jobs/kansas?utm_source=github&utm_medium=travel-jobs-list).
+**17 open travel nurse jobs in Overland Park, KS, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kansas, with filters](https://nursingjobs.now/travel-healthcare-jobs/kansas?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Overland Park](https://nursingjobs.now/travel-nurse-pay/kansas/overland-park?utm_source=github&utm_medium=travel-jobs-list): $1,950 a week in the middle of 101 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

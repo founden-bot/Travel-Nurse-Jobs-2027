@@ -5,7 +5,7 @@ description: "5 open travel nurse jobs in Athens, Tennessee, with the pay each p
 
 # Travel Nurse Jobs in Athens, TN (2027)
 
-**5 open travel nurse jobs in Athens, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/travel-healthcare-jobs/tennessee?utm_source=github&utm_medium=travel-jobs-list).
+**5 open travel nurse jobs in Athens, TN, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Tennessee, with filters](https://nursingjobs.now/travel-healthcare-jobs/tennessee?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Athens](https://nursingjobs.now/travel-nurse-pay/tennessee/athens?utm_source=github&utm_medium=travel-jobs-list): $1,930 a week in the middle of 20 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

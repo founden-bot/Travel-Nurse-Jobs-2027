@@ -5,7 +5,7 @@ description: "28 open travel nurse jobs in Boise, Idaho, with the pay each posti
 
 # Travel Nurse Jobs in Boise, ID (2027)
 
-**28 open travel nurse jobs in Boise, ID, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/travel-healthcare-jobs/idaho?utm_source=github&utm_medium=travel-jobs-list).
+**28 open travel nurse jobs in Boise, ID, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Idaho, with filters](https://nursingjobs.now/travel-healthcare-jobs/idaho?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Boise](https://nursingjobs.now/travel-nurse-pay/idaho/boise?utm_source=github&utm_medium=travel-jobs-list): $2,185 a week in the middle of 54 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

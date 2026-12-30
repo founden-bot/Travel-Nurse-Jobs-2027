@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Rhode Island (2027)"
-description: "72 open travel nurse jobs in Rhode Island, at Soliant Health, Trustaff, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "72 open travel nurse jobs in Rhode Island, at Soliant Health, Trustaff, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Rhode Island (2027)
@@ -12,6 +12,8 @@ Contracts that have already started are left out. The newest come first, with a 
 [New travel nurse jobs in Rhode Island by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=RI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Warwick](../cities/warwick-ri.md) (24), [Providence](../cities/providence-ri.md) (20), [Woonsocket](../cities/woonsocket-ri.md) (12)
+
+What travel nurses are paid by city, the middle of the open postings: [Warwick, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-jobs-list) ($2,655 a week), [Providence, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/providence?utm_source=github&utm_medium=travel-jobs-list) ($2,490 a week).
 
 **72 open in Rhode Island. Updated Dec 29, 2026.** The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list).
 

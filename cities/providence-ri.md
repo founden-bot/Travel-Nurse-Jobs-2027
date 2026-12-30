@@ -5,7 +5,7 @@ description: "20 open travel nurse jobs in Providence, Rhode Island, with the pa
 
 # Travel Nurse Jobs in Providence, RI (2027)
 
-**20 open travel nurse jobs in Providence, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list).
+**20 open travel nurse jobs in Providence, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Providence](https://nursingjobs.now/travel-nurse-pay/rhode-island/providence?utm_source=github&utm_medium=travel-jobs-list): $2,490 a week in the middle of 21 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

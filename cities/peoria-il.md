@@ -5,7 +5,7 @@ description: "15 open travel nurse jobs in Peoria, Illinois, with the pay each p
 
 # Travel Nurse Jobs in Peoria, IL (2027)
 
-**15 open travel nurse jobs in Peoria, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/travel-healthcare-jobs/illinois?utm_source=github&utm_medium=travel-jobs-list).
+**15 open travel nurse jobs in Peoria, IL, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Illinois, with filters](https://nursingjobs.now/travel-healthcare-jobs/illinois?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Peoria](https://nursingjobs.now/travel-nurse-pay/illinois/peoria?utm_source=github&utm_medium=travel-jobs-list): $2,422 a week in the middle of 149 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

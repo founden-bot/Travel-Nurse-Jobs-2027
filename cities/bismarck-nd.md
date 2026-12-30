@@ -5,7 +5,7 @@ description: "16 open travel nurse jobs in Bismarck, North Dakota, with the pay 
 
 # Travel Nurse Jobs in Bismarck, ND (2027)
 
-**16 open travel nurse jobs in Bismarck, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-dakota?utm_source=github&utm_medium=travel-jobs-list).
+**16 open travel nurse jobs in Bismarck, ND, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-dakota?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Bismarck](https://nursingjobs.now/travel-nurse-pay/north-dakota/bismarck?utm_source=github&utm_medium=travel-jobs-list): $2,228 a week in the middle of 68 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

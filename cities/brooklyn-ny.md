@@ -5,7 +5,7 @@ description: "7 open travel nurse jobs in Brooklyn, New York, with the pay each 
 
 # Travel Nurse Jobs in Brooklyn, NY (2027)
 
-**7 open travel nurse jobs in Brooklyn, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-york?utm_source=github&utm_medium=travel-jobs-list).
+**7 open travel nurse jobs in Brooklyn, NY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New York, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-york?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Brooklyn](https://nursingjobs.now/travel-nurse-pay/new-york/brooklyn?utm_source=github&utm_medium=travel-jobs-list): $2,727 a week in the middle of 71 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

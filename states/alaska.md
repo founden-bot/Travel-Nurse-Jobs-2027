@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alaska (2027)"
-description: "273 open travel nurse jobs in Alaska, at Soliant Health, Cross Country Healthcare, Sunbelt Staffing and others, with the pay each posting states. Updated every day."
+description: "273 open travel nurse jobs in Alaska, at Soliant Health, Sunbelt Staffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alaska (2027)
@@ -12,6 +12,8 @@ Contracts that have already started are left out. The newest come first, with a 
 [New travel nurse jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (33), [Soldotna](../cities/soldotna-ak.md) (7), [Eagle River](../cities/eagle-river-ak.md) (6), [Fairbanks](../cities/fairbanks-ak.md) (6), [Ketchikan](../cities/ketchikan-ak.md) (5), [Kodiak](../cities/kodiak-ak.md) (5)
+
+What travel nurses are paid by city, the middle of the open postings: [Anchorage, AK](https://nursingjobs.now/travel-nurse-pay/alaska/anchorage?utm_source=github&utm_medium=travel-jobs-list) ($2,748 a week), [Soldotna, AK](https://nursingjobs.now/travel-nurse-pay/alaska/soldotna?utm_source=github&utm_medium=travel-jobs-list) ($2,361 a week), [Juneau, AK](https://nursingjobs.now/travel-nurse-pay/alaska/juneau?utm_source=github&utm_medium=travel-jobs-list) ($2,893 a week), [Ketchikan, AK](https://nursingjobs.now/travel-nurse-pay/alaska/ketchikan?utm_source=github&utm_medium=travel-jobs-list) ($2,421 a week).
 
 **273 open in Alaska. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/alaska?utm_source=github&utm_medium=travel-jobs-list).
 

@@ -5,7 +5,7 @@ description: "19 open travel nurse jobs in Atlanta, Georgia, with the pay each p
 
 # Travel Nurse Jobs in Atlanta, GA (2027)
 
-**19 open travel nurse jobs in Atlanta, GA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/travel-healthcare-jobs/georgia?utm_source=github&utm_medium=travel-jobs-list).
+**19 open travel nurse jobs in Atlanta, GA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/travel-healthcare-jobs/georgia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Atlanta](https://nursingjobs.now/travel-nurse-pay/georgia/atlanta?utm_source=github&utm_medium=travel-jobs-list): $2,016 a week in the middle of 344 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

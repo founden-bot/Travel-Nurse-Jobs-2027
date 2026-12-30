@@ -1,11 +1,11 @@
 ---
 title: "Travel ER Nurse Jobs (2027)"
-description: "405 open travel contracts whose title says ER nurse, with the place and the pay each posting states. Updated every day."
+description: "404 open travel contracts whose title says ER nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Travel ER Nurse Jobs (2027)
 
-**405 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
+**404 open jobs whose title names this work, in 50 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

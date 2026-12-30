@@ -5,7 +5,7 @@ description: "15 open travel nurse jobs in Seattle, Washington, with the pay eac
 
 # Travel Nurse Jobs in Seattle, WA (2027)
 
-**15 open travel nurse jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/travel-healthcare-jobs/washington?utm_source=github&utm_medium=travel-jobs-list).
+**15 open travel nurse jobs in Seattle, WA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Washington, with filters](https://nursingjobs.now/travel-healthcare-jobs/washington?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Seattle](https://nursingjobs.now/travel-nurse-pay/washington/seattle?utm_source=github&utm_medium=travel-jobs-list): $2,350 a week in the middle of 145 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -15,6 +15,8 @@ By city: [Lewiston](../cities/lewiston-me.md) (25), [Bangor](../cities/bangor-me
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Portland, ME](https://nursingjobs.now/travel-nurse-pay/maine/portland?utm_source=github&utm_medium=travel-jobs-list) ($2,330 a week), [Lewiston, ME](https://nursingjobs.now/travel-nurse-pay/maine/lewiston?utm_source=github&utm_medium=travel-jobs-list) ($2,316 a week), [Bangor, ME](https://nursingjobs.now/travel-nurse-pay/maine/bangor?utm_source=github&utm_medium=travel-jobs-list) ($2,242 a week), [Machias, ME](https://nursingjobs.now/travel-nurse-pay/maine/machias?utm_source=github&utm_medium=travel-jobs-list) ($2,502 a week), [Biddeford, ME](https://nursingjobs.now/travel-nurse-pay/maine/biddeford?utm_source=github&utm_medium=travel-jobs-list) ($2,298 a week), [Rockport, ME](https://nursingjobs.now/travel-nurse-pay/maine/rockport?utm_source=github&utm_medium=travel-jobs-list) ($2,272 a week).
+
 **391 open in Maine. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/maine?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

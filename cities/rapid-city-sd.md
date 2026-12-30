@@ -5,7 +5,7 @@ description: "29 open travel nurse jobs in Rapid City, South Dakota, with the pa
 
 # Travel Nurse Jobs in Rapid City, SD (2027)
 
-**29 open travel nurse jobs in Rapid City, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/travel-healthcare-jobs/south-dakota?utm_source=github&utm_medium=travel-jobs-list).
+**29 open travel nurse jobs in Rapid City, SD, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in South Dakota, with filters](https://nursingjobs.now/travel-healthcare-jobs/south-dakota?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Rapid City](https://nursingjobs.now/travel-nurse-pay/south-dakota/rapid-city?utm_source=github&utm_medium=travel-jobs-list): $2,353 a week in the middle of 81 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

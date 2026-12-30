@@ -5,7 +5,7 @@ description: "11 open travel nurse jobs in San Antonio, Texas, with the pay each
 
 # Travel Nurse Jobs in San Antonio, TX (2027)
 
-**11 open travel nurse jobs in San Antonio, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/travel-healthcare-jobs/texas?utm_source=github&utm_medium=travel-jobs-list).
+**11 open travel nurse jobs in San Antonio, TX, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Texas, with filters](https://nursingjobs.now/travel-healthcare-jobs/texas?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in San Antonio](https://nursingjobs.now/travel-nurse-pay/texas/san-antonio?utm_source=github&utm_medium=travel-jobs-list): $1,905 a week in the middle of 254 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

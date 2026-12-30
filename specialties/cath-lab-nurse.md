@@ -1,11 +1,11 @@
 ---
 title: "Travel Cath Lab Nurse Jobs (2027)"
-description: "143 open travel contracts whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
+description: "144 open travel contracts whose title says Cath lab nurse, with the place and the pay each posting states. Updated every day."
 ---
 
 # Travel Cath Lab Nurse Jobs (2027)
 
-**143 open jobs whose title names this work, in 43 states and Washington, DC. Updated Dec 29, 2026.**
+**144 open jobs whose title names this work, in 43 states and Washington, DC. Updated Dec 29, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 
@@ -89,6 +89,7 @@ description: "143 open travel contracts whose title says Cath lab nurse, with th
 | TRS Healthcare | [Travel Registered Nurse - Interventional Radiology - Saint Paul, MN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-interventional-radiology-saint-paul-mn?utm_source=github&utm_medium=travel-jobs-list) | St. Paul, MN | $2,934/wk | Jan 18 | 13 weeks | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - Radiology - Cardiac Cath Lab - Rockford, IL](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-radiology-cardiac-cath-lab-rockford-il?utm_source=github&utm_medium=travel-jobs-list) | Rockford, IL | $3,332/wk | Jan 18 | 13 weeks | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - Radiology - Cardiac Cath Lab - Saint Paul, MN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-radiology-cardiac-cath-lab-saint-paul-mn?utm_source=github&utm_medium=travel-jobs-list) | St. Paul, MN | $2,987/wk | Jan 18 | 13 weeks | Dec 28 |
+| TRS Healthcare | [Travel Registered Nurse - Radiology - Cardiac Cath Lab - Sierra Vista, AZ](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-radiology-cardiac-cath-lab-sierra-vista-az?utm_source=github&utm_medium=travel-jobs-list) | Sierra Vista, AZ | $2,655-$2,844/wk | Jan 18 | 13 weeks | Dec 28 |
 | TRS Healthcare | [Travel Registered Nurse - Radiology - Electrophysiology Lab - West Columbia, SC](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-radiology-electrophysiology-lab-west-columbia-sc?utm_source=github&utm_medium=travel-jobs-list) | West Columbia, SC | $2,399/wk | Jan 18 | 13 weeks | Dec 28 |
 | Tact Medical Staffing | [Travel Registered Nurse – Cardiac Cath Lab/EP - Farmington, CT](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cardiac-cath-lab-ep-farmington-ct?utm_source=github&utm_medium=travel-jobs-list) | Farmington, CT | $3,264/wk |  |  | Dec 28 |
 | Tact Medical Staffing | [Travel Registered Nurse – Cardiac Cath Lab/EP - Morgantown, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cardiac-cath-lab-ep-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | Morgantown, WV | $3,074/wk |  |  | Dec 28 |

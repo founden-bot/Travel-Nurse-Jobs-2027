@@ -15,6 +15,8 @@ By city: [Hilo](../cities/hilo-hi.md) (27), [Wailuku](../cities/wailuku-hi.md) (
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Hilo, HI](https://nursingjobs.now/travel-nurse-pay/hawaii/hilo?utm_source=github&utm_medium=travel-jobs-list) ($1,986 a week), [Honolulu, HI](https://nursingjobs.now/travel-nurse-pay/hawaii/honolulu?utm_source=github&utm_medium=travel-jobs-list) ($2,856 a week), [Kealakekua, HI](https://nursingjobs.now/travel-nurse-pay/hawaii/kealakekua?utm_source=github&utm_medium=travel-jobs-list) ($2,304 a week), [Wailuku, HI](https://nursingjobs.now/travel-nurse-pay/hawaii/wailuku?utm_source=github&utm_medium=travel-jobs-list) ($1,756 a week).
+
 **201 open in Hawaii. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/hawaii?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

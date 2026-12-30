@@ -5,7 +5,7 @@ description: "20 open travel nurse jobs in Morgantown, West Virginia, with the p
 
 # Travel Nurse Jobs in Morgantown, WV (2027)
 
-**20 open travel nurse jobs in Morgantown, WV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/travel-healthcare-jobs/west-virginia?utm_source=github&utm_medium=travel-jobs-list).
+**20 open travel nurse jobs in Morgantown, WV, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/travel-healthcare-jobs/west-virginia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Morgantown](https://nursingjobs.now/travel-nurse-pay/west-virginia/morgantown?utm_source=github&utm_medium=travel-jobs-list): $2,328 a week in the middle of 72 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

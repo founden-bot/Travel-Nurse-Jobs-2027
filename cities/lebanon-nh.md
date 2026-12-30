@@ -5,7 +5,7 @@ description: "34 open travel nurse jobs in Lebanon, New Hampshire, with the pay 
 
 # Travel Nurse Jobs in Lebanon, NH (2027)
 
-**34 open travel nurse jobs in Lebanon, NH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New Hampshire, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-hampshire?utm_source=github&utm_medium=travel-jobs-list).
+**34 open travel nurse jobs in Lebanon, NH, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in New Hampshire, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-hampshire?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Lebanon](https://nursingjobs.now/travel-nurse-pay/new-hampshire/lebanon?utm_source=github&utm_medium=travel-jobs-list): $2,710 a week in the middle of 80 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kansas (2027)"
-description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), Triage Staffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), ARMStaffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kansas (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Wichita](../cities/wichita-ks.md) (25), [Overland Park](../cities/overland-park-ks.md) (17), [Garden City](../cities/garden-city-ks.md) (13), [Olathe](../cities/olathe-ks.md) (5), [Shawnee Mission](../cities/shawnee-mission-ks.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Wichita, KS](https://nursingjobs.now/travel-nurse-pay/kansas/wichita?utm_source=github&utm_medium=travel-jobs-list) ($2,126 a week), [Overland Park, KS](https://nursingjobs.now/travel-nurse-pay/kansas/overland-park?utm_source=github&utm_medium=travel-jobs-list) ($1,950 a week), [Topeka, KS](https://nursingjobs.now/travel-nurse-pay/kansas/topeka?utm_source=github&utm_medium=travel-jobs-list) ($2,277 a week), [Kansas City, KS](https://nursingjobs.now/travel-nurse-pay/kansas/kansas-city?utm_source=github&utm_medium=travel-jobs-list) ($2,217 a week), [Garden City, KS](https://nursingjobs.now/travel-nurse-pay/kansas/garden-city?utm_source=github&utm_medium=travel-jobs-list) ($2,146 a week).
 
 **566 open in Kansas. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/kansas?utm_source=github&utm_medium=travel-jobs-list).
 

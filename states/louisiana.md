@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Louisiana (2027)"
-description: "362 open travel nurse jobs in Louisiana, at Gifted Healthcare, TRS Healthcare, American Traveler and others, with the pay each posting states. Updated every day."
+description: "362 open travel nurse jobs in Louisiana, at TRS Healthcare, Gifted Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Louisiana (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Alexandria](../cities/alexandria-la.md) (15), [Opelousas](../cities/opelousas-la.md) (14), [Shreveport](../cities/shreveport-la.md) (12), [Marrero](../cities/marrero-la.md) (8), [DeRidder](../cities/deridder-la.md) (7), [Lake Charles](../cities/lake-charles-la.md) (6)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Alexandria, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/alexandria?utm_source=github&utm_medium=travel-jobs-list) ($2,062 a week), [Shreveport, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/shreveport?utm_source=github&utm_medium=travel-jobs-list) ($2,010 a week), [Lafayette, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/lafayette?utm_source=github&utm_medium=travel-jobs-list) ($1,913 a week), [Opelousas, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/opelousas?utm_source=github&utm_medium=travel-jobs-list) ($1,731 a week), [Baton Rouge, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/baton-rouge?utm_source=github&utm_medium=travel-jobs-list) ($1,883 a week), [New Orleans, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/new-orleans?utm_source=github&utm_medium=travel-jobs-list) ($1,965 a week), [Metairie, LA](https://nursingjobs.now/travel-nurse-pay/louisiana/metairie?utm_source=github&utm_medium=travel-jobs-list) ($2,034 a week).
 
 **361 open in Louisiana. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/louisiana?utm_source=github&utm_medium=travel-jobs-list).
 

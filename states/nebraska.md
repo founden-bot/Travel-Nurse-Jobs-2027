@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Nebraska (2027)"
-description: "294 open travel nurse jobs in Nebraska, at Triage Staffing, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "294 open travel nurse jobs in Nebraska, at Prime Time Healthcare, Triage Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Nebraska (2027)
@@ -12,6 +12,8 @@ Contracts that have already started are left out. The newest come first, with a 
 [New travel nurse jobs in Nebraska by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Omaha](../cities/omaha-ne.md) (45), [Scottsbluff](../cities/scottsbluff-ne.md) (13), [Hastings](../cities/hastings-ne.md) (8)
+
+What travel nurses are paid by city, the middle of the open postings: [Omaha, NE](https://nursingjobs.now/travel-nurse-pay/nebraska/omaha?utm_source=github&utm_medium=travel-jobs-list) ($2,395 a week), [Scottsbluff, NE](https://nursingjobs.now/travel-nurse-pay/nebraska/scottsbluff?utm_source=github&utm_medium=travel-jobs-list) ($2,293 a week), [Kearney, NE](https://nursingjobs.now/travel-nurse-pay/nebraska/kearney?utm_source=github&utm_medium=travel-jobs-list) ($2,219 a week).
 
 **294 open in Nebraska. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/nebraska?utm_source=github&utm_medium=travel-jobs-list).
 

@@ -15,6 +15,8 @@ By city: [Albuquerque](../cities/albuquerque-nm.md) (24), [Las Cruces](../cities
 
 ## RNs and LPNs
 
+What travel nurses are paid by city, the middle of the open postings: [Albuquerque, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/albuquerque?utm_source=github&utm_medium=travel-jobs-list) ($2,331 a week), [Farmington, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/farmington?utm_source=github&utm_medium=travel-jobs-list) ($2,210 a week), [Las Cruces, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/las-cruces?utm_source=github&utm_medium=travel-jobs-list) ($2,030 a week), [Carlsbad, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/carlsbad?utm_source=github&utm_medium=travel-jobs-list) ($1,946 a week), [Santa Fe, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/santa-fe?utm_source=github&utm_medium=travel-jobs-list) ($2,305 a week), [Los Alamos, NM](https://nursingjobs.now/travel-nurse-pay/new-mexico/los-alamos?utm_source=github&utm_medium=travel-jobs-list) ($2,242 a week).
+
 **508 open in New Mexico. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-mexico?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |

@@ -5,7 +5,7 @@ description: "5 open travel nurse jobs in Bridgeport, Connecticut, with the pay 
 
 # Travel Nurse Jobs in Bridgeport, CT (2027)
 
-**5 open travel nurse jobs in Bridgeport, CT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Connecticut, with filters](https://nursingjobs.now/travel-healthcare-jobs/connecticut?utm_source=github&utm_medium=travel-jobs-list).
+**5 open travel nurse jobs in Bridgeport, CT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Connecticut, with filters](https://nursingjobs.now/travel-healthcare-jobs/connecticut?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Bridgeport](https://nursingjobs.now/travel-nurse-pay/connecticut/bridgeport?utm_source=github&utm_medium=travel-jobs-list): $2,378 a week in the middle of 66 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Connecticut (2027)"
-description: "498 open travel nurse jobs in Connecticut, at TotalMed, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
+description: "498 open travel nurse jobs in Connecticut, at TotalMed, Advantis Medical, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Connecticut (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [New Haven](../cities/new-haven-ct.md) (38), [Farmington](../cities/farmington-ct.md) (12), [Bridgeport](../cities/bridgeport-ct.md) (5), [Manchester](../cities/manchester-ct.md) (5), [Willimantic](../cities/willimantic-ct.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [New Haven, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/new-haven?utm_source=github&utm_medium=travel-jobs-list) ($2,575 a week), [Bridgeport, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/bridgeport?utm_source=github&utm_medium=travel-jobs-list) ($2,378 a week), [Farmington, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/farmington?utm_source=github&utm_medium=travel-jobs-list) ($2,715 a week), [New London, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/new-london?utm_source=github&utm_medium=travel-jobs-list) ($2,370 a week), [Danbury, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/danbury?utm_source=github&utm_medium=travel-jobs-list) ($2,384 a week), [Hartford, CT](https://nursingjobs.now/travel-nurse-pay/connecticut/hartford?utm_source=github&utm_medium=travel-jobs-list) ($2,246 a week).
 
 **495 open in Connecticut. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/connecticut?utm_source=github&utm_medium=travel-jobs-list).
 

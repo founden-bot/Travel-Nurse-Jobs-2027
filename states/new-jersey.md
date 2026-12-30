@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Jersey (2027)"
-description: "865 open travel nurse jobs in New Jersey, at Tact Medical Staffing, Advantis Medical, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "865 open travel nurse jobs in New Jersey, at Advantis Medical, ARMStaffing, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Jersey (2027)
@@ -12,6 +12,8 @@ Contracts that have already started are left out. The newest come first, with a 
 [New travel nurse jobs in New Jersey by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NJ&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 By city: [Newark](../cities/newark-nj.md) (10), [Freehold](../cities/freehold-nj.md) (9), [Neptune Township](../cities/neptune-township-nj.md) (8), [Harrison Township](../cities/harrison-township-nj.md) (5), [New Brunswick](../cities/new-brunswick-nj.md) (5)
+
+What travel nurses are paid by city, the middle of the open postings: [New Brunswick, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/new-brunswick?utm_source=github&utm_medium=travel-jobs-list) ($2,357 a week), [Newark, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/newark?utm_source=github&utm_medium=travel-jobs-list) ($2,454 a week), [Morristown, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/morristown?utm_source=github&utm_medium=travel-jobs-list) ($2,409 a week), [Pompton Plains, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/pompton-plains?utm_source=github&utm_medium=travel-jobs-list) ($2,281 a week), [Camden, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/camden?utm_source=github&utm_medium=travel-jobs-list) ($2,316 a week), [Neptune Township, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/neptune-township?utm_source=github&utm_medium=travel-jobs-list) ($2,297 a week), [Westwood, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/westwood?utm_source=github&utm_medium=travel-jobs-list) ($1,989 a week), [Passaic, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/passaic?utm_source=github&utm_medium=travel-jobs-list) ($2,331 a week), [Summit, NJ](https://nursingjobs.now/travel-nurse-pay/new-jersey/summit?utm_source=github&utm_medium=travel-jobs-list) ($2,104 a week).
 
 **865 open in New Jersey. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-jersey?utm_source=github&utm_medium=travel-jobs-list).
 

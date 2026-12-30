@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Vermont (2027)"
-description: "267 open travel nurse jobs in Vermont, at Cross Country Healthcare, Prime Time Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "267 open travel nurse jobs in Vermont, at Prime Time Healthcare, Cross Country Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Vermont (2027)
@@ -14,6 +14,8 @@ Contracts that have already started are left out. The newest come first, with a 
 By city: [Burlington](../cities/burlington-vt.md) (18), [Rutland](../cities/rutland-vt.md) (14), [Springfield](../cities/springfield-vt.md) (11), [Middlebury](../cities/middlebury-vt.md) (9), [Newport](../cities/newport-vt.md) (8), [St. Albans](../cities/st-albans-vt.md) (5)
 
 ## RNs and LPNs
+
+What travel nurses are paid by city, the middle of the open postings: [Burlington, VT](https://nursingjobs.now/travel-nurse-pay/vermont/burlington?utm_source=github&utm_medium=travel-jobs-list) ($2,938 a week), [Rutland, VT](https://nursingjobs.now/travel-nurse-pay/vermont/rutland?utm_source=github&utm_medium=travel-jobs-list) ($2,768 a week), [St. Johnsbury, VT](https://nursingjobs.now/travel-nurse-pay/vermont/st-johnsbury?utm_source=github&utm_medium=travel-jobs-list) ($2,306 a week), [Morrisville, VT](https://nursingjobs.now/travel-nurse-pay/vermont/morrisville?utm_source=github&utm_medium=travel-jobs-list) ($2,301 a week).
 
 **266 open in Vermont. Updated Dec 29, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/vermont?utm_source=github&utm_medium=travel-jobs-list).
 

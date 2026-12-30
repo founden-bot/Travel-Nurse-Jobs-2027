@@ -5,7 +5,7 @@ description: "16 open travel nurse jobs in Lexington, Kentucky, with the pay eac
 
 # Travel Nurse Jobs in Lexington, KY (2027)
 
-**16 open travel nurse jobs in Lexington, KY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/travel-healthcare-jobs/kentucky?utm_source=github&utm_medium=travel-jobs-list).
+**16 open travel nurse jobs in Lexington, KY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Kentucky, with filters](https://nursingjobs.now/travel-healthcare-jobs/kentucky?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Lexington](https://nursingjobs.now/travel-nurse-pay/kentucky/lexington?utm_source=github&utm_medium=travel-jobs-list): $2,194 a week in the middle of 84 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

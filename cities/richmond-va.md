@@ -5,7 +5,7 @@ description: "13 open travel nurse jobs in Richmond, Virginia, with the pay each
 
 # Travel Nurse Jobs in Richmond, VA (2027)
 
-**13 open travel nurse jobs in Richmond, VA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Virginia, with filters](https://nursingjobs.now/travel-healthcare-jobs/virginia?utm_source=github&utm_medium=travel-jobs-list).
+**13 open travel nurse jobs in Richmond, VA, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Virginia, with filters](https://nursingjobs.now/travel-healthcare-jobs/virginia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Richmond](https://nursingjobs.now/travel-nurse-pay/virginia/richmond?utm_source=github&utm_medium=travel-jobs-list): $2,075 a week in the middle of 207 open postings, by specialty and by agency.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
 

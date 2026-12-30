@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Mexico (2027)"
-description: "513 open travel nurse jobs in New Mexico, at TotalMed, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "513 open travel nurse jobs in New Mexico, at ARMStaffing, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Mexico (2027)

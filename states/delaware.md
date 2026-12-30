@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Delaware (2027)"
-description: "52 open travel nurse jobs in Delaware, at Triage Staffing, Cross Country Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "52 open travel nurse jobs in Delaware, at Triage Staffing, Cross Country Healthcare, Sunbelt Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Delaware (2027)

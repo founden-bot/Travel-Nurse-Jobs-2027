@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Utah (2027)"
-description: "150 open travel nurse jobs in Utah, at American Traveler, Supplemental Health Care, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "150 open travel nurse jobs in Utah, at ARMStaffing, Supplemental Health Care, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Utah (2027)

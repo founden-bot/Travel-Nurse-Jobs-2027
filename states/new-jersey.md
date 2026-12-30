@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Jersey (2027)"
-description: "865 open travel nurse jobs in New Jersey, at Gifted Healthcare, Advantis Medical, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "865 open travel nurse jobs in New Jersey, at Advantis Medical, Gifted Healthcare, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Jersey (2027)

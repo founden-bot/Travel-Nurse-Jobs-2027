@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Ohio (2027)"
-description: "1,346 open travel nurse jobs in Ohio, at Advantis Medical, Soliant Health, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,346 open travel nurse jobs in Ohio, at Soliant Health, Advantis Medical, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Ohio (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oregon (2027)"
-description: "500 open travel nurse jobs in Oregon, at TotalMed, American Traveler, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "500 open travel nurse jobs in Oregon, at American Traveler, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oregon (2027)

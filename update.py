@@ -3,7 +3,7 @@
 state, per city, per employer and per specialty (per start month for travel contracts), and the same rows as data. Standard
 library only.
 
-    LIST=rn|np|lpn|cna|travel-jobs python3 update.py
+    LIST=rn|np|lpn|cna|travel-jobs|per-diem python3 update.py
 
 Which jobs are on it, their order, pay and addresses come from that file (https://nursingjobs.now/nurse-jobs-by-state.json).
 This script only lays them out, and writes nothing when the file looks broken, so the last good list stays.
@@ -89,9 +89,26 @@ LISTS = {
             ("Employers that pay for nursing school", "/tuition-reimbursement-and-student-loan-help"),
         ],
     },
+    "per-diem": {
+        "repo": "Per-Diem-PRN-Nurse-Jobs-2027", "file": "per-diem", "tag": "per-diem-jobs-list",
+        "title": "Per Diem and PRN Nurse Jobs by State, 2027", "what": "per diem and PRN jobs", "short": "Per Diem and PRN Nurse Jobs", "prefix": "Per Diem (PRN) ",
+        "labels": {"nurses": "RNs and LPNs", "nursing-assistants": "Nursing assistants and technicians", "nurse-practitioners": "Nurse practitioners, PAs and CRNAs"},
+        "intro": "Open per diem and PRN jobs for RNs, LPNs, nursing assistants and nurse practitioners at US hospitals, clinics, home health and hospice companies, by state and by specialty, with the hourly pay each posting states.",
+        "before": "Per diem, PRN, casual and as needed mean the same thing: you work the shifts the employer needs and you agree to, usually without health insurance and without a promised number of hours. Read the posting for how many shifts a month it asks for, whether weekends and holidays are among them, and how much experience it wants. Some titles below do not say per diem: the posting itself does.",
+        "alert": "alert=prn", "wages": ("What per diem and PRN jobs pay, by kind of work", "/prn-jobs"),
+        "guides": [
+            ("Apps and agencies with per diem shifts, compared", "/per-diem-nursing-apps"),
+            ("Extra pay for nights, evenings and weekends", "/shift-differentials"),
+            ("Float pool jobs, with the pay in the postings", "/float-pool-nursing-jobs"),
+            ("Jobs where you pick your own shifts", "/self-scheduling-nurse-jobs"),
+            ("Part-time nursing jobs", "/part-time-healthcare-jobs"),
+            ("The nurse license compact, state by state", "/nurse-compact-states"),
+        ],
+    },
     "travel-jobs": {
         "repo": "Travel-Nurse-Jobs-2027", "file": "travel", "tag": "travel-jobs-list",
-        "title": "Travel Nurse Jobs by State, 2027", "what": "travel nurse jobs", "short": "Travel Nurse Jobs",
+        "title": "Travel Nurse Jobs by State, 2027", "what": "travel nurse jobs", "short": "Travel Nurse Jobs", "prefix": "Travel ",
+        "labels": {"nurses": "RNs and LPNs", "nurse-practitioners": "Nurse practitioners"},
         "intro": "Open travel nurse contracts for RNs, LPNs and nurse practitioners, by state, specialty, agency and start month, with the weekly pay, the weeks and the hours each posting states.",
         "before": "A weekly figure is the gross an agency posts: taxable hourly pay plus money for housing and meals, which is tax-free only for a nurse who keeps and pays for a home elsewhere. Compare contracts by what an hour worked pays, since $2,600 for 48 hours is less an hour than $2,200 for 36.",
         "alert": "alert=travel", "wages": ("What travel nurses earn, state by state", "/travel-nurse-pay"),
@@ -106,7 +123,8 @@ LISTS = {
     },
 }
 OTHERS = [
-    ("rn", None), ("np", None), ("travel-jobs", None), ("lpn", None), ("cna", None),
+    ("rn", None), ("np", None), ("travel-jobs", None), ("per-diem", None), ("lpn", None), ("cna", None),
+    (None, ("Nurse sign-on bonuses, with the amount and how long you must stay", "Nurse-Sign-On-Bonuses-by-State-2027")),
     (None, ("New grad nurse jobs and residencies", "2027-New-Grad-Nurse-Jobs")), (None, ("Nurse externships and student nurse jobs", "Summer-2027-Nurse-Externships")),
     (None, ("Paid RN training programs (Periop 101, ICU, ER)", "RN-Specialty-Training-Programs-2027")), (None, ("Paid CNA training", "Paid-CNA-Training-by-State-2027")), (None, ("Remote nursing jobs", "Remote-Nursing-Jobs")), (None, ("Nurse hiring events and job fairs", "Nurse-Hiring-Events")),
 ]
@@ -196,6 +214,7 @@ def main():
     # One state holds one entry per group (nursing assistants and patient care technicians are two).
     states, jobs = {}, {}
     for g in doc["groups"]:
+        g["name"] = me.get("labels", {}).get(g["group"], g["name"])
         for s in g["states"]:
             here = states.setdefault(s["code"], {"code": s["code"], "name": s["name"], "slug": s["slug"], "groups": []})
             here["groups"].append({**s, "group": g["group"], "label": g["name"]})
@@ -258,7 +277,7 @@ def main():
         biggest = sorted({j["employer"] for g in s["groups"] for j in g["jobs"]}, key=lambda n: -sum(j["employer"] == n for g in s["groups"] for j in g["jobs"]))
         for g in s["groups"]:
             if len(s["groups"]) > 1:
-                said += [f"## {g['label'] if not travel else {'nurses': 'RNs and LPNs', 'nurse-practitioners': 'Nurse practitioners'}.get(g['group'], g['label'])}", ""]
+                said += [f"## {g['label']}", ""]
             band = f" Half of the hourly pay in these postings is between {usd(g['hourly']['p25'])} and {usd(g['hourly']['p75'])}, with {usd(g['hourly']['median'])} in the middle." if g["hourly"] else ""
             near = g.get("areas") or []
             if near:
@@ -288,7 +307,7 @@ def main():
         page(f"{'agencies' if travel else 'employers'}/{key}.md", f"{name}: {me['what']} (2027)", f"Open {me['what']} at {name}, with the pay each posting states. Updated every day.",
              [f"**{len(some)} open {me['what']} at {text(name)}, from its own job site. Updated {read}.** [{text(name)} on NursingJobs.Now]({link('/employers/' + key)}) has all of its jobs.", "", note, "", back, "", *rows(first(some), employer=False)])
     for (key, name), some in specialties:
-        title = f"{'Travel ' if travel else ''}{headed(name)} Jobs (2027)"
+        title = f"{me.get('prefix', '')}{headed(name)} Jobs (2027)"
         near = (doc.get("specialty_areas") or {}).get(key) or []
         near = ["Every open job by city area, with pay and employers: " + ", ".join(f"[{text(a['name'])}]({link(a['url'])}) ({a['open']:,})" for a in near) + ".", ""] if near else []
         page(f"specialties/{key}.md", title, f"{len(some)} open {'travel contracts' if travel else 'jobs'} whose title says {name}, with the place and the pay each posting states. Updated every day.",
@@ -316,7 +335,7 @@ def main():
         readme += [", ".join(f"[{s['name']}](states/{s['slug']}.md) ({sum(g['open'] for g in s['groups']):,})" for s in ordered), ""]
     else:
         if any(g["hourly"] for s in ordered for g in s["groups"]):
-            readme += ["Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more.", ""]
+            readme += ["Pay is the middle half of the hourly pay in the state's postings: a quarter pay less, a quarter pay more. A state without a figure has too few postings that say what they pay.", ""]
         head = ["State"] + [x for g in doc["groups"] for x in ((f"{g['name']}: open" if two else "Open jobs"), (f"{g['name']}: pay" if two else "Pay in the postings, an hour"))]
         readme += ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
         for s in ordered:
@@ -337,7 +356,7 @@ def main():
     readme += ["## Before you apply", ""] + [f"- [{label}]({link(path)})" for label, path in [me["wages"], *me["guides"]]] + [
         f"- [New jobs by email, three times a week]({link('/job-alerts?' + me['alert'])})",
         "- No real employer asks you to pay for a job, or to buy equipment with a check it sends you.", "",
-        "## Other lists", "", *[f"- [{LISTS[k]['title'].split(',')[0] if k else other[0]}](https://github.com/{OWNER}/{LISTS[k]['repo'] if k else other[1]})" for k, other in OTHERS if k != kind and (k or public(other[1]))],
+        "## Other lists", "", *[f"- [{LISTS[k]['title'].split(',')[0] if k else other[0]}](https://github.com/{OWNER}/{LISTS[k]['repo'] if k else other[1]})" for k, other in OTHERS if k != kind and public(LISTS[k]['repo'] if k else other[1])],
         *([f"- [Travel nurse pay by state and specialty](https://github.com/{OWNER}/Travel-Nurse-Pay-by-State-2027), read every day"] if travel else []), "",
         "The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0). Missing an employer, or is a job closed? Write to hello@nursingjobs.now.", "",
         "## Jobs", "", "A few from every state, " + ("those that state their pay first" if travel else "first the ones whose page takes you straight to the application") + f", and one of each {boss}. [Each state's page](#by-state) has more.", ""]

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kentucky (2027)"
-description: "775 open travel nurse jobs in Kentucky, at TotalMed, Soliant Health, American Traveler and others, with the pay each posting states. Updated every day."
+description: "775 open travel nurse jobs in Kentucky, at Soliant Health, American Traveler, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kentucky (2027)

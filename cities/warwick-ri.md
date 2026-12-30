@@ -5,16 +5,16 @@ description: "24 open travel nurse jobs in Warwick, Rhode Island, with the pay e
 
 # Travel Nurse Jobs in Warwick, RI (2027)
 
-**24 open travel nurse jobs in Warwick, RI, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Warwick](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-jobs-list): $2,655 a week in the middle of 23 open postings, by specialty and by agency.
+**24 open travel nurse jobs in Warwick, RI, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Rhode Island, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Warwick](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-jobs-list): $2,655 a week in the middle of 23 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Rhode Island](../states/rhode-island.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=RI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| TotalMed | [Travel RN - Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | $2,408-$3,871/wk |  |  | Dec 29 |
-| Advantis Medical | [Interventional Radiology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/interventional-radiology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,708-$3,479/wk |  | 13 weeks, days | Dec 28 |
+| TotalMed | [Travel RN - Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | $2,408-$3,871/wk |  |  | Dec 30 |
+| Advantis Medical | [Interventional Radiology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/interventional-radiology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,708-$3,479/wk |  | 13 weeks, days | Dec 29 |
 | Soliant Health | [Travel CVOR Registered Nurse - Operating Room (RN) - Warwick, RI](https://nursingjobs.now/jobs/soliant-health/travel-cvor-registered-nurse-operating-room-rn-warwick-ri?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 22 |
 | Soliant Health | [Travel Registered Nurse - Emergency Room (ER RN) - Warwick, RI](https://nursingjobs.now/jobs/soliant-health/travel-registered-nurse-emergency-room-er-rn-warwick-ri?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 22 |
 | Triage Staffing | [Travel Registered Nurse Med Surg RN - Warwick, RI](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-warwick-ri?utm_source=github&utm_medium=travel-jobs-list) | $2,660/wk |  | 13 weeks | Dec 22 |

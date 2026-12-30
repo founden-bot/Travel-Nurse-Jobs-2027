@@ -5,9 +5,9 @@ description: "5 open travel contracts whose title says Nurse manager, with the p
 
 # Travel Nurse Manager Jobs (2027)
 
-**5 open jobs whose title names this work, in 2 states and Washington, DC. Updated Dec 29, 2026.**
+**5 open jobs whose title names this work, in 2 states and Washington, DC. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Nurse manager pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

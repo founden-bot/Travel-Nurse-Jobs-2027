@@ -1,18 +1,21 @@
 ---
 title: "Travel Nurse Practitioner (NP) Jobs (2027)"
-description: "43 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
+description: "44 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Practitioner (NP) Jobs (2027)
 
-**43 open jobs whose title names this work, in 28 states. Updated Dec 29, 2026.**
+**44 open jobs whose title names this work, in 29 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Nurse practitioner (NP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
+| GHR Healthcare | [Travel NP General- Pasadena, Texas - Pasadena, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-pasadena-texas-pasadena-tx?utm_source=github&utm_medium=travel-jobs-list) | Pasadena, TX | $3,230-$3,820/wk | Mar 18 |  | Dec 29 |
+| GHR Healthcare | [Travel NP General- San Antonio, Texas - San Antonio, TX](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-san-antonio-texas-san-antonio-tx?utm_source=github&utm_medium=travel-jobs-list) | San Antonio, TX | $3,230-$3,830/wk | Feb 10 | 12 weeks, 36 hours a week | Dec 29 |
+| UnitedHealth Group | [House Calls: Nurse Practitioner - Statewide Traveler - IL](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-statewide-traveler-il?utm_source=github&utm_medium=travel-jobs-list) | Belleville, IL |  |  |  | Dec 29 |
 | UnitedHealth Group | [Full-time HouseCalls Nurse Practitioner - Louisiana Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-louisiana-statewide-traveler?utm_source=github&utm_medium=travel-jobs-list) | Lake Charles, LA |  |  |  | Dec 28 |
 | UnitedHealth Group | [House Calls: Nurse Practitioner- Statewide Traveler- MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-statewide-traveler-ms?utm_source=github&utm_medium=travel-jobs-list) | Biloxi, MS |  |  |  | Dec 28 |
 | UnitedHealth Group | [Regional Traveler - HouseCalls Nurse Practitioner - NM, TX, CO, OK](https://nursingjobs.now/jobs/unitedhealth-group/regional-traveler-housecalls-nurse-practitioner-nm-tx-co-ok?utm_source=github&utm_medium=travel-jobs-list) | Dallas, TX |  |  |  | Dec 28 |
@@ -21,7 +24,6 @@ description: "43 open travel contracts whose title says nurse practitioner (NP),
 | GHR Healthcare | [Travel NP Primary Care- Salt Lake City, Utah - Salt Lake City, UT](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-salt-lake-city-utah-salt-lake-city-ut?utm_source=github&utm_medium=travel-jobs-list) | Salt Lake City, UT | $3,620-$4,280/wk |  | 13 weeks, 40 hours a week | Dec 23 |
 | UnitedHealth Group | [Nurse Practitioner, HouseCalls - Hawaii Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-hawaii-statewide-traveler?utm_source=github&utm_medium=travel-jobs-list) | Honolulu, HI |  |  |  | Dec 23 |
 | UnitedHealth Group | [Nurse Practitioner, HouseCalls Regional Traveler - AZ, CA, HI, ID, MT, NV, OR, UT, WA, WY](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-regional-traveler-az-ca-hi-id-mt-nv-or-ut-wa-wy?utm_source=github&utm_medium=travel-jobs-list) | Phoenix, AZ |  |  |  | Dec 23 |
-| GHR Healthcare | [Travel NP Emergency Medicine- Eureka, California - Eureka, CA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-emergency-medicine-eureka-california-eureka-ca?utm_source=github&utm_medium=travel-jobs-list) | Eureka, CA | $3,820-$4,100/wk |  |  | Dec 22 |
 | UnitedHealth Group | [Nurse Practitioner - HouseCalls State Wide Traveler, AR](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-state-wide-traveler-ar?utm_source=github&utm_medium=travel-jobs-list) | Little Rock, AR |  |  |  | Dec 22 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Orient, OH](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-orient-oh?utm_source=github&utm_medium=travel-jobs-list) | Orient, OH | $2,252-$2,464/wk |  | 13 weeks | Dec 21 |
 | Ventura MedStaff | [Travel Registered Nurse - Nurse Practitioner - Rugby, ND](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-nurse-practitioner-rugby-nd?utm_source=github&utm_medium=travel-jobs-list) | Rugby, ND | $1,543/wk |  |  | Dec 20 |
@@ -44,7 +46,6 @@ description: "43 open travel contracts whose title says nurse practitioner (NP),
 | UnitedHealth Group | [Nurse Practitioner - House Calls - Statewide Traveler - GA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-house-calls-statewide-traveler-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA |  |  |  | Dec 17 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Central City, KY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-central-city-ky?utm_source=github&utm_medium=travel-jobs-list) | Central City, KY | $3,444-$3,627/wk |  | 13 weeks | Dec 15 |
 | UnitedHealth Group | [Nurse Practitioner - Care at Home - South Carolina Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-care-at-home-south-carolina-statewide-traveler?utm_source=github&utm_medium=travel-jobs-list) | Columbia, SC |  |  |  | Dec 15 |
-| Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Buena Vista, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-buena-vista-co?utm_source=github&utm_medium=travel-jobs-list) | Buena Vista, CO | $3,108-$3,279/wk |  | 13 weeks | Dec 14 |
 | Mosaic Health | [Nurse Practitioner Traveler, Primary Care – IMA / Millennium Physician Group in Kissimmee, FL](https://nursingjobs.now/jobs/mosaic-health/nurse-practitioner-traveler-primary-care-ima-millennium-physician-group-in-kissimmee-fl?utm_source=github&utm_medium=travel-jobs-list) | FL | $97,619-$146,428/yr |  |  | Dec 11 |
 | UnitedHealth Group | [Nurse Practitioner - Virginia Statewide Traveler - HouseCalls](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-virginia-statewide-traveler-housecalls?utm_source=github&utm_medium=travel-jobs-list) | Chesapeake, VA |  |  |  | Dec 10 |
 | UnitedHealth Group | [Nurse Practitioner - HouseCalls - Regional Wide Traveler - IL, IN, MI, OH, WV](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-regional-wide-traveler-il-in-mi-oh-wv?utm_source=github&utm_medium=travel-jobs-list) | Indianapolis, IN |  |  |  | Dec 8 |

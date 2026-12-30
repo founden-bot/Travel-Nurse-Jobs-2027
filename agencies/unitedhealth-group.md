@@ -5,14 +5,15 @@ description: "Open travel nurse jobs at UnitedHealth Group, with the pay each po
 
 # UnitedHealth Group: travel nurse jobs (2027)
 
-**28 open travel nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 29, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**29 open travel nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 30, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [All travel nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
+| [House Calls: Nurse Practitioner - Statewide Traveler - IL](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-statewide-traveler-il?utm_source=github&utm_medium=travel-jobs-list) | Belleville, IL |  |  |  | Dec 29 |
 | [Full-time HouseCalls Nurse Practitioner - Louisiana Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/full-time-housecalls-nurse-practitioner-louisiana-statewide-traveler?utm_source=github&utm_medium=travel-jobs-list) | Lake Charles, LA |  |  |  | Dec 28 |
 | [House Calls: Nurse Practitioner- Statewide Traveler- MS](https://nursingjobs.now/jobs/unitedhealth-group/house-calls-nurse-practitioner-statewide-traveler-ms?utm_source=github&utm_medium=travel-jobs-list) | Biloxi, MS |  |  |  | Dec 28 |
 | [NP or PA - HouseCalls Statewide Traveler in Maine](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-statewide-traveler-in-maine?utm_source=github&utm_medium=travel-jobs-list) | Biddeford, ME |  |  |  | Dec 28 |

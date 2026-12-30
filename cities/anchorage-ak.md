@@ -1,24 +1,26 @@
 ---
 title: "Travel Nurse Jobs in Anchorage, AK (2027)"
-description: "33 open travel nurse jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
+description: "36 open travel nurse jobs in Anchorage, Alaska, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Anchorage, AK (2027)
 
-**33 open travel nurse jobs in Anchorage, AK, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/travel-healthcare-jobs/alaska?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Anchorage](https://nursingjobs.now/travel-nurse-pay/alaska/anchorage?utm_source=github&utm_medium=travel-jobs-list): $2,748 a week in the middle of 81 open postings, by specialty and by agency.
+**36 open travel nurse jobs in Anchorage, AK, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Alaska, with filters](https://nursingjobs.now/travel-healthcare-jobs/alaska?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Anchorage](https://nursingjobs.now/travel-nurse-pay/alaska/anchorage?utm_source=github&utm_medium=travel-jobs-list): $2,748 a week in the middle of 82 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Alaska](../states/alaska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Advantis Medical | [Case Manager Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/case-manager-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,317-$3,139/wk |  | 13 weeks, days | Dec 29 |
-| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=travel-jobs-list) | $2,424-$4,064/wk |  |  | Dec 29 |
-| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=travel-jobs-list) | $2,418-$3,788/wk |  |  | Dec 29 |
-| Advantis Medical | [Cath Lab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cath-lab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,777-$3,387/wk |  | 13 weeks, days | Dec 28 |
-| Advantis Medical | [Oncology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/oncology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,156-$3,399/wk |  | 13 weeks, nights | Dec 28 |
-| Ventura MedStaff | [Travel Registered Nurse - L&D - Anchorage, AK](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-l-d-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,332-$2,338/wk |  |  | Dec 27 |
+| Advantis Medical | [Case Manager Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/case-manager-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,317-$3,384/wk |  | 12 weeks, days | Dec 30 |
+| Advantis Medical | [Cath Lab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cath-lab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,777-$3,387/wk |  | 13 weeks, days | Dec 30 |
+| TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=travel-jobs-list) | $2,424-$4,064/wk |  |  | Dec 30 |
+| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=travel-jobs-list) | $2,418-$3,788/wk |  |  | Dec 30 |
+| TotalMed | [Travel RN - Pediatric ICU (PICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatric-icu-picu?utm_source=github&utm_medium=travel-jobs-list) | $2,409-$4,406/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - L&D - Anchorage, AK](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-l-d-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,332-$2,758/wk |  |  | Dec 30 |
+| Advantis Medical | [Oncology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/oncology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,156-$3,399/wk |  | 13 weeks, nights | Dec 29 |
+| OneStaff Medical | [Travel Registered Nurse RN Pediatric Intensive Care Unit PICU - Anchorage, AK](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatric-intensive-care-unit-picu-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,447-$3,470/wk |  |  | Dec 29 |
 | ARMStaffing | [Travel RN Case Management - Anchorage, AK - $2915 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-case-management-anchorage-ak-2915-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,915/wk |  | 13 weeks, 40 hours a week | Dec 25 |
 | Prime Time Healthcare | [Travel RN CVOR - Anchorage, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvor-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,515-$2,811/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Anchorage, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,471-$2,928/wk |  |  | Dec 25 |
@@ -44,5 +46,6 @@ description: "33 open travel nurse jobs in Anchorage, Alaska, with the pay each 
 | American Traveler | [Travel RN - Med/Surg - Wound/Ostomy Care - Anchorage, AK](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-wound-ostomy-care-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,958/wk |  | 40 hours a week | Dec 23 |
 | Cross Country Healthcare | [Travel Registered Nurse - Cardiac Cath Lab - Anchorage, AK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-cardiac-cath-lab-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,993-$3,396/wk | Jan 25 | 13 weeks, 40 hours a week, days | Dec 23 |
 | Cross Country Healthcare | [Travel Registered Nurse - Wound Care - Anchorage, AK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-wound-care-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,558/wk | Jan 25 | 13 weeks, 40 hours a week, days | Dec 23 |
+| OneStaff Medical | [Travel Registered Nurse RN Cath Lab - Anchorage, AK](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-cath-lab-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,876-$2,940/wk |  |  | Dec 23 |
 | Trustaff | [Travel Cath Lab RN - Anchorage, AK](https://nursingjobs.now/jobs/trustaff/travel-cath-lab-rn-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $3,087-$3,238/wk |  | 13 weeks, 40 hours a week, days | Dec 23 |
 | Trustaff | [Travel Wound Care Nurse - Anchorage, AK](https://nursingjobs.now/jobs/trustaff/travel-wound-care-nurse-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | $2,673/wk |  | 13 weeks, 40 hours a week, days | Dec 23 |

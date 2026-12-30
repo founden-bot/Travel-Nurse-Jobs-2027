@@ -1,26 +1,24 @@
 ---
 title: "Travel Nurse Jobs in Springfield, MO (2027)"
-description: "11 open travel nurse jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
+description: "9 open travel nurse jobs in Springfield, Missouri, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Springfield, MO (2027)
 
-**11 open travel nurse jobs in Springfield, MO, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/travel-healthcare-jobs/missouri?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Springfield](https://nursingjobs.now/travel-nurse-pay/missouri/springfield?utm_source=github&utm_medium=travel-jobs-list): $2,044 a week in the middle of 93 open postings, by specialty and by agency.
+**9 open travel nurse jobs in Springfield, MO, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Missouri, with filters](https://nursingjobs.now/travel-healthcare-jobs/missouri?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Springfield](https://nursingjobs.now/travel-nurse-pay/missouri/springfield?utm_source=github&utm_medium=travel-jobs-list): $2,005 a week in the middle of 106 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Missouri](../states/missouri.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MO&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - Springfield, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,250/wk | Jan 25 | 13 weeks, nights | Dec 28 |
-| Cross Country Healthcare | [Travel Registered Nurse - Operating Room - Springfield, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-operating-room-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,221/wk | Jan 4 | 13 weeks, 40 hours a week, days | Dec 28 |
-| TRS Healthcare | [Travel Registered Nurse - OR - Operating Room - Springfield, MO](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-or-operating-room-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,198/wk | Jan 4 | 13 weeks | Dec 28 |
-| TRS Healthcare | [Travel Registered Nurse - Post Anesthesia Care Unit - Springfield, MO](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-post-anesthesia-care-unit-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,064/wk | Jan 4 | 13 weeks | Dec 28 |
-| Triage Staffing | [Travel Registered Nurse ER RN - Springfield, MO](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-er-rn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,690-$2,076/wk |  | 13 weeks | Dec 28 |
-| Triage Staffing | [Travel Registered Nurse OR RN - Springfield, MO](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-or-rn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,036/wk |  | 13 weeks | Dec 28 |
-| Triage Staffing | [Travel Registered Nurse PACU RN - Springfield, MO](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-pacu-rn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,890/wk |  | 13 weeks | Dec 28 |
-| Trustaff | [Travel Emergency Room RN - Springfield, MO](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,790-$2,157/wk |  | 13 weeks, 36 hours a week, days | Dec 28 |
-| Trustaff | [Travel Operating Room RN - Springfield, MO](https://nursingjobs.now/jobs/trustaff/travel-operating-room-rn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,139/wk |  | 13 weeks, 40 hours a week, days | Dec 28 |
-| Trustaff | [Travel PACU RN - Springfield, MO](https://nursingjobs.now/jobs/trustaff/travel-pacu-rn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,006/wk |  | 13 weeks, 40 hours a week, days | Dec 28 |
-| Ventura MedStaff | [Travel Registered Nurse - Cardiac Telemetry - Springfield, MO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-telemetry-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,909/wk |  |  | Dec 27 |
+| American Traveler | [Travel LPN - Rehab - In Patient - Springfield, MO](https://nursingjobs.now/jobs/american-traveler/travel-lpn-rehab-in-patient-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,474/wk |  | 12 weeks | Dec 30 |
+| Supplemental Health Care | [Travel Lpn/lvn - Rehab Facility - Springfield, MO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-lpn-lvn-rehab-facility-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,420-$1,555/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - Cardiac Telemetry - Springfield, MO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-telemetry-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,879-$1,909/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - ER - Springfield, MO](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $2,113/wk |  |  | Dec 30 |
+| Advantis Medical | [Inpatient Rehab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/inpatient-rehab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,033-$2,767/wk |  | 13 weeks | Dec 29 |
+| Advantis Medical | [Neuro/Trauma ICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/neuro-trauma-icu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,368-$3,076/wk |  | 13 weeks, nights | Dec 29 |
+| Cross Country Healthcare | [Travel Licensed Practical Nurse - Medical Surgical Rehabilitation Floor - Springfield, MO](https://nursingjobs.now/jobs/cross-country-healthcare/travel-licensed-practical-nurse-medical-surgical-rehabilitation-floor-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,499/wk | Jan 4 | 12 weeks, 36 hours a week, nights | Dec 29 |
+| TRS Healthcare | [Travel Licensed Practical/Vocational Nurse - Rehab Inpatient - Springfield, MO](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-rehab-inpatient-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,587/wk | Jan 4 | 12 weeks, 36 hours a week | Dec 29 |
+| Trustaff | [Travel LPN/LVN - Springfield, MO](https://nursingjobs.now/jobs/trustaff/travel-lpn-lvn-springfield-mo?utm_source=github&utm_medium=travel-jobs-list) | $1,539/wk |  | 12 weeks, 36 hours a week, nights | Dec 29 |

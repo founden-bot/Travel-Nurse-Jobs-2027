@@ -5,16 +5,16 @@ description: "11 open travel nurse jobs in Payson, Utah, with the pay each posti
 
 # Travel Nurse Jobs in Payson, UT (2027)
 
-**11 open travel nurse jobs in Payson, UT, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/travel-healthcare-jobs/utah?utm_source=github&utm_medium=travel-jobs-list).
+**11 open travel nurse jobs in Payson, UT, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Utah, with filters](https://nursingjobs.now/travel-healthcare-jobs/utah?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Utah](../states/utah.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=UT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Advantis Medical | [NICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/nicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,210-$3,284/wk |  | 13 weeks, days | Dec 28 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $1,764-$2,806/wk |  |  | Dec 27 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $1,637-$2,806/wk |  |  | Dec 30 |
+| Advantis Medical | [NICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/nicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,210-$3,227/wk |  | 13 weeks, nights | Dec 29 |
 | ARMStaffing | [Travel RN NICU - Payson, UT - $1952 Est. Wkly - Payson, UT](https://nursingjobs.now/jobs/armstaffing/travel-rn-nicu-payson-ut-1952-est-wkly-payson-ut?utm_source=github&utm_medium=travel-jobs-list) | $1,953/wk |  | 13 weeks | Dec 23 |
 | Gifted Healthcare | [Travel NICU Registered Nurse (RN) job in Payson, UT - Payson, UT](https://nursingjobs.now/jobs/gifted-healthcare/travel-nicu-registered-nurse-rn-job-in-payson-ut-payson-ut?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 23 |
 | Triage Staffing | [Travel Registered Nurse NICU RN - Payson, UT](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-nicu-rn-payson-ut?utm_source=github&utm_medium=travel-jobs-list) | $1,878/wk |  | 12 weeks | Dec 23 |

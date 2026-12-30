@@ -5,9 +5,9 @@ description: "9 open travel contracts whose title says neonatal nurse practition
 
 # Travel Neonatal Nurse Practitioner (NNP) Jobs (2027)
 
-**9 open jobs whose title names this work, in 7 states. Updated Dec 29, 2026.**
+**9 open jobs whose title names this work, in 7 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Neonatal nurse practitioner (NNP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

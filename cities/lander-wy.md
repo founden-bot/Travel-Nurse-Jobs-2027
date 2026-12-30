@@ -5,15 +5,15 @@ description: "19 open travel nurse jobs in Lander, Wyoming, with the pay each po
 
 # Travel Nurse Jobs in Lander, WY (2027)
 
-**19 open travel nurse jobs in Lander, WY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Lander](https://nursingjobs.now/travel-nurse-pay/wyoming/lander?utm_source=github&utm_medium=travel-jobs-list): $2,040 a week in the middle of 25 open postings, by specialty and by agency.
+**19 open travel nurse jobs in Lander, WY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Lander](https://nursingjobs.now/travel-nurse-pay/wyoming/lander?utm_source=github&utm_medium=travel-jobs-list): $2,040 a week in the middle of 25 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wyoming](../states/wyoming.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Advantis Medical | [Admin/Mgmt Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/admin-mgmt-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,005-$3,224/wk |  | 13 weeks, nights | Dec 28 |
+| Advantis Medical | [Admin/Mgmt Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/admin-mgmt-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,005-$3,224/wk |  | 13 weeks, days | Dec 29 |
 | Prime Time Healthcare | [Travel RN L&D - Lander, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | $2,392-$2,673/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN Med Surg - Lander, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | $1,936-$2,164/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN ICU - Lander, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | $2,050-$2,291/wk |  |  | Dec 23 |

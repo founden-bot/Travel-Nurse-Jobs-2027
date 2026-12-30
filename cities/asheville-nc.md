@@ -1,30 +1,32 @@
 ---
 title: "Travel Nurse Jobs in Asheville, NC (2027)"
-description: "15 open travel nurse jobs in Asheville, North Carolina, with the pay each posting states. Updated every day."
+description: "17 open travel nurse jobs in Asheville, North Carolina, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Asheville, NC (2027)
 
-**15 open travel nurse jobs in Asheville, NC, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-carolina?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Asheville](https://nursingjobs.now/travel-nurse-pay/north-carolina/asheville?utm_source=github&utm_medium=travel-jobs-list): $2,048 a week in the middle of 342 open postings, by specialty and by agency.
+**17 open travel nurse jobs in Asheville, NC, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in North Carolina, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-carolina?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Asheville](https://nursingjobs.now/travel-nurse-pay/north-carolina/asheville?utm_source=github&utm_medium=travel-jobs-list): $2,050 a week in the middle of 355 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in North Carolina](../states/north-carolina.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| ARMStaffing | [Travel RN Mother-Baby - Post Partum - Asheville, NC - $1728 Est. Wkly - Asheville, NC](https://nursingjobs.now/jobs/armstaffing/travel-rn-mother-baby-post-partum-asheville-nc-1728-est-wkly-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,729/wk |  | 13 weeks, days | Dec 29 |
-| Advantis Medical | [Inpatient Rehab Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/inpatient-rehab-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,033-$2,767/wk |  | 8 weeks, days | Dec 29 |
-| Advantis Medical | [Psych Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/psych-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,580-$2,449/wk |  | 13 weeks, nights | Dec 29 |
-| Gifted Healthcare | [Travel Rehab Registered Nurse (RN) job in Asheville, NC - Asheville, NC](https://nursingjobs.now/jobs/gifted-healthcare/travel-rehab-registered-nurse-rn-job-in-asheville-nc-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 29 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): PCU/IMC/Stepdown](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-pcu-imc-stepdown?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 29 |
-| TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 29 |
-| TotalMed | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | $2,449-$3,763/wk |  |  | Dec 29 |
-| Advantis Medical | [Mother-Baby/Couplet Care/Post Partum Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/mother-baby-couplet-care-post-partum-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,646-$2,707/wk |  | 13 weeks, nights | Dec 28 |
-| American Traveler | [Travel RN - Rehab - In Patient - Asheville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-rehab-in-patient-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,941/wk |  |  | Dec 28 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): Post-Partum](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-post-partum?utm_source=github&utm_medium=travel-jobs-list) | $1,577-$2,181/wk |  |  | Dec 28 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): SICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-sicu?utm_source=github&utm_medium=travel-jobs-list) | $1,759-$2,599/wk |  |  | Dec 28 |
-| Soliant Health | [Travel Labor & Delivery Registered Nurse (RN) - Asheville, NC](https://nursingjobs.now/jobs/soliant-health/travel-labor-delivery-registered-nurse-rn-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) |  |  | 40 hours a week | Dec 28 |
-| Supplemental Health Care | [Travel Case Management Registered Nurse - Asheville, NC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-case-management-registered-nurse-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,831-$2,228/wk |  |  | Dec 28 |
-| Supplemental Health Care | [Travel Postpartum Registered Nurse - Asheville, NC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-postpartum-registered-nurse-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,550-$1,679/wk |  | 36 hours a week | Dec 28 |
-| Supplemental Health Care | [Travel Rehabilitation Registered Nurse - Asheville, NC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-rehabilitation-registered-nurse-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,615-$1,749/wk |  | 36 hours a week | Dec 28 |
+| Gifted Healthcare | [Travel Operating Room Registered Nurse (RN) job in Asheville, NC - Asheville, NC](https://nursingjobs.now/jobs/gifted-healthcare/travel-operating-room-registered-nurse-rn-job-in-asheville-nc-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 30 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): Cath Lab](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | $1,890-$3,579/wk |  |  | Dec 30 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): Rehab](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-rehab?utm_source=github&utm_medium=travel-jobs-list) | $1,406-$2,528/wk |  |  | Dec 30 |
+| Tact Medical Staffing | [Travel Registered Nurse – Emergency Room - Asheville, NC](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-emergency-room-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,787-$2,203/wk |  |  | Dec 30 |
+| TotalMed | [Travel LPN - Acute Care](https://nursingjobs.now/jobs/totalmed/travel-lpn-acute-care?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 30 |
+| TotalMed | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | $2,449-$3,763/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - CVICU - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cvicu-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $2,072-$2,138/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - CVOR Tech - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cvor-tech-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $2,175-$2,181/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - Cardiac - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-cardiac-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $2,568/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - Case Manager - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-case-manager-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $2,298-$2,312/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - Charge Nurse - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-charge-nurse-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,934-$1,936/wk |  |  | Dec 30 |
+| Ventura MedStaff | [Travel Registered Nurse - ER - Asheville, NC](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-er-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $2,011-$2,442/wk |  |  | Dec 30 |
+| American Traveler | [Travel RN - Telemetry - Asheville, NC](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $2,016-$2,263/wk |  | 13 weeks | Dec 29 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): Case Management](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-case-management?utm_source=github&utm_medium=travel-jobs-list) | $1,958-$3,297/wk |  |  | Dec 29 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): Orthopedics](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-orthopedics?utm_source=github&utm_medium=travel-jobs-list) | $1,734-$2,251/wk |  |  | Dec 29 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): SICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-sicu?utm_source=github&utm_medium=travel-jobs-list) | $1,759-$2,755/wk |  |  | Dec 29 |
+| OneStaff Medical | [Travel Registered Nurse RN Orthopaedic - Asheville, NC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-orthopaedic-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | $1,916/wk |  |  | Dec 29 |

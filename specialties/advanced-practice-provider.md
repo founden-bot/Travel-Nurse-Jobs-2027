@@ -1,18 +1,19 @@
 ---
 title: "Travel Advanced Practice Provider (APP) Jobs (2027)"
-description: "19 open travel contracts whose title says advanced practice provider (APP), with the place and the pay each posting states. Updated every day."
+description: "20 open travel contracts whose title says advanced practice provider (APP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Travel Advanced Practice Provider (APP) Jobs (2027)
 
-**19 open jobs whose title names this work, in 15 states. Updated Dec 29, 2026.**
+**20 open jobs whose title names this work, in 15 states. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [Advanced practice provider (APP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
+| Integrity Care Group | [Full Time - NP or PA - OK FLEX - Heavy Travel](https://nursingjobs.now/jobs/integrity-care-group/full-time-np-or-pa-ok-flex-heavy-travel?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK |  |  |  | Dec 29 |
 | UnitedHealth Group | [NP or PA - HouseCalls Statewide Traveler in Maine](https://nursingjobs.now/jobs/unitedhealth-group/np-or-pa-housecalls-statewide-traveler-in-maine?utm_source=github&utm_medium=travel-jobs-list) | Biddeford, ME |  |  |  | Dec 28 |
 | MedElite Group | [Travel Primary Care Nurse Practitioner/ Physician's Assistant](https://nursingjobs.now/jobs/medelite-group/travel-primary-care-nurse-practitioner-physician-s-assistant?utm_source=github&utm_medium=travel-jobs-list) | ME &, MA and 1 more |  |  |  | Dec 23 |
 | UnitedHealth Group | [Nurse Practitioner or Physician Assistant HouseCalls - Statewide Traveler - IN](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-or-physician-assistant-housecalls-statewide-traveler-in?utm_source=github&utm_medium=travel-jobs-list) | Indianapolis, IN |  |  |  | Dec 22 |

@@ -5,9 +5,9 @@ description: "9 open travel nurse jobs in Cheyenne, Wyoming, with the pay each p
 
 # Travel Nurse Jobs in Cheyenne, WY (2027)
 
-**9 open travel nurse jobs in Cheyenne, WY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
+**9 open travel nurse jobs in Cheyenne, WY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wyoming](../states/wyoming.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 

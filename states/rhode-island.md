@@ -1,13 +1,13 @@
 ---
 title: "Travel Nurse Jobs in Rhode Island (2027)"
-description: "72 open travel nurse jobs in Rhode Island, at Soliant Health, Trustaff, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "72 open travel nurse jobs in Rhode Island, at Trustaff, Soliant Health, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Rhode Island (2027)
 
 Contracts that have already started are left out. The newest come first, with a few from each agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [New travel nurse jobs in Rhode Island by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=RI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,12 +15,12 @@ By city: [Warwick](../cities/warwick-ri.md) (24), [Providence](../cities/provide
 
 What travel nurses are paid by city, the middle of the open postings: [Warwick, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/warwick?utm_source=github&utm_medium=travel-jobs-list) ($2,655 a week), [Providence, RI](https://nursingjobs.now/travel-nurse-pay/rhode-island/providence?utm_source=github&utm_medium=travel-jobs-list) ($2,490 a week).
 
-**72 open in Rhode Island. Updated Dec 29, 2026.** The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list).
+**72 open in Rhode Island. Updated Dec 30, 2026.** The 67 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/rhode-island?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
-| TotalMed | [Travel RN - Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | Warwick, RI and 18 more | $2,408-$3,871/wk |  |  | Dec 29 |
-| Advantis Medical | [Interventional Radiology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/interventional-radiology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Warwick, RI and 51 more | $1,708-$3,479/wk |  | 13 weeks, days | Dec 28 |
+| TotalMed | [Travel RN - Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | Warwick, RI and 19 more | $2,408-$3,871/wk |  |  | Dec 30 |
+| Advantis Medical | [Interventional Radiology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/interventional-radiology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Warwick, RI and 48 more | $1,708-$3,479/wk |  | 13 weeks, days | Dec 29 |
 | Prime Time Healthcare | [Travel RN ICU - North Providence, RI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-north-providence-ri?utm_source=github&utm_medium=travel-jobs-list) | North Providence, RI | $2,340-$2,600/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN ER - Providence, RI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-providence-ri?utm_source=github&utm_medium=travel-jobs-list) | Providence, RI | $2,392-$2,673/wk |  |  | Dec 25 |
 | ARMStaffing | [Travel RN ER - Providence, RI - $2453 Est. Wkly - Providence, RI](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-providence-ri-2453-est-wkly-providence-ri?utm_source=github&utm_medium=travel-jobs-list) | Providence, RI | $2,454/wk |  | 13 weeks, nights | Dec 24 |

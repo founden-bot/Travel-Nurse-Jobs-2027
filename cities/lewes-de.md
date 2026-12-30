@@ -5,15 +5,15 @@ description: "11 open travel nurse jobs in Lewes, Delaware, with the pay each po
 
 # Travel Nurse Jobs in Lewes, DE (2027)
 
-**11 open travel nurse jobs in Lewes, DE, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
+**11 open travel nurse jobs in Lewes, DE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| TotalMed | [Travel RN - Operating Room (OR)](https://nursingjobs.now/jobs/totalmed/travel-rn-operating-room-or?utm_source=github&utm_medium=travel-jobs-list) | $2,401-$3,948/wk | Feb 8 |  | Dec 29 |
+| TotalMed | [Travel RN - Operating Room (OR)](https://nursingjobs.now/jobs/totalmed/travel-rn-operating-room-or?utm_source=github&utm_medium=travel-jobs-list) | $2,401-$3,948/wk |  |  | Dec 30 |
 | ARMStaffing | [Travel RN PCU - Lewes, DE - $2040 Est. Wkly - Lewes, DE](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-lewes-de-2040-est-wkly-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | $2,041/wk |  |  | Dec 27 |
 | Cross Country Healthcare | [Travel Registered Nurse - Operating Room - Lewes, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-operating-room-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | $2,366/wk | Jan 25 | 13 weeks, 36 hours a week, days | Dec 26 |
 | Triage Staffing | [Travel Registered Nurse OR RN - Lewes, DE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-or-rn-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | $2,509/wk |  | 13 weeks | Dec 26 |

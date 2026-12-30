@@ -1,20 +1,19 @@
 ---
 title: "Travel Nurse Jobs in Cody, WY (2027)"
-description: "11 open travel nurse jobs in Cody, Wyoming, with the pay each posting states. Updated every day."
+description: "10 open travel nurse jobs in Cody, Wyoming, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Cody, WY (2027)
 
-**11 open travel nurse jobs in Cody, WY, are on this list. Updated Dec 29, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
+**10 open travel nurse jobs in Cody, WY, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 [This list in Wyoming](../states/wyoming.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,009-$3,158/wk |  | 13 weeks, nights | Dec 29 |
-| Gifted Healthcare | [Travel CCU Registered Nurse (RN) job in Cody, WY - Cody, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-ccu-registered-nurse-rn-job-in-cody-wy-cody-wy?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 24 |
+| Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,009-$3,158/wk |  | 13 weeks, days | Dec 29 |
 | American Traveler | [Travel RN - ICU - Cody, WY](https://nursingjobs.now/jobs/american-traveler/travel-rn-icu-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | $2,458/wk |  | 13 weeks | Dec 23 |
 | Cross Country Healthcare | [Travel Registered Nurse - Intensive Care Unit - Cody, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | $2,389/wk | Jan 11 | 13 weeks, 36 hours a week, rotating | Dec 23 |
 | OneStaff Medical | [Travel Registered Nurse RN Intensive Care Unit ICU - Cody, WY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-intensive-care-unit-icu-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | $2,116/wk |  |  | Dec 23 |

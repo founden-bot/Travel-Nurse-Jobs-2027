@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in West Virginia (2027)"
-description: "490 open travel nurse jobs in West Virginia, at ARMStaffing, Tact Medical Staffing, White Glove Placement and others, with the pay each posting states. Updated every day."
+description: "490 open travel nurse jobs in West Virginia, at Tact Medical Staffing, ARMStaffing, White Glove Placement and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in West Virginia (2027)

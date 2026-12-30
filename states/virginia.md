@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Virginia (2027)"
-description: "1,506 open travel nurse jobs in Virginia, at Advantis Medical, TotalMed, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,506 open travel nurse jobs in Virginia, at TotalMed, Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Virginia (2027)

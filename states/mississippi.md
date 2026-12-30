@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Mississippi (2027)"
-description: "231 open travel nurse jobs in Mississippi, at Prime Time Healthcare, Gifted Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "231 open travel nurse jobs in Mississippi, at Gifted Healthcare, Prime Time Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Mississippi (2027)

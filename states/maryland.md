@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maryland (2027)"
-description: "533 open travel nurse jobs in Maryland, at ARMStaffing, American Traveler, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "533 open travel nurse jobs in Maryland, at American Traveler, ARMStaffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maryland (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in North Carolina (2027)"
-description: "2,070 open travel nurse jobs in North Carolina, at TotalMed, Advantis Medical, Soliant Health and others, with the pay each posting states. Updated every day."
+description: "2,070 open travel nurse jobs in North Carolina, at Advantis Medical, TotalMed, Soliant Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in North Carolina (2027)

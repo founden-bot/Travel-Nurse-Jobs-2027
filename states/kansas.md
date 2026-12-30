@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kansas (2027)"
-description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), ARMStaffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "570 open travel nurse jobs in Kansas, at Stone Harbor Staffing Group (Tidepoint), Supplemental Health Care, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kansas (2027)

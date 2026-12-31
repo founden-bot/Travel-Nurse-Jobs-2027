@@ -1,24 +1,37 @@
 ---
 title: "Travel Nurse Jobs in Scottsbluff, NE (2027)"
-description: "9 open travel nurse jobs in Scottsbluff, Nebraska, with the pay each posting states. Updated every day."
+description: "22 open travel nurse jobs in Scottsbluff, Nebraska, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Scottsbluff, NE (2027)
 
-**9 open travel nurse jobs in Scottsbluff, NE, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/travel-healthcare-jobs/nebraska?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Scottsbluff](https://nursingjobs.now/travel-nurse-pay/nebraska/scottsbluff?utm_source=github&utm_medium=travel-jobs-list): $2,286 a week in the middle of 36 open postings, by specialty and by agency.
+**22 open travel nurse jobs in Scottsbluff, NE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Nebraska, with filters](https://nursingjobs.now/travel-healthcare-jobs/nebraska?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Scottsbluff](https://nursingjobs.now/travel-nurse-pay/nebraska/scottsbluff?utm_source=github&utm_medium=travel-jobs-list): $2,286 a week in the middle of 40 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Nebraska](../states/nebraska.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Ventura MedStaff | [Travel Registered Nurse - Psych - Scottsbluff, NE](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-psych-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | $2,221/wk |  |  | Dec 30 |
-| Advantis Medical | [Dialysis Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/dialysis-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,801-$2,443/wk |  | 13 weeks, days | Dec 29 |
-| Advantis Medical | [Psych Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/psych-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,580-$3,090/wk |  | 13 weeks, mids | Dec 29 |
-| Prime Time Healthcare | [Travel RN Dialysis - Scottsbluff, NE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-dialysis-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | $2,050-$2,278/wk |  |  | Dec 25 |
-| ARMStaffing | [Travel RN Behavioral Health - Scottsbluff, NE - $2177 Est. Wkly - Scottsbluff, NE](https://nursingjobs.now/jobs/armstaffing/travel-rn-behavioral-health-scottsbluff-ne-2177-est-wkly-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | $2,178/wk |  | 13 weeks | Dec 24 |
-| Gifted Healthcare | [Travel Dialysis Registered Nurse (RN) job in Scottsbluff, NE - Scottsbluff, NE](https://nursingjobs.now/jobs/gifted-healthcare/travel-dialysis-registered-nurse-rn-job-in-scottsbluff-ne-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 24 |
-| Gifted Healthcare | [Travel Psych Registered Nurse (RN) job in Scottsbluff, NE - Scottsbluff, NE](https://nursingjobs.now/jobs/gifted-healthcare/travel-psych-registered-nurse-rn-job-in-scottsbluff-ne-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 24 |
-| Cross Country Healthcare | [Travel Registered Nurse - Psychiatric Unit - Scottsbluff, NE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | $2,242/wk | Jan 11 | 13 weeks, 36 hours a week, days | Dec 23 |
-| Supplemental Health Care | [Travel Psychiatry Adult Registered Nurse - Scottsbluff, NE](https://nursingjobs.now/jobs/supplemental-healthcare/travel-psychiatry-adult-registered-nurse-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | $2,098-$2,269/wk |  | 40 hours a week | Dec 23 |
+| Prime Time Healthcare | [Travel RN CCU - Scottsbluff, NE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-ccu-scottsbluff-ne?utm_source=github&utm_medium=travel-jobs-list) | $2,412-$2,680/wk |  |  | Dec 31 |
+| Advantis Medical | [Psych Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/psych-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,134-$3,090/wk |  |  | Dec 30 |
+| Astrya Global | [Travel Nursing - ICU](https://nursingjobs.now/jobs/astrya-global/travel-nursing-icu?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 30 |
+| Astrya Global | [Travel Nursing - MED-SURG](https://nursingjobs.now/jobs/astrya-global/travel-nursing-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $18-$55/hr |  |  | Dec 30 |
+| Astrya Global | [Travel Nursing - OR](https://nursingjobs.now/jobs/astrya-global/travel-nursing-or?utm_source=github&utm_medium=travel-jobs-list) | $18-$52/hr |  |  | Dec 30 |
+| Astrya Global | [Travel Nursing - PSYCH](https://nursingjobs.now/jobs/astrya-global/travel-nursing-psych?utm_source=github&utm_medium=travel-jobs-list) | $18-$41/hr |  |  | Dec 30 |
+| Clear Choice Resources | [Travel RN - Behavioral Health - Psych](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-behavioral-health-psych?utm_source=github&utm_medium=travel-jobs-list) | $1,716-$2,373/wk |  |  | Dec 30 |
+| Clear Choice Resources | [Travel RN - ICU](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | $1,515-$3,151/wk |  |  | Dec 30 |
+| Clear Choice Resources | [Travel RN - Med/Surg](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $1,443-$2,905/wk |  |  | Dec 30 |
+| Clear Choice Resources | [Travel RN - OR](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-or?utm_source=github&utm_medium=travel-jobs-list) | $1,677-$3,068/wk |  |  | Dec 30 |
+| Convergence Medical Staffing | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-behavioral-health?utm_source=github&utm_medium=travel-jobs-list) | $1,851-$2,553/wk |  |  | Dec 30 |
+| Convergence Medical Staffing | [Travel RN - Dialysis](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-dialysis?utm_source=github&utm_medium=travel-jobs-list) | $1,781-$2,149/wk |  |  | Dec 30 |
+| Convergence Medical Staffing | [Travel RN - Operating Room](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-operating-room?utm_source=github&utm_medium=travel-jobs-list) | $1,768-$3,154/wk |  |  | Dec 30 |
+| Modern Healthcare Solutions | [Travel RN - Dialysis](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-dialysis?utm_source=github&utm_medium=travel-jobs-list) | $2,131-$2,190/wk |  |  | Dec 30 |
+| Modern Healthcare Solutions | [Travel RN - ICU](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | $1,728-$3,463/wk |  |  | Dec 30 |
+| Modern Healthcare Solutions | [Travel RN - Med Surg](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $1,355-$3,335/wk |  |  | Dec 30 |
+| Modern Healthcare Solutions | [Travel RN - Psych](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-psych?utm_source=github&utm_medium=travel-jobs-list) | $1,798-$2,571/wk |  |  | Dec 30 |
+| Openwork Health | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/openwork-health/travel-rn-behavioral-health?utm_source=github&utm_medium=travel-jobs-list) | $883-$2,617/wk |  |  | Dec 30 |
+| Openwork Health | [Travel RN - Dialysis - Acute](https://nursingjobs.now/jobs/openwork-health/travel-rn-dialysis-acute?utm_source=github&utm_medium=travel-jobs-list) | $1,703-$2,473/wk |  |  | Dec 30 |
+| Openwork Health | [Travel RN - MedSurg](https://nursingjobs.now/jobs/openwork-health/travel-rn-medsurg?utm_source=github&utm_medium=travel-jobs-list) | $1,512-$3,232/wk |  |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel RN - Dialysis](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-dialysis?utm_source=github&utm_medium=travel-jobs-list) | $1,672-$2,126/wk |  |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel RN - Psychiatric Adult](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-psychiatric-adult?utm_source=github&utm_medium=travel-jobs-list) | $2,167/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |

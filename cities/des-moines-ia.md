@@ -1,31 +1,33 @@
 ---
 title: "Travel Nurse Jobs in Des Moines, IA (2027)"
-description: "16 open travel nurse jobs in Des Moines, Iowa, with the pay each posting states. Updated every day."
+description: "18 open travel nurse jobs in Des Moines, Iowa, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Des Moines, IA (2027)
 
-**16 open travel nurse jobs in Des Moines, IA, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in Iowa, with filters](https://nursingjobs.now/travel-healthcare-jobs/iowa?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Des Moines](https://nursingjobs.now/travel-nurse-pay/iowa/des-moines?utm_source=github&utm_medium=travel-jobs-list): $2,156 a week in the middle of 116 open postings, by specialty and by agency.
+**18 open travel nurse jobs in Des Moines, IA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Iowa, with filters](https://nursingjobs.now/travel-healthcare-jobs/iowa?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Des Moines](https://nursingjobs.now/travel-nurse-pay/iowa/des-moines?utm_source=github&utm_medium=travel-jobs-list): $2,170 a week in the middle of 119 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in Iowa](../states/iowa.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=IA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| Advantis Medical | [Endoscopy Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/endoscopy-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,886-$3,160/wk |  | 13 weeks, days | Dec 30 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): MS-Tele](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-ms-tele?utm_source=github&utm_medium=travel-jobs-list) | $1,225-$3,278/wk |  |  | Dec 30 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - MS/Tele](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-ms-tele?utm_source=github&utm_medium=travel-jobs-list) | $1,465-$2,849/wk |  | 13 weeks | Dec 30 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - OR](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-or?utm_source=github&utm_medium=travel-jobs-list) | $1,618-$3,667/wk |  | 13 weeks | Dec 30 |
-| TotalMed | [Travel RN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-rn-clinic?utm_source=github&utm_medium=travel-jobs-list) | $2,430-$3,282/wk |  |  | Dec 30 |
-| TotalMed | [Travel RN - Interventional Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-interventional-radiology?utm_source=github&utm_medium=travel-jobs-list) | $2,420-$3,808/wk |  |  | Dec 30 |
-| TotalMed | [Travel RN - Operating Room (OR)](https://nursingjobs.now/jobs/totalmed/travel-rn-operating-room-or?utm_source=github&utm_medium=travel-jobs-list) | $2,401-$3,948/wk |  |  | Dec 30 |
-| Advantis Medical | [MedSurg/Tele Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/medsurg-tele-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,209-$3,209/wk |  | 13 weeks, nights | Dec 29 |
-| American Traveler | [Travel RN - Med/Surg Tele - Des Moines, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,899-$3,270/wk |  | 36 hours a week | Dec 29 |
-| Cross Country Healthcare | [Travel Registered Nurse - Medical Surgical With Telemetry - Des Moines, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $2,137-$3,110/wk | Feb 1 | 13 weeks, 36 hours a week, days | Dec 29 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Med/Surg](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) |  |  | 13 weeks | Dec 29 |
-| TRS Healthcare | [Travel Registered Nurse - Telemetry Unit - Des Moines, IA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-telemetry-unit-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,780-$2,308/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 29 |
-| Triage Staffing | [Travel Registered Nurse Telemetry RN - Des Moines, IA](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-telemetry-rn-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,818-$2,270/wk |  | 13 weeks | Dec 29 |
-| Trustaff | [Travel Med Surgical Tele RN - Des Moines, IA](https://nursingjobs.now/jobs/trustaff/travel-med-surgical-tele-rn-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,881-$2,354/wk |  | 13 weeks, 36 hours a week, days | Dec 29 |
-| Ventura MedStaff | [Travel Registered Nurse - Medsurg/Telemetry - Des Moines, IA](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-medsurg-telemetry-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,842/wk |  |  | Dec 29 |
+| Advantis Medical | [Endoscopy Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/endoscopy-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,886-$3,160/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN L&D - Des Moines, IA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $2,620-$2,928/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN Med Tele - Des Moines, IA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-tele-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,777-$2,495/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN PEDS ER - Des Moines, IA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-peds-er-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $2,392-$2,801/wk |  |  | Dec 31 |
+| TotalMed | [Travel RN - MedSurg](https://nursingjobs.now/jobs/totalmed/travel-rn-medsurg?utm_source=github&utm_medium=travel-jobs-list) | $2,405-$4,613/wk |  |  | Dec 31 |
+| Ventura MedStaff | [Travel Registered Nurse - ICU - Des Moines, IA](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-icu-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $2,116-$2,224/wk |  |  | Dec 31 |
+| Ventura MedStaff | [Travel Registered Nurse - Medsurg/Telemetry - Des Moines, IA](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-medsurg-telemetry-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,842-$2,116/wk |  |  | Dec 31 |
+| American Traveler | [Travel RN - Med/Surg - Des Moines, IA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $2,134-$3,270/wk |  |  | Dec 30 |
+| Converdia Health Staffing | [Travel RN - ICU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | $1,550-$3,331/wk |  |  | Dec 30 |
+| Converdia Health Staffing | [Travel RN - L&D](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | $1,557-$3,503/wk |  |  | Dec 30 |
+| Converdia Health Staffing | [Travel RN - Med Surg / Tele](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-med-surg-tele?utm_source=github&utm_medium=travel-jobs-list) | $1,564-$2,614/wk |  |  | Dec 30 |
+| Converdia Health Staffing | [Travel RN - Neuro](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-neuro?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 30 |
+| Cross Country Healthcare | [Travel Registered Nurse - Medical Surgical Floor - Des Moines, IA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $2,054-$3,110/wk |  |  | Dec 30 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): CVOR](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-cvor?utm_source=github&utm_medium=travel-jobs-list) | $2,180-$3,390/wk |  |  | Dec 30 |
+| OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Des Moines, IA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | $1,826-$2,351/wk |  |  | Dec 30 |
+| Voca Healthcare | [Travel RN - ICU - Intensive Care Unit](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-icu-intensive-care-unit?utm_source=github&utm_medium=travel-jobs-list) | $47-$82.45/hr |  |  | Dec 30 |
+| Voca Healthcare | [Travel RN - Med Surg](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $46.94-$78.63/hr |  |  | Dec 30 |
 | UnitedHealth Group | [Nurse Practitioner - HouseCalls - Statewide Traveler, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-statewide-traveler-ia?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 4 |

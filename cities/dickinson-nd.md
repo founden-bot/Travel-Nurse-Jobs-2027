@@ -1,24 +1,23 @@
 ---
 title: "Travel Nurse Jobs in Dickinson, ND (2027)"
-description: "9 open travel nurse jobs in Dickinson, North Dakota, with the pay each posting states. Updated every day."
+description: "8 open travel nurse jobs in Dickinson, North Dakota, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Dickinson, ND (2027)
 
-**9 open travel nurse jobs in Dickinson, ND, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-dakota?utm_source=github&utm_medium=travel-jobs-list).
+**8 open travel nurse jobs in Dickinson, ND, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in North Dakota, with filters](https://nursingjobs.now/travel-healthcare-jobs/north-dakota?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in North Dakota](../states/north-dakota.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=ND&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| TotalMed | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/totalmed/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | $2,409-$4,385/wk | Jan 18 |  | Dec 30 |
-| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | $1,078-$1,977/wk |  | 4 weeks, evenings | Dec 29 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | $1,026-$1,839/wk |  | 13 weeks, nights | Dec 29 |
-| Cross Country Healthcare | [Travel Registered Nurse - Labor And Delivery Department - Dickinson, ND](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,818-$3,074/wk | Jan 18 | 13 weeks, 36 hours a week, nights | Dec 28 |
-| OneStaff Medical | [Travel Registered Nurse RN Labor and Delivery L&D - Dickinson, ND](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-labor-and-delivery-l-d-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,589-$2,814/wk |  |  | Dec 28 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER 48's](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er-48-s?utm_source=github&utm_medium=travel-jobs-list) | $2,406-$3,654/wk |  | 13 weeks | Dec 28 |
-| TRS Healthcare | [Travel Registered Nurse - OB - Labor & Delivery - Dickinson, ND](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ob-labor-delivery-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,823-$3,092/wk | Jan 18 | 36 hours a week | Dec 28 |
-| Triage Staffing | [Travel Registered Nurse L&D RN - Dickinson, ND](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-l-d-rn-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,784-$3,031/wk |  | 13 weeks | Dec 28 |
-| Prime Time Healthcare | [Travel RN ICU - Dickinson, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,050-$2,291/wk |  |  | Dec 25 |
+| Advantis Medical | [Labor and Delivery Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/labor-and-delivery-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,285-$3,367/wk |  |  | Dec 31 |
+| American Traveler | [Travel RN - Labor & Delivery - LDRP - Dickinson, ND](https://nursingjobs.now/jobs/american-traveler/travel-rn-labor-delivery-ldrp-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,887-$3,139/wk |  |  | Dec 31 |
+| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | $1,759-$3,825/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN ER - Dickinson, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-dickinson-nd?utm_source=github&utm_medium=travel-jobs-list) | $2,232-$2,495/wk |  |  | Dec 31 |
+| TotalMed | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/totalmed/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | $2,409-$4,385/wk |  |  | Dec 31 |
+| Amare Medical Network | [Travel LPN/LVN - LTC](https://nursingjobs.now/jobs/amare-medical-network/travel-lpn-lvn-ltc?utm_source=github&utm_medium=travel-jobs-list) | $23.28-$54.46/hr |  |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel RN - ICU](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | $1,572-$2,560/wk |  |  | Dec 30 |
+| THP Healthcare Staffing | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | $2,172-$2,549/wk |  |  | Dec 30 |

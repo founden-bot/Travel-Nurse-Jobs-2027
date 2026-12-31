@@ -5,20 +5,20 @@ description: "9 open travel contracts whose title says Wound nurse, with the pla
 
 # Travel Wound Nurse Jobs (2027)
 
-**9 open jobs whose title names this work, in 7 states and Washington, DC. Updated Dec 30, 2026.**
+**9 open jobs whose title names this work, in 9 states and Washington, DC. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [Wound nurse pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
-| TotalMed | [Travel RN - Wound Care](https://nursingjobs.now/jobs/totalmed/travel-rn-wound-care?utm_source=github&utm_medium=travel-jobs-list) | Fort Defiance, AZ and 14 more | $2,429-$3,121/wk |  |  | Dec 30 |
-| White Glove Placement | [Travel RN - Wound Care Jobs in Brooklyn, NY - Brooklyn, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-wound-care-jobs-in-brooklyn-ny-brooklyn-ny?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $2,817-$2,935/wk | Feb 1 | 13 weeks, 40 hours a week | Dec 30 |
+| Prime Time Healthcare | [Travel RN Wound Care - Baltimore, MD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-wound-care-baltimore-md?utm_source=github&utm_medium=travel-jobs-list) | Baltimore, MD | $1,989-$2,223/wk |  |  | Dec 31 |
+| TotalMed | [Travel RN - Wound Care](https://nursingjobs.now/jobs/totalmed/travel-rn-wound-care?utm_source=github&utm_medium=travel-jobs-list) | Fort Defiance, AZ and 15 more | $2,429-$3,121/wk |  |  | Dec 31 |
+| Cross Country Healthcare | [Travel Registered Nurse - Wound Care - Farmington, CT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-wound-care-farmington-ct?utm_source=github&utm_medium=travel-jobs-list) | Farmington, CT | $2,966/wk | Jan 25 | 13 weeks, 40 hours a week, days | Dec 30 |
+| Modern Healthcare Solutions | [Travel RN - Wound Care](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-wound-care?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK and 3 more | $2,527-$2,889/wk |  |  | Dec 30 |
+| Skyline Med Staff | [Travel RN - Wound Care/Ostomy](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-wound-care-ostomy?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK and 3 more | $1,718-$2,656/wk |  |  | Dec 30 |
+| Talent4Health | [Travel RN - Wound Care](https://nursingjobs.now/jobs/talent4health/travel-rn-wound-care?utm_source=github&utm_medium=travel-jobs-list) | Baltimore, MD and 1 more | $2,356-$2,517/wk |  |  | Dec 30 |
+| Voca Healthcare | [Travel RN - Wound Care](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-wound-care?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK and 4 more | $56.64-$71.90/hr |  |  | Dec 30 |
 | Supplemental Health Care | [Travel Wound Care Registered Nurse - Washington, DC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-wound-care-registered-nurse-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,198-$2,431/wk |  | 13 weeks | Dec 29 |
-| Prime Time Healthcare | [Travel RN Wound Care - Soldotna, AK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-wound-care-soldotna-ak?utm_source=github&utm_medium=travel-jobs-list) | Soldotna, AK | $2,210-$2,470/wk |  |  | Dec 25 |
-| ARMStaffing | [Travel RN Wound Care - Anchorage, AK - $2784 Est. Wkly - Anchorage, AK](https://nursingjobs.now/jobs/armstaffing/travel-rn-wound-care-anchorage-ak-2784-est-wkly-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,785/wk |  | 13 weeks, 40 hours a week, days | Dec 24 |
-| Cross Country Healthcare | [Travel Registered Nurse - Wound Care - Anchorage, AK](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-wound-care-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,558/wk | Jan 25 | 13 weeks, 40 hours a week, days | Dec 23 |
-| Trustaff | [Travel Wound Care Nurse - Anchorage, AK](https://nursingjobs.now/jobs/trustaff/travel-wound-care-nurse-anchorage-ak?utm_source=github&utm_medium=travel-jobs-list) | Anchorage, AK | $2,673/wk |  | 13 weeks, 40 hours a week, days | Dec 23 |
-| Cross Country Healthcare | [Travel Registered Nurse - Wound Care - Washington, DC](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-wound-care-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,275/wk | Jan 11 | 13 weeks, 40 hours a week, days | Dec 13 |
-| Trustaff | [Travel Wound Care Nurse - Washington, DC](https://nursingjobs.now/jobs/trustaff/travel-wound-care-nurse-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,475/wk |  | 13 weeks, 40 hours a week, days | Dec 13 |
+| GHR Healthcare | [Travel RN Wound Care- Washington, District Of Columbia - Washington, DC](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-wound-care-washington-district-of-columbia-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $1,780-$1,870/wk |  |  | Dec 17 |

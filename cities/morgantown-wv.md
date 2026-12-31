@@ -1,33 +1,35 @@
 ---
 title: "Travel Nurse Jobs in Morgantown, WV (2027)"
-description: "18 open travel nurse jobs in Morgantown, West Virginia, with the pay each posting states. Updated every day."
+description: "20 open travel nurse jobs in Morgantown, West Virginia, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Morgantown, WV (2027)
 
-**18 open travel nurse jobs in Morgantown, WV, are on this list. Updated Dec 30, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/travel-healthcare-jobs/west-virginia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Morgantown](https://nursingjobs.now/travel-nurse-pay/west-virginia/morgantown?utm_source=github&utm_medium=travel-jobs-list): $2,339 a week in the middle of 69 open postings, by specialty and by agency.
+**20 open travel nurse jobs in Morgantown, WV, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in West Virginia, with filters](https://nursingjobs.now/travel-healthcare-jobs/west-virginia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Morgantown](https://nursingjobs.now/travel-nurse-pay/west-virginia/morgantown?utm_source=github&utm_medium=travel-jobs-list): $2,396 a week in the middle of 63 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [This list in West Virginia](../states/west-virginia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| TotalMed | [Travel RN - Progressive Care (PCU)](https://nursingjobs.now/jobs/totalmed/travel-rn-progressive-care-pcu?utm_source=github&utm_medium=travel-jobs-list) | $2,401-$5,017/wk | Feb 1 |  | Dec 30 |
-| White Glove Placement | [Travel RN - Telemetry/PCU Jobs in Morgantown, WV - Morgantown, WV](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-telemetry-pcu-jobs-in-morgantown-wv-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,434-$3,279/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 30 |
-| Advantis Medical | [PICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/picu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,784-$3,479/wk |  | 13 weeks, days | Dec 29 |
-| Advantis Medical | [Stepdown Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/stepdown-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,758-$3,051/wk |  | 13 weeks, nights | Dec 29 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - CVICU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-cvicu?utm_source=github&utm_medium=travel-jobs-list) | $1,536-$3,573/wk |  | 13 weeks | Dec 29 |
-| Triage Staffing | [Travel Registered Nurse Med Surg RN - Morgantown, WV](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,252-$2,400/wk |  | 13 weeks | Dec 29 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Home Health Mobile](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-home-health-mobile?utm_source=github&utm_medium=travel-jobs-list) | $1,841-$2,961/wk |  | 13 weeks | Dec 28 |
-| Supplemental Health Care | [Travel Medical - Surgical Registered Nurse - Morgantown, WV](https://nursingjobs.now/jobs/supplemental-healthcare/travel-medical-surgical-registered-nurse-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $1,602-$1,767/wk |  | 13 weeks | Dec 28 |
-| Tact Medical Staffing | [Travel Registered Nurse – Cardiac Cath Lab/EP - Morgantown, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-cardiac-cath-lab-ep-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $3,074/wk |  |  | Dec 28 |
-| Tact Medical Staffing | [Travel Registered Nurse – IMC/PCU/Stepdown - Morgantown, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-imc-pcu-stepdown-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,448-$4,896/wk |  |  | Dec 28 |
-| Tact Medical Staffing | [Travel Registered Nurse – PACU - Morgantown, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-pacu-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $4,553/wk |  |  | Dec 28 |
-| Tact Medical Staffing | [Travel Registered Nurse – PICU - Morgantown, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-picu-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $5,435/wk |  |  | Dec 28 |
-| ARMStaffing | [Travel RN MedSurg - Morgantown, WV - $2249 Est. Wkly - Morgantown, WV](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-morgantown-wv-2249-est-wkly-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,250/wk |  | 13 weeks | Dec 27 |
-| Trustaff | [Travel Med Surgical RN - Morgantown, WV](https://nursingjobs.now/jobs/trustaff/travel-med-surgical-rn-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $1,477-$2,476/wk |  | 13 weeks, 36 hours a week, evenings | Dec 27 |
-| White Glove Placement | [Travel RN - Cath Lab Jobs in Morgantown, WV - Morgantown, WV](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-cath-lab-jobs-in-morgantown-wv-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $3,060-$3,132/wk | Feb 1 | 13 weeks, 40 hours a week | Dec 27 |
-| White Glove Placement | [Travel RN - PACU Jobs in Morgantown, WV - Morgantown, WV](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-pacu-jobs-in-morgantown-wv-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,262-$2,334/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 27 |
-| White Glove Placement | [Travel RN - PICU (Pediatric ICU) Jobs in Morgantown, WV - Morgantown, WV](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-picu-pediatric-icu-jobs-in-morgantown-wv-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,656-$2,728/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 27 |
+| Advantis Medical | [Stepdown Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/stepdown-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,117-$3,051/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN Cath Lab - Morgantown, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,050-$2,419/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN Med Surg - Morgantown, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $1,709-$2,393/wk |  |  | Dec 31 |
+| Prime Time Healthcare | [Travel RN Step Down/PCU/IMC - Morgantown, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-step-down-pcu-imc-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $1,709-$2,546/wk |  |  | Dec 31 |
+| Tact Medical Staffing | [Travel Registered Nurse – Medical Surgical - Morgantown, WV](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-medical-surgical-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | $2,448/wk |  |  | Dec 31 |
+| Advantis Medical | [PICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/picu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,784-$3,479/wk |  |  | Dec 30 |
+| Convergence Medical Staffing | [Travel RN - CVICU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-cvicu?utm_source=github&utm_medium=travel-jobs-list) | $1,699-$2,674/wk |  |  | Dec 30 |
+| Convergence Medical Staffing | [Travel RN - SDU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-sdu?utm_source=github&utm_medium=travel-jobs-list) | $1,851-$2,882/wk |  |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel RN - Med Surg](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $1,373-$3,050/wk |  |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel RN - Med Surg Neuro](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-med-surg-neuro?utm_source=github&utm_medium=travel-jobs-list) | $2,167-$2,360/wk |  |  | Dec 30 |
+| Prime Healthcare Staffing | [Travel RN - PCU Step Down](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-pcu-step-down?utm_source=github&utm_medium=travel-jobs-list) | $1,589-$2,957/wk |  |  | Dec 30 |
+| Skyline Med Staff | [Travel RN - CVICU](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-cvicu?utm_source=github&utm_medium=travel-jobs-list) | $1,670-$2,629/wk |  |  | Dec 30 |
+| Skyline Med Staff | [Travel RN - Med/Surg](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $1,424-$2,460/wk |  |  | Dec 30 |
+| TGL MedStaff | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | $1,401-$3,214/wk |  |  | Dec 30 |
+| TGL MedStaff | [Travel RN - Oncology](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-oncology?utm_source=github&utm_medium=travel-jobs-list) | $1,224-$2,682/wk |  |  | Dec 30 |
+| TGL MedStaff | [Travel RN - Step Down](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-step-down?utm_source=github&utm_medium=travel-jobs-list) | $1,224-$2,720/wk |  |  | Dec 30 |
+| THP Healthcare Staffing | [Travel RN - CVICU](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-cvicu?utm_source=github&utm_medium=travel-jobs-list) | $1,798-$2,821/wk |  |  | Dec 30 |
+| THP Healthcare Staffing | [Travel RN - Cath Lab](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | $2,383-$3,089/wk |  |  | Dec 30 |
+| THP Healthcare Staffing | [Travel RN - PICU](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-picu?utm_source=github&utm_medium=travel-jobs-list) | $1,861-$3,846/wk |  |  | Dec 30 |
 | WVU Medicine | [Advanced Practice Provider- Emergency Medicine Urgent Care- Travel](https://nursingjobs.now/jobs/wvu-medicine/advanced-practice-provider-emergency-medicine-urgent-care-travel?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 18 |

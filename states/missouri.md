@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Missouri (2027)"
-description: "1,060 open travel nurse jobs in Missouri, at Soliant Health, American Traveler, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,060 open travel nurse jobs in Missouri, at Soliant Health, American Traveler, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Missouri (2027)

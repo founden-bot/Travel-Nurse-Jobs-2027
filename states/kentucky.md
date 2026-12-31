@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kentucky (2027)"
-description: "784 open travel nurse jobs in Kentucky, at Advantis Medical, TotalMed, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "784 open travel nurse jobs in Kentucky, at TotalMed, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kentucky (2027)

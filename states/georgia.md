@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Georgia (2027)"
-description: "1,524 open travel nurse jobs in Georgia, at Sunbelt Staffing, Soliant Health, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,524 open travel nurse jobs in Georgia, at Soliant Health, Sunbelt Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Georgia (2027)

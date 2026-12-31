@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Illinois (2027)"
-description: "1,457 open travel nurse jobs in Illinois, at American Traveler, Advantis Medical, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "1,457 open travel nurse jobs in Illinois, at OneStaff Medical, American Traveler, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Illinois (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oklahoma (2027)"
-description: "671 open travel nurse jobs in Oklahoma, at Advantis Medical, Ventura MedStaff, American Traveler and others, with the pay each posting states. Updated every day."
+description: "671 open travel nurse jobs in Oklahoma, at Ventura MedStaff, Advantis Medical, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oklahoma (2027)

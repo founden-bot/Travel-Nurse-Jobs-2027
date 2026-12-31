@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maine (2027)"
-description: "385 open travel nurse jobs in Maine, at ARMStaffing, Supplemental Health Care, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "385 open travel nurse jobs in Maine, at Ventura MedStaff, ARMStaffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maine (2027)

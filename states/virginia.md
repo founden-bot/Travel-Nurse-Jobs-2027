@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Virginia (2027)"
-description: "1,520 open travel nurse jobs in Virginia, at TotalMed, Ventura MedStaff, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,520 open travel nurse jobs in Virginia, at Lucid Staffing Solutions, Ventura MedStaff, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Virginia (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Iowa (2027)"
-description: "777 open travel nurse jobs in Iowa, at Advantis Medical, Gifted Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "777 open travel nurse jobs in Iowa, at Gifted Healthcare, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Iowa (2027)

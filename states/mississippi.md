@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Mississippi (2027)"
-description: "248 open travel nurse jobs in Mississippi, at ARMStaffing, Gifted Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "248 open travel nurse jobs in Mississippi, at Gifted Healthcare, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Mississippi (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Tennessee (2027)"
-description: "1,218 open travel nurse jobs in Tennessee, at ARMStaffing, Advantis Medical, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "1,218 open travel nurse jobs in Tennessee, at Ventura MedStaff, Gifted Healthcare, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Tennessee (2027)

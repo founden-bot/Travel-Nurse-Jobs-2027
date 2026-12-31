@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maryland (2027)"
-description: "537 open travel nurse jobs in Maryland, at ARMStaffing, Cross Country Healthcare, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "537 open travel nurse jobs in Maryland, at American Traveler, Stone Harbor Staffing Group (Tidepoint), ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maryland (2027)

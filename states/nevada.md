@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Nevada (2027)"
-description: "163 open travel nurse jobs in Nevada, at ARMStaffing, Triage Staffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
+description: "163 open travel nurse jobs in Nevada, at Triage Staffing, ARMStaffing, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Nevada (2027)

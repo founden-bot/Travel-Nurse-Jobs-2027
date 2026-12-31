@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Wyoming (2027)"
-description: "119 open travel nurse jobs in Wyoming, at Triage Staffing, OneStaff Medical, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "119 open travel nurse jobs in Wyoming, at OneStaff Medical, Triage Staffing, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wyoming (2027)

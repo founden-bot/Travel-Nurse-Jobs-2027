@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alabama (2027)"
-description: "318 open travel nurse jobs in Alabama, at Prime Time Healthcare, Supplemental Health Care, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "318 open travel nurse jobs in Alabama, at Gifted Healthcare, Prime Time Healthcare, Supplemental Health Care and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alabama (2027)

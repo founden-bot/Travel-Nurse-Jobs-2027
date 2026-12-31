@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in North Dakota (2027)"
-description: "300 open travel nurse jobs in North Dakota, at Triage Staffing, OneStaff Medical, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "300 open travel nurse jobs in North Dakota, at OneStaff Medical, Triage Staffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in North Dakota (2027)

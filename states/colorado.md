@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Colorado (2027)"
-description: "951 open travel nurse jobs in Colorado, at Advantis Medical, Ventura MedStaff, TotalMed and others, with the pay each posting states. Updated every day."
+description: "951 open travel nurse jobs in Colorado, at Ventura MedStaff, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Colorado (2027)

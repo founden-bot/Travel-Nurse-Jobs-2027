@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Michigan (2027)"
-description: "745 open travel nurse jobs in Michigan, at Advantis Medical, Lucid Staffing Solutions, Trustaff and others, with the pay each posting states. Updated every day."
+description: "745 open travel nurse jobs in Michigan, at Lucid Staffing Solutions, Advantis Medical, Trustaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Michigan (2027)

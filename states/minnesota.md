@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Minnesota (2027)"
-description: "447 open travel nurse jobs in Minnesota, at TRS Healthcare, American Traveler, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "447 open travel nurse jobs in Minnesota, at American Traveler, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Minnesota (2027)

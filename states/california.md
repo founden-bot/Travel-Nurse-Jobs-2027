@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in California (2027)"
-description: "3,390 open travel nurse jobs in California, at Advantis Medical, Ventura MedStaff, TotalMed and others, with the pay each posting states. Updated every day."
+description: "3,390 open travel nurse jobs in California, at Ventura MedStaff, Gifted Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in California (2027)

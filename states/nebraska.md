@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Nebraska (2027)"
-description: "292 open travel nurse jobs in Nebraska, at Prime Time Healthcare, Triage Staffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "292 open travel nurse jobs in Nebraska, at Prime Time Healthcare, Triage Staffing, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Nebraska (2027)

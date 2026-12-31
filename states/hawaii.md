@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Hawaii (2027)"
-description: "204 open travel nurse jobs in Hawaii, at Stone Harbor Staffing Group (Tidepoint), Cross Country Healthcare, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "204 open travel nurse jobs in Hawaii, at Stone Harbor Staffing Group (Tidepoint), Cross Country Healthcare, Triage Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Hawaii (2027)

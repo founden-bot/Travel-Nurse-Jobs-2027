@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Arizona (2027)"
-description: "1,334 open travel nurse jobs in Arizona, at Advantis Medical, Supplemental Health Care, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "1,334 open travel nurse jobs in Arizona, at Advantis Medical, Lucid Staffing Solutions, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Arizona (2027)

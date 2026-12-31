@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Florida (2027)"
-description: "1,960 open travel nurse jobs in Florida, at ARMStaffing, Supplemental Health Care, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,960 open travel nurse jobs in Florida, at Ventura MedStaff, Gifted Healthcare, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Florida (2027)

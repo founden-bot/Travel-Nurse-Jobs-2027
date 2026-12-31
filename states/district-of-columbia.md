@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in District of Columbia (2027)"
-description: "176 open travel nurse jobs in District of Columbia, at Triage Staffing, Prime Time Healthcare, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "176 open travel nurse jobs in District of Columbia, at OneStaff Medical, Triage Staffing, American Traveler and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in District of Columbia (2027)

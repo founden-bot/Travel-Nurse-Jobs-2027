@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Louisiana (2027)"
-description: "386 open travel nurse jobs in Louisiana, at TRS Healthcare, Triage Staffing, Gifted Healthcare and others, with the pay each posting states. Updated every day."
+description: "386 open travel nurse jobs in Louisiana, at Triage Staffing, Gifted Healthcare, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Louisiana (2027)

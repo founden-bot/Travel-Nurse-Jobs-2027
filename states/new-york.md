@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New York (2027)"
-description: "1,715 open travel nurse jobs in New York, at White Glove Placement, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,715 open travel nurse jobs in New York, at White Glove Placement, ARMStaffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New York (2027)

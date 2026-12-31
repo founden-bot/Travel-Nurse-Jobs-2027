@@ -11,6 +11,7 @@ This script only lays them out, and writes nothing when the file looks broken, s
 THE FRONT PAGE ENDS AT 90,000 CHARACTERS. An AI assistant reads the first 100,000 of a page and no more, so a longer one
 hides its own end from the people asking (29 Dec 2026). The state pages hold every row.
 """
+import calendar
 import datetime as dt
 import json
 import os
@@ -314,17 +315,40 @@ def main():
              [f"**{len(some)} open jobs whose title names this work, in {across([c for j in some for c in j['states']])}. Updated {read}.**", "", note, "",
               f"[{capital(name)} pay, state by state]({link('/travel-nurse-pay' if travel else '/salaries/' + key)}) · {back} · [Other specialties](../README.md#by-specialty)", "", *near, *rows(first(some))])
     month = lambda m: f"{MONTHS[int(m[5:7]) - 1]} {m[:4]}"
+    # The state feed is a sample. The live start directory checks exact dates,
+    # licenses and posting IDs against agency inventory on every visit.
+    def start_ranges(m, some):
+        first = dt.date.fromisoformat(m + "-01")
+        last = calendar.monthrange(first.year, first.month)[1]
+        dates = sorted({j["contract"]["start"] for j in some})
+        lines = []
+        for lo, hi in [(1, 15), (16, last)]:
+            begin = max(doc["read"], first.replace(day=lo).isoformat())
+            end = first.replace(day=hi).isoformat()
+            if not any(begin <= d <= end for d in dates):
+                continue
+            url = f"/nursing-jobs-by-start-date?type=travel&from={begin}&to={end}&utm_campaign=contract-starts"
+            label = day(begin, year=True) if begin == end else f"{day(begin)} to {day(end, year=True)}"
+            lines.append(f"- **{label}** · [RN contracts]({link(url + '&license=rn')}) · [LPN and LVN contracts]({link(url + '&license=lpn')})")
+        return lines
+
     for m, some in starts:
         page(f"starts/{slug(month(m))}.md", f"Travel Nurse Jobs Starting {month(m)}", f"{len(some)} open travel nurse contracts that start in {month(m)}, with weekly pay, weeks and hours. Updated every day.",
-             [f"**{len(some)} open contracts whose posting says they start in {month(m)}. Updated {read}.**", "", note, "", f"{back} · [Other start months](../README.md#by-start-month)", "",
+             [f"**{len(some)} open contracts in this list with a stated {month(m)} start. Updated {read}.**", "",
+              "Check current RN and LPN openings by first day of work. Confirm the credentialing deadline with the recruiter.", "",
+              *start_ranges(m, some), "", note, "", f"{back} · [Other start months](../README.md#by-start-month)", "",
               *rows(sorted(some, key=lambda j: (j["contract"]["start"], j["employer"], j["title"]))[:PAGE_ROWS])])
 
+    date_links = [line for m, some in starts for line in start_ranges(m, some)] if travel else []
+    by_date = ["## When can you start?", "",
+               "Choose a range to see agency openings by first day of work. You can narrow the dates, state and specialty on the next page.", "",
+               *date_links, ""] if date_links else []
     paid = sum(1 for j in everyone if j["pay"])
     readme = [
         f"# {me['title']}", "", me["intro"], "",
         f"**{total:,} open {me['what']} in {across([s['code'] for s in ordered])}. Updated {read}.** This list holds {len(everyone):,} of them, {paid:,} with the pay in the posting: open your state for its jobs.", "",
         f"[NursingJobs.Now]({link('/')}) reads the {'agencies' + chr(39) if travel else 'employers' + chr(39)} own job sites every night, and this list follows once a day. A job leaves it when the {boss} takes it down.", "",
-        f"> {note}", "", me["before"], "",
+        *by_date, f"> {note}", "", me["before"], "",
         "Jump to: " + ", ".join(["[by state](#by-state)"] + (["[by city](#by-city)"] if cities else []) + (["[by specialty](#by-specialty)"] if specialties else []) + (["[by start month](#by-start-month)"] if starts else [])
                                 + [f"[by {boss}](#by-{boss})", "[jobs](#jobs)"]), "",
         "## By state", "",

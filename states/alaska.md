@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alaska (2027)"
-description: "358 open travel nurse jobs in Alaska, at TGL MedStaff, Modern Healthcare Solutions, Skyline Med Staff and others, with the pay each posting states. Updated every day."
+description: "358 open travel nurse jobs in Alaska, at Modern Healthcare Solutions, TGL MedStaff, Skyline Med Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alaska (2027)

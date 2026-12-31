@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alabama (2027)"
-description: "328 open travel nurse jobs in Alabama, at Prime Time Healthcare, ARMStaffing, Convergence Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "328 open travel nurse jobs in Alabama, at ARMStaffing, Prime Time Healthcare, Convergence Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alabama (2027)

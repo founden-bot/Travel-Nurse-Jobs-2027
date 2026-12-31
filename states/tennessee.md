@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Tennessee (2027)"
-description: "1,323 open travel nurse jobs in Tennessee, at Advantis Medical, Prime Time Healthcare, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,323 open travel nurse jobs in Tennessee, at Prime Time Healthcare, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Tennessee (2027)

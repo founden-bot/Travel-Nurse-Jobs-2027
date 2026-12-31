@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Mexico (2027)"
-description: "596 open travel nurse jobs in New Mexico, at Prime Time Healthcare, Openwork Health, TotalMed and others, with the pay each posting states. Updated every day."
+description: "596 open travel nurse jobs in New Mexico, at Openwork Health, Prime Time Healthcare, Modern Healthcare Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Mexico (2027)

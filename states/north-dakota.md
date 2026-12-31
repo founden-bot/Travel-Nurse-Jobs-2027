@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in North Dakota (2027)"
-description: "359 open travel nurse jobs in North Dakota, at Converdia Health Staffing, Prime Time Healthcare, THP Healthcare Staffing and others, with the pay each posting states. Updated every day."
+description: "359 open travel nurse jobs in North Dakota, at THP Healthcare Staffing, Converdia Health Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in North Dakota (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Montana (2027)"
-description: "397 open travel nurse jobs in Montana, at Modern Healthcare Solutions, Prime Healthcare Staffing, TotalMed and others, with the pay each posting states. Updated every day."
+description: "397 open travel nurse jobs in Montana, at Modern Healthcare Solutions, Prime Healthcare Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Montana (2027)

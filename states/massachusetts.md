@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Massachusetts (2027)"
-description: "1,362 open travel nurse jobs in Massachusetts, at TotalMed, Voca Healthcare, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,362 open travel nurse jobs in Massachusetts, at Advantis Medical, TotalMed, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Massachusetts (2027)

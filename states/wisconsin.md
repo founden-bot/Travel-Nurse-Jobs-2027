@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Wisconsin (2027)"
-description: "1,225 open travel nurse jobs in Wisconsin, at TotalMed, Voca Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,225 open travel nurse jobs in Wisconsin, at Advantis Medical, TotalMed, Voca Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wisconsin (2027)

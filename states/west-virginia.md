@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in West Virginia (2027)"
-description: "552 open travel nurse jobs in West Virginia, at THP Healthcare Staffing, Prime Time Healthcare, Prime Healthcare Staffing and others, with the pay each posting states. Updated every day."
+description: "552 open travel nurse jobs in West Virginia, at Prime Time Healthcare, THP Healthcare Staffing, Prime Healthcare Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in West Virginia (2027)

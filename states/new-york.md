@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New York (2027)"
-description: "1,863 open travel nurse jobs in New York, at White Glove Placement, ARMStaffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,863 open travel nurse jobs in New York, at Prime Time Healthcare, ARMStaffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New York (2027)
@@ -104,7 +104,7 @@ What travel nurses are paid by city, the middle of the open postings: [Rochester
 
 ## Nurse practitioners
 
-**7 open in New York. Updated Dec 31, 2026.** The 7 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-york?utm_source=github&utm_medium=travel-jobs-list).
+**7 open in New York. Updated Dec 31, 2026.** The 6 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/new-york?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
@@ -114,5 +114,4 @@ What travel nurses are paid by city, the middle of the open postings: [Rochester
 | GHR Healthcare | [Travel CRNA General- Dunkirk, New York - Dunkirk, NY](https://nursingjobs.now/jobs/ghr-healthcare/travel-crna-general-dunkirk-new-york-dunkirk-ny?utm_source=github&utm_medium=travel-jobs-list) | Dunkirk, NY | $5,540-$5,840/wk |  |  | Dec 17 |
 | GHR Healthcare | [Travel CRNA General- Olean, New York - Olean, NY](https://nursingjobs.now/jobs/ghr-healthcare/travel-crna-general-olean-new-york-olean-ny?utm_source=github&utm_medium=travel-jobs-list) | Olean, NY | $6,020-$6,350/wk |  | 52 weeks | Dec 17 |
 | White Glove Placement | [Travel NP-Critical Care Jobs in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-np-critical-care-jobs-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NY |  | Jan 4 | 26 weeks, 39 hours a week | Dec 5 |
-| White Glove Placement | [Travel Nurse Practitioner Jobs in Watertown, NY - Watertown, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-nurse-practitioner-jobs-in-watertown-ny-watertown-ny?utm_source=github&utm_medium=travel-jobs-list) | Watertown, NY |  | Dec 31 |  | Dec 1 |
 

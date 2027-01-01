@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in South Carolina (2027)"
-description: "949 open travel nurse jobs in South Carolina, at Advantis Medical, Voca Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "949 open travel nurse jobs in South Carolina, at Voca Healthcare, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in South Carolina (2027)

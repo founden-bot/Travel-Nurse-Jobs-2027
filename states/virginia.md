@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Virginia (2027)"
-description: "1,651 open travel nurse jobs in Virginia, at Converdia Health Staffing, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,651 open travel nurse jobs in Virginia, at Prime Time Healthcare, Advantis Medical, Converdia Health Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Virginia (2027)

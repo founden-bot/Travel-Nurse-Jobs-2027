@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Michigan (2027)"
-description: "865 open travel nurse jobs in Michigan, at Converdia Health Staffing, Lucid Staffing Solutions, TotalMed and others, with the pay each posting states. Updated every day."
+description: "865 open travel nurse jobs in Michigan, at Lucid Staffing Solutions, Converdia Health Staffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Michigan (2027)

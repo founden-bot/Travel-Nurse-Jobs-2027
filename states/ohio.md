@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Ohio (2027)"
-description: "1,534 open travel nurse jobs in Ohio, at ARMStaffing, Advantis Medical, Voca Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,534 open travel nurse jobs in Ohio, at Voca Healthcare, Prime Time Healthcare, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Ohio (2027)

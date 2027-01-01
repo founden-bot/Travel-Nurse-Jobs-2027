@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Hawaii (2027)"
-description: "270 open travel nurse jobs in Hawaii, at Astrya Global, Modern Healthcare Solutions, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "270 open travel nurse jobs in Hawaii, at Modern Healthcare Solutions, Astrya Global, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Hawaii (2027)

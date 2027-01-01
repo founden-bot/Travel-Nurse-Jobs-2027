@@ -1,11 +1,11 @@
 ---
 title: "Travel Nurse Practitioner (NP) Jobs (2027)"
-description: "52 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
+description: "51 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Practitioner (NP) Jobs (2027)
 
-**52 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
+**51 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -63,5 +63,4 @@ description: "52 open travel contracts whose title says nurse practitioner (NP),
 | Quality Surgical Management | [Nurse Practitioner - Travel Wound Care Provider](https://nursingjobs.now/jobs/quality-surgical-management/nurse-practitioner-travel-wound-care-provider?utm_source=github&utm_medium=travel-jobs-list) | Fredericksburg, VA and 1 more | $125,000-$145,000/yr |  |  | Dec 4 |
 | UnitedHealth Group | [Nurse Practitioner - HouseCalls - Statewide Traveler, IA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-housecalls-statewide-traveler-ia?utm_source=github&utm_medium=travel-jobs-list) | Des Moines, IA |  |  |  | Dec 4 |
 | AB Staffing Solutions | [Travel Nurse Practitioner - Worcester, MA](https://nursingjobs.now/jobs/ab-staffing-solutions/travel-nurse-practitioner-worcester-ma?utm_source=github&utm_medium=travel-jobs-list) | Worcester, MA |  |  |  | Dec 2 |
-| White Glove Placement | [Travel Nurse Practitioner Jobs in Watertown, NY - Watertown, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-nurse-practitioner-jobs-in-watertown-ny-watertown-ny?utm_source=github&utm_medium=travel-jobs-list) | Watertown, NY |  | Dec 31 |  | Dec 1 |
 | UnitedHealth Group | [NP Senior Community Care Regional Traveler: NC, SC, GA, PA, DE](https://nursingjobs.now/jobs/unitedhealth-group/np-senior-community-care-regional-traveler-nc-sc-ga-pa-de?utm_source=github&utm_medium=travel-jobs-list) | Orangeburg, SC |  |  |  | Nov 25 |

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Arizona (2027)"
-description: "1,460 open travel nurse jobs in Arizona, at TotalMed, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,460 open travel nurse jobs in Arizona, at Prime Time Healthcare, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Arizona (2027)

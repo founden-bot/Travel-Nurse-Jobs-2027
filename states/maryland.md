@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maryland (2027)"
-description: "595 open travel nurse jobs in Maryland, at Amare Medical Network, Skyline Med Staff, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "595 open travel nurse jobs in Maryland, at Amare Medical Network, Prime Time Healthcare, Skyline Med Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maryland (2027)

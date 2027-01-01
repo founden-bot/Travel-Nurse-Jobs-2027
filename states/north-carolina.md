@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in North Carolina (2027)"
-description: "2,411 open travel nurse jobs in North Carolina, at ARMStaffing, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "2,411 open travel nurse jobs in North Carolina, at Prime Time Healthcare, ARMStaffing, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in North Carolina (2027)

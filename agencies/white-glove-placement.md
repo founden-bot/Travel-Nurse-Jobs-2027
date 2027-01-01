@@ -5,7 +5,7 @@ description: "Open travel nurse jobs at White Glove Placement, with the pay each
 
 # White Glove Placement: travel nurse jobs (2027)
 
-**25 open travel nurse jobs at White Glove Placement, from its own job site. Updated Dec 31, 2026.** [White Glove Placement on NursingJobs.Now](https://nursingjobs.now/employers/white-glove-placement?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**24 open travel nurse jobs at White Glove Placement, from its own job site. Updated Dec 31, 2026.** [White Glove Placement on NursingJobs.Now](https://nursingjobs.now/employers/white-glove-placement?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
@@ -37,4 +37,3 @@ description: "Open travel nurse jobs at White Glove Placement, with the pay each
 | [Travel NP-Primary Care Jobs in Orient, OH - Orient, OH](https://nursingjobs.now/jobs/white-glove-placement/travel-np-primary-care-jobs-in-orient-oh-orient-oh?utm_source=github&utm_medium=travel-jobs-list) | Orient, OH |  | Jan 25 | 13 weeks, 40 hours a week | Dec 26 |
 | [Travel NP-Primary Care Jobs in Caldwell, OH - Caldwell, OH](https://nursingjobs.now/jobs/white-glove-placement/travel-np-primary-care-jobs-in-caldwell-oh-caldwell-oh?utm_source=github&utm_medium=travel-jobs-list) | Caldwell, OH |  | Jan 5 | 26 weeks | Dec 6 |
 | [Travel NP-Critical Care Jobs in Rochester, NY - Rochester, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-np-critical-care-jobs-in-rochester-ny-rochester-ny?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NY |  | Jan 4 | 26 weeks, 39 hours a week | Dec 5 |
-| [Travel Nurse Practitioner Jobs in Watertown, NY - Watertown, NY](https://nursingjobs.now/jobs/white-glove-placement/travel-nurse-practitioner-jobs-in-watertown-ny-watertown-ny?utm_source=github&utm_medium=travel-jobs-list) | Watertown, NY |  | Dec 31 |  | Dec 1 |

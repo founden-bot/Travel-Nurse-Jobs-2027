@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Colorado (2027)"
-description: "1,103 open travel nurse jobs in Colorado, at Advantis Medical, TotalMed, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "1,103 open travel nurse jobs in Colorado, at Voca Healthcare, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Colorado (2027)

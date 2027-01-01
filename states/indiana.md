@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Indiana (2027)"
-description: "957 open travel nurse jobs in Indiana, at THP Healthcare Staffing, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "957 open travel nurse jobs in Indiana, at Prime Time Healthcare, TotalMed, THP Healthcare Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Indiana (2027)

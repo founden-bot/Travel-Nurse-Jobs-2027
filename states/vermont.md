@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Vermont (2027)"
-description: "341 open travel nurse jobs in Vermont, at Prime Time Healthcare, Clear Choice Resources, Convergence Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "341 open travel nurse jobs in Vermont, at Clear Choice Resources, Convergence Medical Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Vermont (2027)

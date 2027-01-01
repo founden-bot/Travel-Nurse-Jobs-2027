@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Massachusetts (2027)"
-description: "1,362 open travel nurse jobs in Massachusetts, at Voca Healthcare, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,362 open travel nurse jobs in Massachusetts, at TotalMed, Voca Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Massachusetts (2027)

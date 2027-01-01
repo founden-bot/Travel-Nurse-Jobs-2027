@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Texas (2027)"
-description: "3,539 open travel nurse jobs in Texas, at Prime Time Healthcare, ARMStaffing, GHR Healthcare and others, with the pay each posting states. Updated every day."
+description: "3,539 open travel nurse jobs in Texas, at Ventura MedStaff, Advantis Medical, ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Texas (2027)

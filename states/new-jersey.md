@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Jersey (2027)"
-description: "906 open travel nurse jobs in New Jersey, at Prime Time Healthcare, Talent4Health, TotalMed and others, with the pay each posting states. Updated every day."
+description: "906 open travel nurse jobs in New Jersey, at Talent4Health, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Jersey (2027)

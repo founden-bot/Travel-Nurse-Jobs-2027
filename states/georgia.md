@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Georgia (2027)"
-description: "1,787 open travel nurse jobs in Georgia, at Prime Time Healthcare, ARMStaffing, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "1,787 open travel nurse jobs in Georgia, at Advantis Medical, ARMStaffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Georgia (2027)

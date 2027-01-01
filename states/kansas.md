@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kansas (2027)"
-description: "684 open travel nurse jobs in Kansas, at Prime Time Healthcare, Converdia Health Staffing, THP Healthcare Staffing and others, with the pay each posting states. Updated every day."
+description: "684 open travel nurse jobs in Kansas, at Converdia Health Staffing, THP Healthcare Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kansas (2027)

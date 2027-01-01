@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Mississippi (2027)"
-description: "272 open travel nurse jobs in Mississippi, at Convergence Medical Staffing, Advantis Medical, Openwork Health and others, with the pay each posting states. Updated every day."
+description: "272 open travel nurse jobs in Mississippi, at Advantis Medical, Convergence Medical Staffing, Openwork Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Mississippi (2027)

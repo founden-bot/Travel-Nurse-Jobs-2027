@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oklahoma (2027)"
-description: "753 open travel nurse jobs in Oklahoma, at Prime Time Healthcare, Advantis Medical, Talent4Health and others, with the pay each posting states. Updated every day."
+description: "753 open travel nurse jobs in Oklahoma, at Prime Time Healthcare, Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oklahoma (2027)

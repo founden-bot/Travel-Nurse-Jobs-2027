@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oregon (2027)"
-description: "636 open travel nurse jobs in Oregon, at Modern Healthcare Solutions, Prime Time Healthcare, Talent4Health and others, with the pay each posting states. Updated every day."
+description: "636 open travel nurse jobs in Oregon, at Modern Healthcare Solutions, Talent4Health, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oregon (2027)

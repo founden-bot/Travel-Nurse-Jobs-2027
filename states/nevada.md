@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Nevada (2027)"
-description: "185 open travel nurse jobs in Nevada, at Supplemental Health Care, Prime Time Healthcare, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
+description: "185 open travel nurse jobs in Nevada, at Prime Time Healthcare, Supplemental Health Care, Tact Medical Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Nevada (2027)

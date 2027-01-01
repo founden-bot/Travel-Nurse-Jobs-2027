@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New Hampshire (2027)"
-description: "697 open travel nurse jobs in New Hampshire, at Prime Time Healthcare, Converdia Health Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "697 open travel nurse jobs in New Hampshire, at Converdia Health Staffing, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New Hampshire (2027)

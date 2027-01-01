@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Wyoming (2027)"
-description: "127 open travel nurse jobs in Wyoming, at Prime Time Healthcare, Triage Staffing, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "127 open travel nurse jobs in Wyoming, at Triage Staffing, Prime Time Healthcare, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wyoming (2027)

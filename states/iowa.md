@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Iowa (2027)"
-description: "895 open travel nurse jobs in Iowa, at Prime Time Healthcare, Converdia Health Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "895 open travel nurse jobs in Iowa, at Converdia Health Staffing, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Iowa (2027)

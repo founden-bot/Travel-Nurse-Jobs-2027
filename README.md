@@ -6,6 +6,27 @@ Open travel nurse contracts for RNs, LPNs and nurse practitioners, by state, spe
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=travel-jobs-list) reads the agencies' own job sites every night, and this list follows once a day. A job leaves it when the agency takes it down.
 
+## Compare travel contracts with the same weekly hours
+
+The busiest schedules in the start date search, including jobs outside this list. Open a date to choose a state or shift and save a contract.
+
+| First day | License | Hours a week | Open contracts | Median weekly package |
+|---|---|---:|---:|---:|
+| [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 36 | 8 | $1,543 (8 rates, 2 agencies) |
+| [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 40 | 9 | $1,692 (8 rates, 2 agencies) |
+| [Jan 4, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 578 | $2,222 (578 rates, 3 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 36 | 14 | $1,490 (14 rates, 2 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 40 | 12 | $1,753 (12 rates, 2 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 757 | $2,181 (757 rates, 4 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 40 | 235 | $2,443 (235 rates, 4 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 36 | 10 | $1,428 (10 rates, 2 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 40 | 11 | $1,638 (11 rates, 2 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 890 | $2,165 (890 rates, 5 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 40 | 233 | $2,531 (233 rates, 5 agencies) |
+| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 547 | $2,156 (538 rates, 4 agencies) |
+
+Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.
+
 ## When can you start?
 
 Choose a range to see agency openings by first day of work. You can narrow the dates, state and specialty on the next page.
@@ -88,7 +109,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ER - Tuscaloosa, AL](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-tuscaloosa-al?utm_source=github&utm_medium=travel-jobs-list) | Tuscaloosa, AL | $1,709-$1,910/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Interventional Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-interventional-radiology?utm_source=github&utm_medium=travel-jobs-list) | Montgomery, AL and 48 more | $2,420-$3,808/wk |  |  | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Enterprise, AL and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
-| ARMStaffing | [Travel LPN MedSurg - Enterprise, AL - $1036 Est. Wkly - Enterprise, AL](https://nursingjobs.now/jobs/armstaffing/travel-lpn-medsurg-enterprise-al-1036-est-wkly-enterprise-al?utm_source=github&utm_medium=travel-jobs-list) | Enterprise, AL | $1,036/wk |  | 13 weeks, nights | Dec 31 |
 
 ### Alaska
 
@@ -98,7 +118,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Talent4Health | [Travel RN - ER Hold](https://nursingjobs.now/jobs/talent4health/travel-rn-er-hold?utm_source=github&utm_medium=travel-jobs-list) | Sitka, AK | $2,679-$2,820/wk | Feb 8 | 13 weeks | Dec 30 |
 | Modern Healthcare Solutions | [Travel RN - Occupational Health](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-occupational-health?utm_source=github&utm_medium=travel-jobs-list) | Sitka, AK | $3,021/wk | Feb 8 | 13 weeks, 40 hours a week | Dec 30 |
 | Skyline Med Staff | [Travel RN - Geriatrics](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-geriatrics?utm_source=github&utm_medium=travel-jobs-list) | Fairbanks, AK | $2,163/wk | Jan 31 | 16 weeks | Dec 30 |
-| Convergence Medical Staffing | [Travel RN - Employee Health](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-employee-health?utm_source=github&utm_medium=travel-jobs-list) | Sitka, AK | $2,617/wk | Feb 8 | 13 weeks | Dec 30 |
 
 ### Arizona
 
@@ -108,7 +127,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=travel-jobs-list) | Phoenix, AZ and 83 more | $2,419-$4,583/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Gilbert, AZ and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
 | Fastaff Travel Nursing | [Travel ICU RN - Oro Valley, AZ](https://nursingjobs.now/jobs/fastaff/travel-icu-rn-oro-valley-az?utm_source=github&utm_medium=travel-jobs-list) | Oro Valley, AZ | $3,776/wk |  |  | Dec 31 |
-| Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Havasu, AZ and 136 more | $1,641-$3,447/wk |  |  | Dec 31 |
 
 ### Arkansas
 
@@ -118,7 +136,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - PICU - Open Heart - 4E/4H](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-picu-open-heart-4e-4h?utm_source=github&utm_medium=travel-jobs-list) | Little Rock, AR | $2,343-$2,593/wk | Jan 18 | 13 weeks | Dec 28 |
 | Prime Time Healthcare | [Travel RN Med Surg - Russellville, AR](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-russellville-ar?utm_source=github&utm_medium=travel-jobs-list) | Russellville, AR | $1,731-$1,935/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=travel-jobs-list) | Mountain Home, AR and 83 more | $2,419-$4,583/wk |  |  | Dec 31 |
-| Advantis Medical | [Med Surg Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/med-surg-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Siloam Springs, AR and 273 more | $1,047-$3,170/wk |  |  | Dec 31 |
 
 ### California
 
@@ -128,7 +145,6 @@ A few from every state, those that state their pay first, and one of each agency
 | OneStaff Medical | [Travel Registered Nurse RN Telemetry - Rancho Mirage, CA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-rancho-mirage-ca?utm_source=github&utm_medium=travel-jobs-list) | Rancho Mirage, CA | $1,936-$2,259/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Case Manager - Irvine, CA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-case-manager-irvine-ca?utm_source=github&utm_medium=travel-jobs-list) | Irvine, CA | $2,779-$3,106/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Pasadena, CA and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
-| Supplemental Health Care | [Travel NICU RN - Registered Nurse - Riverside, CA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-nicu-rn-registered-nurse-riverside-ca?utm_source=github&utm_medium=travel-jobs-list) | Riverside, CA | $2,050-$2,240/wk |  |  | Dec 31 |
 
 ### Colorado
 
@@ -138,7 +154,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ER - Lone Tree, CO](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-lone-tree-co?utm_source=github&utm_medium=travel-jobs-list) | Lone Tree, CO | $2,164-$2,419/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO and 9 more | $1,365-$1,950/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
-| Advantis Medical | [Outpatient Clinic Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/outpatient-clinic-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Westminster, CO and 18 more | $1,449-$2,777/wk |  |  | Dec 31 |
 
 ### Connecticut
 
@@ -148,7 +163,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ER - Hartford, CT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-hartford-ct?utm_source=github&utm_medium=travel-jobs-list) | Hartford, CT | $2,073-$2,444/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/totalmed/travel-rn-behavioral-health?utm_source=github&utm_medium=travel-jobs-list) | Norwalk, CT and 10 more | $2,445-$3,038/wk |  |  | Dec 31 |
 | Advantis Medical | [Outpatient Clinic Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/outpatient-clinic-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | New Haven, CT and 18 more | $1,449-$2,777/wk |  |  | Dec 31 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Hartford, CT and 387 more | $1,367-$3,931/wk |  |  | Dec 31 |
 
 ### Delaware
 
@@ -158,7 +172,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ICU - Lewes, DE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | Lewes, DE | $2,141-$2,393/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
 | Prime Healthcare Staffing | [Travel RN - LTACH](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-ltach?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 30 more | $1,866-$2,905/wk |  |  | Dec 30 |
-| Trustaff | [Travel Operating Room - CVOR RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-operating-room-cvor-rn-newark-de?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE | $3,693/wk |  | 14 weeks, 40 hours a week, days | Dec 30 |
 
 ### District of Columbia
 
@@ -168,7 +181,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ICU - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $1,796-$2,419/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Infusion / PICC](https://nursingjobs.now/jobs/totalmed/travel-rn-infusion-picc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC and 30 more | $2,423-$3,490/wk |  |  | Dec 31 |
 | Trustaff | [Travel EP Lab RN - Washington, DC](https://nursingjobs.now/jobs/trustaff/travel-ep-lab-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,335/wk |  | 13 weeks, 36 hours a week, days | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Cath Lab - Washington, DC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-cath-lab-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | Washington, DC | $2,080/wk |  |  | Dec 30 |
 
 ### Florida
 
@@ -178,7 +190,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Cross Country Healthcare | [Travel Registered Nurse - Intermediate Care Unit - Gainesville, FL](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intermediate-care-unit-gainesville-fl?utm_source=github&utm_medium=travel-jobs-list) | Gainesville, FL | $1,943/wk | Feb 8 | 13 weeks, 36 hours a week, nights | Dec 30 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Fort Walton Beach, FL](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-fort-walton-beach-fl?utm_source=github&utm_medium=travel-jobs-list) | Fort Walton Beach, FL | $1,822-$2,037/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Fort Myers, FL and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Panama City, FL and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
 
 ### Georgia
 
@@ -188,7 +199,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA | $1,458-$2,319/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=travel-jobs-list) | Dahlonega, GA and 9 more | $1,365-$1,950/wk |  |  | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Thomasville, GA and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): ER](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Augusta, GA and 190 more | $1,365-$3,587/wk |  |  | Dec 31 |
 
 ### Hawaii
 
@@ -198,7 +208,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Voca Healthcare | [Travel RN - LTC](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-ltc?utm_source=github&utm_medium=travel-jobs-list) | Hilo, HI | $54.97/hr | Jan 25 | 13 weeks | Dec 30 |
 | TRS Healthcare | [Travel Registered Nurse - OB - Labor & Delivery - Hilo, HI](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ob-labor-delivery-hilo-hi?utm_source=github&utm_medium=travel-jobs-list) | Hilo, HI | $2,074/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 30 |
 | Modern Healthcare Solutions | [Travel RN - TCU](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-tcu?utm_source=github&utm_medium=travel-jobs-list) | Hilo, HI | $2,602/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 30 |
-| Prime Time Healthcare | [Travel RN Med Surg - Hilo, HI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-hilo-hi?utm_source=github&utm_medium=travel-jobs-list) | Hilo, HI | $2,050-$2,278/wk |  |  | Dec 31 |
 
 ### Idaho
 
@@ -208,7 +217,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Lewiston, ID](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-lewiston-id?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ID | $1,988/wk | Jan 4 | 36 hours a week | Dec 30 |
 | GHR Healthcare | [Travel RN Med/Surg- Lewiston, Idaho - Lewiston, ID](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-lewiston-idaho-lewiston-id?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ID | $1,800-$1,890/wk | Jan 4 | 13 weeks | Dec 30 |
 | Prime Time Healthcare | [Travel RN PEDS - Boise, ID](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-peds-boise-id?utm_source=github&utm_medium=travel-jobs-list) | Boise, ID | $2,050-$2,291/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - MedSurg](https://nursingjobs.now/jobs/totalmed/travel-rn-medsurg?utm_source=github&utm_medium=travel-jobs-list) | Bonners Ferry, ID and 96 more | $2,405-$4,613/wk |  |  | Dec 31 |
 
 ### Illinois
 
@@ -218,7 +226,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Voca Healthcare | [Travel RN - Pre/Post Cath Lab](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-pre-post-cath-lab?utm_source=github&utm_medium=travel-jobs-list) | Normal, IL | $72.69/hr | Jan 25 | 13 weeks, 36 hours a week | Dec 30 |
 | TRS Healthcare | [Travel Registered Nurse - Emergency Room - Arlington Heights, IL](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-arlington-heights-il?utm_source=github&utm_medium=travel-jobs-list) | Arlington Heights, IL | $2,161/wk | Jan 24 | 8 weeks, 36 hours a week | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN OR Scrub & Circulate - Chicago, IL](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-or-scrub-circulate-chicago-il?utm_source=github&utm_medium=travel-jobs-list) | Chicago, IL | $1,647-$2,632/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN CVOR - Springfield, IL](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvor-springfield-il?utm_source=github&utm_medium=travel-jobs-list) | Springfield, IL | $2,460-$2,750/wk |  |  | Dec 31 |
 
 ### Indiana
 
@@ -228,7 +235,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN CVOR - Bloomington, IN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvor-bloomington-in?utm_source=github&utm_medium=travel-jobs-list) | Bloomington, IN | $2,301-$2,571/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/totalmed/travel-rn-behavioral-health?utm_source=github&utm_medium=travel-jobs-list) | Indianapolis, IN and 10 more | $2,445-$3,038/wk |  |  | Dec 31 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Avon, IN and 136 more | $1,641-$3,447/wk |  |  | Dec 31 |
-| ARMStaffing | [Travel RN CVOR - Valparaiso, IN - $2839 Est. Wkly - Valparaiso, IN](https://nursingjobs.now/jobs/armstaffing/travel-rn-cvor-valparaiso-in-2839-est-wkly-valparaiso-in?utm_source=github&utm_medium=travel-jobs-list) | Valparaiso, IN | $2,839/wk |  | 13 weeks, days | Dec 31 |
 
 ### Iowa
 
@@ -238,7 +244,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Keosauqua, IA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-keosauqua-ia?utm_source=github&utm_medium=travel-jobs-list) | Keosauqua, IA | $2,050/wk | Jan 18 | 3 weeks, 36 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN L&D - Des Moines, IA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-des-moines-ia?utm_source=github&utm_medium=travel-jobs-list) | Des Moines, IA | $2,620-$2,928/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | West Union, IA and 50 more | $718-$1,972/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Dubuque, IA and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
 
 ### Kansas
 
@@ -248,7 +253,6 @@ A few from every state, those that state their pay first, and one of each agency
 | THP Healthcare Staffing | [Travel RN - PICC](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-picc?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS | $2,149/wk | Jan 12 | 13 weeks, 36 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN CVICU - Overland Park, KS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-overland-park-ks?utm_source=github&utm_medium=travel-jobs-list) | Overland Park, KS | $1,754-$2,164/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 148 more | $2,418-$3,788/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | Wichita, KS and 20 more | $1,637-$2,906/wk |  |  | Dec 31 |
 
 ### Kentucky
 
@@ -258,7 +262,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Voca Healthcare | [Travel RN - Orthopedics](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-orthopedics?utm_source=github&utm_medium=travel-jobs-list) | Lexington, KY | $58.61/hr | Jan 25 | 13 weeks, 36 hours a week | Dec 30 |
 | Converdia Health Staffing | [Travel LPN - Home Health](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-home-health?utm_source=github&utm_medium=travel-jobs-list) | Louisville, KY | $1,368-$1,468/wk | Jan 11 | 13 weeks | Dec 30 |
 | Prime Time Healthcare | [Travel RN ER - Louisville, KY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-louisville-ky?utm_source=github&utm_medium=travel-jobs-list) | Louisville, KY | $1,936-$2,419/wk |  |  | Dec 31 |
-| TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=travel-jobs-list) | Louisville, KY and 8 more | $1,203-$1,455/wk |  |  | Dec 31 |
 
 ### Louisiana
 
@@ -268,7 +271,6 @@ A few from every state, those that state their pay first, and one of each agency
 | OneStaff Medical | [Travel Registered Nurse RN Intensive Care Unit ICU - Slidell, LA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-intensive-care-unit-icu-slidell-la?utm_source=github&utm_medium=travel-jobs-list) | Slidell, LA | $1,667/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN OR - Alexandria, LA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-or-alexandria-la?utm_source=github&utm_medium=travel-jobs-list) | Alexandria, LA | $1,822-$2,037/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Telemetry](https://nursingjobs.now/jobs/totalmed/travel-rn-telemetry?utm_source=github&utm_medium=travel-jobs-list) | Marrero, LA and 134 more | $2,407-$4,015/wk |  |  | Dec 31 |
-| Advantis Medical | [NICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/nicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Opelousas, LA and 39 more | $1,210-$3,227/wk |  |  | Dec 31 |
 
 ### Maine
 
@@ -278,7 +280,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Dialysis - Presque Isle, ME](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-dialysis-presque-isle-me?utm_source=github&utm_medium=travel-jobs-list) | Presque Isle, ME | $2,762/wk | Jan 25 | 12 weeks, 36 hours a week | Dec 30 |
 | Modern Healthcare Solutions | [Travel RN - Psych/ER](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-psych-er?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ME | $2,275/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN CVICU - Lewiston, ME](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-lewiston-me?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ME | $2,164-$2,495/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Behavioral Health](https://nursingjobs.now/jobs/totalmed/travel-rn-behavioral-health?utm_source=github&utm_medium=travel-jobs-list) | Bangor, ME and 10 more | $2,445-$3,038/wk |  |  | Dec 31 |
 
 ### Maryland
 
@@ -288,7 +289,6 @@ A few from every state, those that state their pay first, and one of each agency
 | White Glove Placement | [Travel RN - Case Management Jobs in Randallstown, MD - Randallstown, MD](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-case-management-jobs-in-randallstown-md-randallstown-md?utm_source=github&utm_medium=travel-jobs-list) | Randallstown, MD | $2,138-$2,213/wk | Feb 1 | 14 weeks, 40 hours a week | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Pediatrics - Westminster, MD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatrics-westminster-md?utm_source=github&utm_medium=travel-jobs-list) | Westminster, MD | $1,979/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - La Plata, MD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-la-plata-md?utm_source=github&utm_medium=travel-jobs-list) | La Plata, MD | $2,033-$2,346/wk |  |  | Dec 31 |
-| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Crisfield, MD and 50 more | $718-$1,972/wk |  |  | Dec 31 |
 
 ### Massachusetts
 
@@ -298,7 +298,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Cross Country Healthcare | [Travel Registered Nurse - Psychiatric Unit - Salem, MA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-salem-ma?utm_source=github&utm_medium=travel-jobs-list) | Salem, MA | $2,063/wk | Jan 31 | 13 weeks, 36 hours a week, rotating | Dec 30 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Salem, MA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-salem-ma?utm_source=github&utm_medium=travel-jobs-list) | Salem, MA | $1,936-$2,928/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=travel-jobs-list) | Lawrence, MA and 9 more | $1,365-$1,950/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Boston, MA and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
 
 ### Michigan
 
@@ -308,7 +307,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN Med Surg - Jackson, MI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-jackson-mi?utm_source=github&utm_medium=travel-jobs-list) | Jackson, MI | $1,826-$2,041/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Grand Rapids, MI and 50 more | $718-$1,972/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Detroit, MI and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
-| Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Bay City, MI and 398 more | $1,323-$3,499/wk |  |  | Dec 31 |
 
 ### Minnesota
 
@@ -318,7 +316,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN LTC - Breckenridge, MN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-ltc-breckenridge-mn?utm_source=github&utm_medium=travel-jobs-list) | Breckenridge, MN | $2,050-$2,291/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Pine River, MN and 50 more | $718-$1,972/wk |  |  | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Monticello, MN and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - ER](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Robbinsdale, MN and 387 more | $1,367-$3,931/wk |  |  | Dec 31 |
 
 ### Mississippi
 
@@ -328,7 +325,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel LPN Med Surg - Hattiesburg, MS](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-med-surg-hattiesburg-ms?utm_source=github&utm_medium=travel-jobs-list) | Hattiesburg, MS | $1,025-$1,211/wk |  |  | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Hattiesburg, MS and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
 | ARMStaffing | [Travel RN ICU - Vicksburg, MS - $1875 Est. Wkly - Vicksburg, MS](https://nursingjobs.now/jobs/armstaffing/travel-rn-icu-vicksburg-ms-1875-est-wkly-vicksburg-ms?utm_source=github&utm_medium=travel-jobs-list) | Vicksburg, MS | $1,876/wk |  | 13 weeks, nights | Dec 31 |
-| Ventura MedStaff | [Travel Registered Nurse - Medsurg - Vicksburg, MS](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-medsurg-vicksburg-ms?utm_source=github&utm_medium=travel-jobs-list) | Vicksburg, MS | $1,825/wk |  |  | Dec 31 |
 
 ### Missouri
 
@@ -338,7 +334,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ICU - Columbia, MO](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-columbia-mo?utm_source=github&utm_medium=travel-jobs-list) | Columbia, MO | $2,231-$2,479/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Columbia, MO and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
 | Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Maryville, MO and 103 more | $1,010-$2,624/wk |  |  | Dec 31 |
-| Supplemental Health Care | [Travel Home Health RN - Registered Nurse - Creve Coeur, MO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-home-health-rn-registered-nurse-creve-coeur-mo?utm_source=github&utm_medium=travel-jobs-list) | Creve Coeur, MO | $1,888-$2,073/wk |  | 13 weeks | Dec 31 |
 
 ### Montana
 
@@ -348,7 +343,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Licensed Practical/Vocational Nurse - Clinic/Outpatient - Havre, MT](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-clinic-outpatient-havre-mt?utm_source=github&utm_medium=travel-jobs-list) | Havre, MT | $1,792/wk | Jan 20 | 13 weeks | Dec 30 |
 | Voca Healthcare | [Travel RN - OR Circulate](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-or-circulate?utm_source=github&utm_medium=travel-jobs-list) | Havre, MT | $71.38/hr | Jan 20 | 13 weeks, 40 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN ER - Dillon, MT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-dillon-mt?utm_source=github&utm_medium=travel-jobs-list) | Dillon, MT | $2,050-$2,546/wk |  |  | Dec 31 |
-| TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=travel-jobs-list) | Billings, MT and 8 more | $1,203-$1,455/wk |  |  | Dec 31 |
 
 ### Nebraska
 
@@ -358,7 +352,6 @@ A few from every state, those that state their pay first, and one of each agency
 | OneStaff Medical | [Travel Registered Nurse RN Labor and Delivery L&D - Alliance, NE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-labor-and-delivery-l-d-alliance-ne?utm_source=github&utm_medium=travel-jobs-list) | Alliance, NE | $2,705/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Interventional Radiology - Omaha, NE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-interventional-radiology-omaha-ne?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE | $2,278-$2,546/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Endoscopy](https://nursingjobs.now/jobs/totalmed/travel-rn-endoscopy?utm_source=github&utm_medium=travel-jobs-list) | Omaha, NE and 29 more | $2,422-$3,209/wk |  |  | Dec 31 |
-| Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Axtell, NE and 103 more | $1,010-$2,624/wk |  |  | Dec 31 |
 
 ### Nevada
 
@@ -368,7 +361,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Emergency Room - Fallon, NV](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-fallon-nv?utm_source=github&utm_medium=travel-jobs-list) | Fallon, NV | $2,442/wk | Jan 25 | 13 weeks | Dec 29 |
 | Prime Time Healthcare | [Travel RN ER - Reno, NV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-reno-nv?utm_source=github&utm_medium=travel-jobs-list) | Reno, NV | $2,050-$2,291/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - MedSurg](https://nursingjobs.now/jobs/totalmed/travel-rn-medsurg?utm_source=github&utm_medium=travel-jobs-list) | Elko, NV and 96 more | $2,405-$4,613/wk |  |  | Dec 31 |
-| Advantis Medical | [NICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/nicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Reno, NV and 39 more | $1,210-$3,227/wk |  |  | Dec 31 |
 
 ### New Hampshire
 
@@ -378,7 +370,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ER - Rochester, NH](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-rochester-nh?utm_source=github&utm_medium=travel-jobs-list) | Rochester, NH | $2,050-$2,291/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=travel-jobs-list) | Somersworth, NH and 9 more | $1,365-$1,950/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Dover, NH and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Claremont, NH and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
 
 ### New Jersey
 
@@ -388,7 +379,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Cross Country Healthcare | [Travel Registered Nurse - Neonatal Intensive Care Unit - Edison, NJ](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-neonatal-intensive-care-unit-edison-nj?utm_source=github&utm_medium=travel-jobs-list) | Edison Township, NJ | $2,047/wk | Jan 18 | 9 weeks, 36 hours a week, days | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Westwood, NJ](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-westwood-nj?utm_source=github&utm_medium=travel-jobs-list) | Westwood, NJ | $1,634/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN CVICU - New Brunswick, NJ](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvicu-new-brunswick-nj?utm_source=github&utm_medium=travel-jobs-list) | New Brunswick, NJ | $2,506-$2,801/wk |  |  | Dec 31 |
-| TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Freehold, NJ and 50 more | $718-$1,972/wk |  |  | Dec 31 |
 
 ### New Mexico
 
@@ -398,7 +388,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Talent4Health | [Travel RN - Electrophysiology (EP) Lab Nurse](https://nursingjobs.now/jobs/talent4health/travel-rn-electrophysiology-ep-lab-nurse?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM | $2,869-$3,020/wk | Jan 18 | 13 weeks | Dec 30 |
 | Skyline Med Staff | [Travel LPN - Med/Surg](https://nursingjobs.now/jobs/skyline-med-staff/travel-lpn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | Roswell, NM | $1,251/wk | Jan 25 | 13 weeks | Dec 30 |
 | Prime Time Healthcare | [Travel RN ER - Carlsbad, NM](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-carlsbad-nm?utm_source=github&utm_medium=travel-jobs-list) | Carlsbad, NM | $1,822-$2,291/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=travel-jobs-list) | Albuquerque, NM and 209 more | $2,401-$5,132/wk |  |  | Dec 31 |
 
 ### New York
 
@@ -408,7 +397,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Cross Country Healthcare | [Travel Registered Nurse - Psychiatric Unit - Albany, NY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-albany-ny?utm_source=github&utm_medium=travel-jobs-list) | Albany, NY | $2,212/wk | Feb 1 | 13 weeks, 36 hours a week, days | Dec 30 |
 | Prime Time Healthcare | [Travel RN Med Surg - Geneva, NY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-geneva-ny?utm_source=github&utm_medium=travel-jobs-list) | Geneva, NY | $1,959-$2,546/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Bronx, NY and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Penn Yan, NY and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
 
 ### North Carolina
 
@@ -418,7 +406,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN ER - Asheville, NC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-asheville-nc?utm_source=github&utm_medium=travel-jobs-list) | Asheville, NC | $1,822-$2,801/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Long-Term Care (LTC)](https://nursingjobs.now/jobs/totalmed/travel-lpn-long-term-care-ltc?utm_source=github&utm_medium=travel-jobs-list) | Reidsville, NC and 50 more | $718-$1,972/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Asheville, NC and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
-| Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Wilson, NC and 103 more | $1,010-$2,624/wk |  |  | Dec 31 |
 
 ### North Dakota
 
@@ -428,7 +415,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Talent4Health | [Travel RN - Med Surg Peds](https://nursingjobs.now/jobs/talent4health/travel-rn-med-surg-peds?utm_source=github&utm_medium=travel-jobs-list) | Devils Lake, ND | $2,191-$2,306/wk | Jan 18 | 13 weeks | Dec 30 |
 | THP Healthcare Staffing | [Travel RN - SNF](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-snf?utm_source=github&utm_medium=travel-jobs-list) | Garrison, ND | $2,041/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 30 |
 | TRS Healthcare | [Travel Registered Nurse - Intensive Care Unit - Fargo, ND](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-intensive-care-unit-fargo-nd?utm_source=github&utm_medium=travel-jobs-list) | Fargo, ND | $2,561/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 30 |
-| Prime Time Healthcare | [Travel LPN LTC - Lakota, ND](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-lakota-nd?utm_source=github&utm_medium=travel-jobs-list) | Lakota, ND | $1,193-$1,334/wk |  |  | Dec 31 |
 
 ### Ohio
 
@@ -438,7 +424,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Dayton, OH and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | Cincinnati, OH and 20 more | $1,637-$2,906/wk |  |  | Dec 31 |
 | Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Columbus, OH and 136 more | $1,641-$3,447/wk |  |  | Dec 31 |
-| ARMStaffing | [Travel RN ER - Dover, OH - $1658 Est. Wkly - Dover, OH](https://nursingjobs.now/jobs/armstaffing/travel-rn-er-dover-oh-1658-est-wkly-dover-oh?utm_source=github&utm_medium=travel-jobs-list) | Dover, OH | $1,659/wk |  | 13 weeks, mids | Dec 31 |
 
 ### Oklahoma
 
@@ -448,7 +433,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN Case Manager - Oklahoma City, OK](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-case-manager-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,936-$2,291/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Rehabilitation](https://nursingjobs.now/jobs/totalmed/travel-lpn-rehabilitation?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK and 8 more | $1,203-$1,455/wk |  |  | Dec 31 |
 | Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Alva, OK and 398 more | $1,323-$3,499/wk |  |  | Dec 31 |
-| OneStaff Medical | [Travel Registered Nurse RN Step Down - Oklahoma City, OK](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-step-down-oklahoma-city-ok?utm_source=github&utm_medium=travel-jobs-list) | Oklahoma City, OK | $1,976-$2,727/wk |  |  | Dec 31 |
 
 ### Oregon
 
@@ -458,7 +442,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Intensive Care Unit - Salem, OR](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-intensive-care-unit-salem-or?utm_source=github&utm_medium=travel-jobs-list) | Salem, OR | $2,965/wk | Jan 18 | 13 weeks | Dec 30 |
 | Converdia Health Staffing | [Travel RN - Ambulatory](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-ambulatory?utm_source=github&utm_medium=travel-jobs-list) | Gold Beach, OR | $2,509-$2,609/wk | Jan 11 | 8 weeks, 40 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN ER - Portland, OR](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-portland-or?utm_source=github&utm_medium=travel-jobs-list) | Portland, OR | $2,027-$2,689/wk |  |  | Dec 31 |
-| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Salem, OR and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
 
 ### Pennsylvania
 
@@ -468,7 +451,6 @@ A few from every state, those that state their pay first, and one of each agency
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Latrobe, PA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-latrobe-pa?utm_source=github&utm_medium=travel-jobs-list) | Latrobe, PA | $1,750/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN CVOR - Abington, PA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cvor-abington-pa?utm_source=github&utm_medium=travel-jobs-list) | Abington Township, PA | $2,620-$2,928/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Scranton, PA and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
-| Advantis Medical | [Long Term Care / SNF Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/long-term-care-snf-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Freehold Township, PA and 103 more | $1,010-$2,624/wk |  |  | Dec 31 |
 
 ### Rhode Island
 
@@ -478,7 +460,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Modern Healthcare Solutions | [Travel RN - ER](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Providence, RI and 65 more | $1,748-$3,619/wk |  |  | Dec 30 |
 | Astrya Global | [Travel Nursing - MED-SURG](https://nursingjobs.now/jobs/astrya-global/travel-nursing-med-surg?utm_source=github&utm_medium=travel-jobs-list) | North Providence, RI and 26 more | $18-$55/hr |  |  | Dec 30 |
 | Convergence Medical Staffing | [Travel RN - ICU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | Providence, RI and 51 more | $1,699-$2,968/wk |  |  | Dec 30 |
-| Clear Choice Resources | [Travel RN - ER](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Providence, RI and 44 more | $1,425-$3,307/wk |  |  | Dec 30 |
 
 ### South Carolina
 
@@ -488,7 +469,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN LTAC - Florence, SC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-ltac-florence-sc?utm_source=github&utm_medium=travel-jobs-list) | Florence, SC | $1,936-$2,164/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=travel-jobs-list) | Rock Hill, SC and 148 more | $2,418-$3,788/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Summerville, SC and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
-| Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Beaufort, SC and 136 more | $1,641-$3,447/wk |  |  | Dec 31 |
 
 ### South Dakota
 
@@ -498,7 +478,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Rapid City, SD](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-rapid-city-sd?utm_source=github&utm_medium=travel-jobs-list) | Rapid City, SD | $2,096-$2,342/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Rapid City, SD and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
 | Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Garretson, SD and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
-| OneStaff Medical | [Travel Registered Nurse RN Neonatal Intensive Care Unit NICU - Rapid City, SD](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-neonatal-intensive-care-unit-nicu-rapid-city-sd?utm_source=github&utm_medium=travel-jobs-list) | Rapid City, SD | $2,198/wk |  |  | Dec 31 |
 
 ### Tennessee
 
@@ -508,7 +487,6 @@ A few from every state, those that state their pay first, and one of each agency
 | OneStaff Medical | [Travel Registered Nurse RN Telemetry - Kingsport, TN](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-kingsport-tn?utm_source=github&utm_medium=travel-jobs-list) | Kingsport, TN | $1,962/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Nashville, TN](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-nashville-tn?utm_source=github&utm_medium=travel-jobs-list) | Nashville, TN | $2,050-$2,291/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=travel-jobs-list) | Knoxville, TN and 83 more | $2,419-$4,583/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Dickson, TN and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
 
 ### Texas
 
@@ -518,7 +496,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Time Healthcare | [Travel RN CCU - Longview, TX](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-ccu-longview-tx?utm_source=github&utm_medium=travel-jobs-list) | Longview, TX | $1,822-$2,037/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Denton, TX and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
 | Lucid Staffing Solutions | [Travel Registered Nurse (RN): L&D](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-l-d?utm_source=github&utm_medium=travel-jobs-list) | Kyle, TX and 73 more | $1,759-$3,825/wk |  |  | Dec 31 |
-| Advantis Medical | [LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | McKinney, TX and 21 more | $1,088-$2,016/wk |  |  | Dec 31 |
 
 ### Utah
 
@@ -528,7 +505,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - Vernal, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-vernal-ut?utm_source=github&utm_medium=travel-jobs-list) | Vernal, UT | $1,910/wk | Jan 4 | 13 weeks, 36 hours a week, nights | Dec 30 |
 | TRS Healthcare | [Travel Registered Nurse - Emergency Room - Vernal, UT](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-vernal-ut?utm_source=github&utm_medium=travel-jobs-list) | Vernal, UT | $1,988/wk | Jan 4 | 13 weeks, 36 hours a week | Dec 29 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Salt Lake City, UT and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | West Jordan, UT and 20 more | $1,637-$2,906/wk |  |  | Dec 31 |
 
 ### Vermont
 
@@ -538,7 +514,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Bennington, VT](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-bennington-vt?utm_source=github&utm_medium=travel-jobs-list) | Bennington, VT | $2,092/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN CCU - Bennington, VT](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-ccu-bennington-vt?utm_source=github&utm_medium=travel-jobs-list) | Bennington, VT | $2,278-$2,546/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Case Manager](https://nursingjobs.now/jobs/totalmed/travel-rn-case-manager?utm_source=github&utm_medium=travel-jobs-list) | White River Junction, VT and 47 more | $2,424-$4,064/wk |  |  | Dec 31 |
-| Advantis Medical | [Med Surg Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/med-surg-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Bennington, VT and 273 more | $1,047-$3,170/wk |  |  | Dec 31 |
 
 ### Virginia
 
@@ -548,7 +523,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Converdia Health Staffing | [Travel RN - Radiology](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | Salem, VA | $2,497-$2,597/wk | Jan 11 | 13 weeks, 40 hours a week | Dec 30 |
 | White Glove Placement | [Travel RN - Emergency Room Jobs in Chesapeake, VA - Chesapeake, VA](https://nursingjobs.now/jobs/white-glove-placement/travel-rn-emergency-room-jobs-in-chesapeake-va-chesapeake-va?utm_source=github&utm_medium=travel-jobs-list) | Chesapeake, VA | $1,999-$2,832/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Chesapeake, VA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-chesapeake-va?utm_source=github&utm_medium=travel-jobs-list) | Chesapeake, VA | $1,822-$2,164/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Norfolk, VA and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
 
 ### Washington
 
@@ -558,7 +532,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - OB - Labor & Delivery - Spokane, WA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-ob-labor-delivery-spokane-wa?utm_source=github&utm_medium=travel-jobs-list) | Spokane, WA | $2,813/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Pediatrics - Seattle, WA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatrics-seattle-wa?utm_source=github&utm_medium=travel-jobs-list) | Seattle, WA | $1,838-$2,148/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Hospice - Spokane, WA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hospice-spokane-wa?utm_source=github&utm_medium=travel-jobs-list) | Spokane, WA | $2,252-$2,517/wk |  |  | Dec 31 |
-| TotalMed | [Travel LPN - Clinic](https://nursingjobs.now/jobs/totalmed/travel-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | Lacey, WA and 7 more | $1,199-$1,921/wk |  |  | Dec 31 |
 
 ### West Virginia
 
@@ -568,7 +541,6 @@ A few from every state, those that state their pay first, and one of each agency
 | Convergence Medical Staffing | [Travel RN - OBGYN](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-obgyn?utm_source=github&utm_medium=travel-jobs-list) | Charleston, WV | $2,115/wk | Jan 20 | 13 weeks, 40 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN Cath Lab - Morgantown, WV](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-cath-lab-morgantown-wv?utm_source=github&utm_medium=travel-jobs-list) | Morgantown, WV | $2,050-$2,419/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Martinsburg, WV and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
-| Advantis Medical | [ER Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/er-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Point Pleasant, WV and 398 more | $1,323-$3,499/wk |  |  | Dec 31 |
 
 ### Wisconsin
 
@@ -578,7 +550,6 @@ A few from every state, those that state their pay first, and one of each agency
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Milwaukee, WI](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-milwaukee-wi?utm_source=github&utm_medium=travel-jobs-list) | Milwaukee, WI | $2,166/wk | Jan 24 | 36 hours a week | Dec 30 |
 | Prime Time Healthcare | [Travel RN ER - Madison, WI](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-madison-wi?utm_source=github&utm_medium=travel-jobs-list) | Madison, WI | $2,141-$2,801/wk |  |  | Dec 31 |
 | TotalMed | [Travel LPN - Home Health](https://nursingjobs.now/jobs/totalmed/travel-lpn-home-health?utm_source=github&utm_medium=travel-jobs-list) | Sturgeon Bay, WI and 9 more | $1,365-$1,950/wk |  |  | Dec 31 |
-| Lucid Staffing Solutions | [Travel Registered Nurse (RN): NICU](https://nursingjobs.now/jobs/lucid-staffing-solutions/travel-registered-nurse-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | Madison, WI and 20 more | $1,637-$2,906/wk |  |  | Dec 31 |
 
 ### Wyoming
 
@@ -588,4 +559,3 @@ A few from every state, those that state their pay first, and one of each agency
 | Prime Healthcare Staffing | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,095/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |
 | THP Healthcare Staffing | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,149/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |
 | Cross Country Healthcare | [Travel Registered Nurse - Infusion - Cheyenne, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-infusion-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,529/wk | Jan 25 | 13 weeks, 36 hours a week, days | Dec 28 |
-| TRS Healthcare | [Travel Registered Nurse - Infusion Therapy - Cheyenne, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-infusion-therapy-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,494/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 26 |

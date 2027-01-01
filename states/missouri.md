@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Missouri (2027)"
-description: "1,142 open travel nurse jobs in Missouri, at Prime Time Healthcare, Advantis Medical, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "1,142 open travel nurse jobs in Missouri, at Advantis Medical, Prime Time Healthcare, Ventura MedStaff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Missouri (2027)

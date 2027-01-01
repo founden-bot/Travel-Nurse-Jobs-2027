@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in California (2027)"
-description: "3,726 open travel nurse jobs in California, at Prime Time Healthcare, Advantis Medical, TotalMed and others, with the pay each posting states. Updated every day."
+description: "3,726 open travel nurse jobs in California, at Advantis Medical, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in California (2027)

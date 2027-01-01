@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in District of Columbia (2027)"
-description: "196 open travel nurse jobs in District of Columbia, at Prime Time Healthcare, OneStaff Medical, Triage Staffing and others, with the pay each posting states. Updated every day."
+description: "196 open travel nurse jobs in District of Columbia, at American Traveler, Prime Time Healthcare, OneStaff Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in District of Columbia (2027)

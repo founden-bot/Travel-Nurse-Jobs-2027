@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Pennsylvania (2027)"
-description: "1,076 open travel nurse jobs in Pennsylvania, at ARMStaffing, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,076 open travel nurse jobs in Pennsylvania, at TotalMed, ARMStaffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Pennsylvania (2027)

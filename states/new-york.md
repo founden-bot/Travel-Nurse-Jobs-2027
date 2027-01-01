@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in New York (2027)"
-description: "1,863 open travel nurse jobs in New York, at Prime Time Healthcare, ARMStaffing, TotalMed and others, with the pay each posting states. Updated every day."
+description: "1,863 open travel nurse jobs in New York, at TotalMed, ARMStaffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in New York (2027)

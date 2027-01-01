@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in South Dakota (2027)"
-description: "301 open travel nurse jobs in South Dakota, at TGL MedStaff, Voca Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "301 open travel nurse jobs in South Dakota, at TGL MedStaff, TotalMed, Voca Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in South Dakota (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Illinois (2027)"
-description: "1,634 open travel nurse jobs in Illinois, at Prime Time Healthcare, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,634 open travel nurse jobs in Illinois, at Advantis Medical, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Illinois (2027)

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Idaho (2027)"
-description: "266 open travel nurse jobs in Idaho, at Converdia Health Staffing, ARMStaffing, Stone Harbor Staffing Group (Tidepoint) and others, with the pay each posting states. Updated every day."
+description: "266 open travel nurse jobs in Idaho, at Converdia Health Staffing, Stone Harbor Staffing Group (Tidepoint), ARMStaffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Idaho (2027)

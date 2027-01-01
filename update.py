@@ -238,6 +238,20 @@ def main():
             table.append(f"| [{when}]({url}) | {label} | {r['hours']} | {r['count']:,} | {package} |")
         return [*table, "", "Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.", ""]
 
+    def local_schedules(state):
+        examples = [r for r in doc.get("state_schedules", []) if r["state"] == state and r["day"] >= doc["read"]]
+        if not examples:
+            return []
+        result = ["## Travel contracts by start date", ""] if travel else ["One schedule from these dates", ""]
+        for r in examples:
+            count = r["count"]
+            label = f"{count:,} {r['license'].upper()} contract" + ("s" if count != 1 else "")
+            when = day(r["day"], year=True)
+            url = tagged(r["url"], "travel-hours") + "#results"
+            median = f" · Median package {r['weekly']}/week across {r['rates']} distinct rates" if r.get("weekly") else ""
+            result.append(f"- [{label} starting {when} at {r['hours']} hours a week]({url}){median}")
+        return [*result, ""]
+
     def travel_dates(state=None):
         if kind not in ("rn", "lpn"):
             return []
@@ -353,7 +367,7 @@ def main():
         if its:
             said = ["By city: " + ", ".join(its), "", *said]
         page(f"states/{s['slug']}.md", f"{me['short']} in {s['name']} (2027)", f"{many:,} open {me['what']} in {s['name']}, at {names(biggest, 3)}, with the pay each posting states. Updated every day.",
-             [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *travel_dates(s["code"]), *said])
+             [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *travel_dates(s["code"]), *local_schedules(s["code"]), *said])
     of_code = {s["code"]: s for s in ordered}
     for (key, t, code), some in cities:
         s = of_code[code]

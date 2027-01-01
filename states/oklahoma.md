@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Oklahoma (2027)"
-description: "753 open travel nurse jobs in Oklahoma, at Prime Time Healthcare, Advantis Medical, TRS Healthcare and others, with the pay each posting states. Updated every day."
+description: "753 open travel nurse jobs in Oklahoma, at Advantis Medical, Prime Time Healthcare, TRS Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Oklahoma (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Oklahoma by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=OK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [12 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=OK&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $1,990/week across 12 distinct rates
+- [2 LPN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=OK&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Oklahoma City](../cities/oklahoma-city-ok.md) (45), [Tulsa](../cities/tulsa-ok.md) (18)
 

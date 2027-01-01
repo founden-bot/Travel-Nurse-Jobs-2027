@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Iowa (2027)"
-description: "895 open travel nurse jobs in Iowa, at Converdia Health Staffing, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "895 open travel nurse jobs in Iowa, at Advantis Medical, Converdia Health Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Iowa (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Iowa by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=IA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [33 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=IA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,134/week across 33 distinct rates
+- [1 LPN contract starting Jan 4, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=40&state=IA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Des Moines](../cities/des-moines-ia.md) (18), [Ottumwa](../cities/ottumwa-ia.md) (12), [Cedar Rapids](../cities/cedar-rapids-ia.md) (10), [Sioux City](../cities/sioux-city-ia.md) (7), [Dubuque](../cities/dubuque-ia.md) (5)
 

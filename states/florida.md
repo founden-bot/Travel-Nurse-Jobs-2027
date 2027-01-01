@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Florida (2027)"
-description: "2,098 open travel nurse jobs in Florida, at ARMStaffing, Prime Time Healthcare, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
+description: "2,098 open travel nurse jobs in Florida, at ARMStaffing, Advantis Medical, Lucid Staffing Solutions and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Florida (2027)
@@ -10,6 +10,10 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Florida by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=FL&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [24 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=FL&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $1,997/week across 24 distinct rates
 
 By city: [Crestview](../cities/crestview-fl.md) (9), [Largo](../cities/largo-fl.md) (9), [Bradenton](../cities/bradenton-fl.md) (7), [Brandon](../cities/brandon-fl.md) (6), [Fort Walton Beach](../cities/fort-walton-beach-fl.md) (6), [Tallahassee](../cities/tallahassee-fl.md) (6)
 

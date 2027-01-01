@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Missouri (2027)"
-description: "1,142 open travel nurse jobs in Missouri, at Advantis Medical, Prime Time Healthcare, Ventura MedStaff and others, with the pay each posting states. Updated every day."
+description: "1,142 open travel nurse jobs in Missouri, at Advantis Medical, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Missouri (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Missouri by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MO&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [32 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=MO&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,026/week across 30 distinct rates
+- [2 LPN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=MO&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [St. Louis](../cities/st-louis-mo.md) (26), [Springfield](../cities/springfield-mo.md) (18), [Columbia](../cities/columbia-mo.md) (14), [Kansas City](../cities/kansas-city-mo.md) (9)
 

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Hawaii (2027)"
-description: "270 open travel nurse jobs in Hawaii, at Modern Healthcare Solutions, Astrya Global, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "270 open travel nurse jobs in Hawaii, at Astrya Global, Modern Healthcare Solutions, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Hawaii (2027)
@@ -10,6 +10,10 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Hawaii by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=HI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [10 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=HI&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,107/week across 10 distinct rates
 
 By city: [Hilo](../cities/hilo-hi.md) (46), [Kealakekua](../cities/kealakekua-hi.md) (13), [Honolulu](../cities/honolulu-hi.md) (6), [Waimea](../cities/waimea-hi.md) (6)
 

@@ -11,6 +11,11 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Vermont by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=VT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [8 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=VT&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,345/week across 8 distinct rates
+- [1 LPN contract starting Jan 18, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&state=VT&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
+
 By city: [Morrisville](../cities/morrisville-vt.md) (17), [Bennington](../cities/bennington-vt.md) (12), [Burlington](../cities/burlington-vt.md) (8), [St. Johnsbury](../cities/st-johnsbury-vt.md) (8), [Newport](../cities/newport-vt.md) (7), [Windsor](../cities/windsor-vt.md) (7), [Rutland](../cities/rutland-vt.md) (6), [St. Albans](../cities/st-albans-vt.md) (6)
 
 ## RNs and LPNs

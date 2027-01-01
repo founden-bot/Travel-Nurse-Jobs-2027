@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in California (2027)"
-description: "3,726 open travel nurse jobs in California, at Advantis Medical, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "3,726 open travel nurse jobs in California, at Advantis Medical, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in California (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in California by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=CA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [62 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=CA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,407/week across 62 distinct rates
+- [2 LPN contracts starting Jan 12, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-12&hours=40&state=CA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Los Angeles](../cities/los-angeles-ca.md) (8), [St. Helena](../cities/st-helena-ca.md) (8), [Riverside](../cities/riverside-ca.md) (7), [San Francisco](../cities/san-francisco-ca.md) (6)
 

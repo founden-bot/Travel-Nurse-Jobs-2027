@@ -11,6 +11,10 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Nevada by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [9 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=NV&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,497/week across 9 distinct rates
+
 By city: [Reno](../cities/reno-nv.md) (44), [Elko](../cities/elko-nv.md) (23), [Las Vegas](../cities/las-vegas-nv.md) (5)
 
 What travel nurses are paid by city, the middle of the open postings: [Reno, NV](https://nursingjobs.now/travel-nurse-pay/nevada/reno?utm_source=github&utm_medium=travel-jobs-list) ($2,388 a week), [Elko, NV](https://nursingjobs.now/travel-nurse-pay/nevada/elko?utm_source=github&utm_medium=travel-jobs-list) ($2,510 a week).

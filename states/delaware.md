@@ -11,6 +11,10 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [2 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=DE&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
+
 By city: [Wilmington](../cities/wilmington-de.md) (22), [Newark](../cities/newark-de.md) (11), [Lewes](../cities/lewes-de.md) (10)
 
 **54 open in Delaware. Updated Dec 31, 2026.** The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).

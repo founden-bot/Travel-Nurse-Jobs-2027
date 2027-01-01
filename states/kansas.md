@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Kansas (2027)"
-description: "684 open travel nurse jobs in Kansas, at Converdia Health Staffing, THP Healthcare Staffing, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "684 open travel nurse jobs in Kansas, at Converdia Health Staffing, Prime Time Healthcare, THP Healthcare Staffing and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Kansas (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Kansas by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=KS&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [8 RN contracts starting Jan 10, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-10&hours=36&state=KS&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,111/week across 8 distinct rates
+- [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=KS&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Wichita](../cities/wichita-ks.md) (36), [Overland Park](../cities/overland-park-ks.md) (13), [Topeka](../cities/topeka-ks.md) (7), [Chanute](../cities/chanute-ks.md) (6), [Garden City](../cities/garden-city-ks.md) (5)
 

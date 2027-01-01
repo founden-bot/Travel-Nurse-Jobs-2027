@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Arizona (2027)"
-description: "1,460 open travel nurse jobs in Arizona, at TotalMed, Prime Time Healthcare, Advantis Medical and others, with the pay each posting states. Updated every day."
+description: "1,460 open travel nurse jobs in Arizona, at Prime Time Healthcare, TotalMed, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Arizona (2027)
@@ -10,6 +10,10 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Arizona by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AZ&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [50 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=AZ&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,150/week across 50 distinct rates
 
 By city: [Tucson](../cities/tucson-az.md) (20), [Phoenix](../cities/phoenix-az.md) (11), [Gilbert](../cities/gilbert-az.md) (7), [Glendale](../cities/glendale-az.md) (6), [Fort Defiance](../cities/fort-defiance-az.md) (5), [Lake Havasu City](../cities/lake-havasu-city-az.md) (5)
 

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Montana (2027)"
-description: "397 open travel nurse jobs in Montana, at Modern Healthcare Solutions, Prime Healthcare Staffing, TotalMed and others, with the pay each posting states. Updated every day."
+description: "397 open travel nurse jobs in Montana, at Modern Healthcare Solutions, Prime Healthcare Staffing, Advantis Medical and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Montana (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Montana by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MT&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [5 RN contracts starting Jan 4, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=40&state=MT&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,485/week across 5 distinct rates
+- [2 LPN contracts starting Jan 20, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-20&hours=40&state=MT&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Billings](../cities/billings-mt.md) (22), [Bozeman](../cities/bozeman-mt.md) (11), [Havre](../cities/havre-mt.md) (10), [Great Falls](../cities/great-falls-mt.md) (7), [Helena](../cities/helena-mt.md) (5), [Missoula](../cities/missoula-mt.md) (5)
 

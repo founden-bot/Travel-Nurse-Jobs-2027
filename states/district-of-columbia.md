@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in District of Columbia (2027)"
-description: "196 open travel nurse jobs in District of Columbia, at American Traveler, Prime Time Healthcare, OneStaff Medical and others, with the pay each posting states. Updated every day."
+description: "196 open travel nurse jobs in District of Columbia, at American Traveler, OneStaff Medical, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in District of Columbia (2027)
@@ -10,6 +10,10 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in District of Columbia by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [4 RN contracts starting Jan 11, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&state=DC&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,490/week across 4 distinct rates
 
 By city: [Washington](../cities/washington-dc.md) (80)
 

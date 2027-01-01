@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Wisconsin (2027)"
-description: "1,225 open travel nurse jobs in Wisconsin, at TotalMed, Voca Healthcare, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,225 open travel nurse jobs in Wisconsin, at Advantis Medical, Prime Time Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wisconsin (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Wisconsin by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [23 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=WI&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,259/week across 23 distinct rates
+- [1 LPN contract starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=WI&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Milwaukee](../cities/milwaukee-wi.md) (18), [Madison](../cities/madison-wi.md) (11), [Stanley](../cities/stanley-wi.md) (7), [Mequon](../cities/mequon-wi.md) (6), [Pleasant Prairie](../cities/pleasant-prairie-wi.md) (5)
 

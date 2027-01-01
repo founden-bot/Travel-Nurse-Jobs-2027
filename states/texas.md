@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Texas (2027)"
-description: "3,539 open travel nurse jobs in Texas, at Ventura MedStaff, Advantis Medical, ARMStaffing and others, with the pay each posting states. Updated every day."
+description: "3,539 open travel nurse jobs in Texas, at ARMStaffing, Advantis Medical, GHR Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Texas (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Texas by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=TX&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [64 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=TX&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,015/week across 64 distinct rates
+- [1 LPN contract starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=TX&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [San Antonio](../cities/san-antonio-tx.md) (14), [Dallas](../cities/dallas-tx.md) (11), [Austin](../cities/austin-tx.md) (5), [Decatur](../cities/decatur-tx.md) (5), [Kyle](../cities/kyle-tx.md) (5)
 

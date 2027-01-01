@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Washington (2027)"
-description: "1,353 open travel nurse jobs in Washington, at Advantis Medical, TotalMed, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "1,353 open travel nurse jobs in Washington, at Advantis Medical, OneStaff Medical, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Washington (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Washington by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [55 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=WA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,319/week across 55 distinct rates
+- [4 LPN contracts starting Jan 18, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&state=WA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $1,742/week across 4 distinct rates
 
 By city: [Kennewick](../cities/kennewick-wa.md) (12), [Spokane](../cities/spokane-wa.md) (12), [Seattle](../cities/seattle-wa.md) (11), [Wenatchee](../cities/wenatchee-wa.md) (8)
 

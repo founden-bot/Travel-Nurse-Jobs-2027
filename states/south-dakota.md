@@ -11,6 +11,11 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in South Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=SD&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [6 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=SD&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,482/week across 6 distinct rates
+- [2 LPN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=SD&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
+
 By city: [Rapid City](../cities/rapid-city-sd.md) (50), [Sioux Falls](../cities/sioux-falls-sd.md) (10)
 
 What travel nurses are paid by city, the middle of the open postings: [Rapid City, SD](https://nursingjobs.now/travel-nurse-pay/south-dakota/rapid-city?utm_source=github&utm_medium=travel-jobs-list) ($2,410 a week), [Sioux Falls, SD](https://nursingjobs.now/travel-nurse-pay/south-dakota/sioux-falls?utm_source=github&utm_medium=travel-jobs-list) ($2,416 a week), [Aberdeen, SD](https://nursingjobs.now/travel-nurse-pay/south-dakota/aberdeen?utm_source=github&utm_medium=travel-jobs-list) ($2,523 a week).

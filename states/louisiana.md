@@ -11,6 +11,11 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in Louisiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=LA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [7 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=LA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $1,864/week across 7 distinct rates
+- [1 LPN contract starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&state=LA&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
+
 By city: [Alexandria](../cities/alexandria-la.md) (34), [Opelousas](../cities/opelousas-la.md) (12), [Baton Rouge](../cities/baton-rouge-la.md) (8), [Shreveport](../cities/shreveport-la.md) (7)
 
 ## RNs and LPNs

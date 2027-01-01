@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Michigan (2027)"
-description: "865 open travel nurse jobs in Michigan, at Lucid Staffing Solutions, Converdia Health Staffing, TotalMed and others, with the pay each posting states. Updated every day."
+description: "865 open travel nurse jobs in Michigan, at Converdia Health Staffing, Lucid Staffing Solutions, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Michigan (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Michigan by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MI&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [29 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=MI&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,174/week across 29 distinct rates
+- [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=MI&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Petoskey](../cities/petoskey-mi.md) (13), [Kalamazoo](../cities/kalamazoo-mi.md) (6), [Detroit](../cities/detroit-mi.md) (5), [Midland](../cities/midland-mi.md) (5), [Mount Clemens](../cities/mount-clemens-mi.md) (5), [Wyandotte](../cities/wyandotte-mi.md) (5)
 

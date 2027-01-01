@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Alaska (2027)"
-description: "358 open travel nurse jobs in Alaska, at TGL MedStaff, Modern Healthcare Solutions, Skyline Med Staff and others, with the pay each posting states. Updated every day."
+description: "358 open travel nurse jobs in Alaska, at Modern Healthcare Solutions, TGL MedStaff, Skyline Med Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Alaska (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Alaska by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=AK&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [6 RN contracts starting Jan 25, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=40&state=AK&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,490/week across 6 distinct rates
+- [1 LPN contract starting Jan 11, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=40&state=AK&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Anchorage](../cities/anchorage-ak.md) (41), [Sitka](../cities/sitka-ak.md) (12), [Fairbanks](../cities/fairbanks-ak.md) (10), [Bethel](../cities/bethel-ak.md) (5)
 

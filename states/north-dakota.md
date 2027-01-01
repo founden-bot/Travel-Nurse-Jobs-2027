@@ -11,6 +11,11 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in North Dakota by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=ND&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [18 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=ND&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,069/week across 18 distinct rates
+- [4 LPN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=ND&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $1,508/week across 4 distinct rates
+
 By city: [Bismarck](../cities/bismarck-nd.md) (24), [Fargo](../cities/fargo-nd.md) (10), [Devils Lake](../cities/devils-lake-nd.md) (8), [Dickinson](../cities/dickinson-nd.md) (8), [Minot](../cities/minot-nd.md) (8), [Valley City](../cities/valley-city-nd.md) (6)
 
 ## RNs and LPNs

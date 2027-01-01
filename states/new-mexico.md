@@ -11,6 +11,11 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in New Mexico by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=NM&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [13 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=NM&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,056/week across 13 distinct rates
+- [1 LPN contract starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-25&hours=36&state=NM&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
+
 By city: [Albuquerque](../cities/albuquerque-nm.md) (28), [Las Cruces](../cities/las-cruces-nm.md) (14), [Farmington](../cities/farmington-nm.md) (7), [Alamogordo](../cities/alamogordo-nm.md) (6), [Santa Fe](../cities/santa-fe-nm.md) (6), [Carlsbad](../cities/carlsbad-nm.md) (5)
 
 ## RNs and LPNs

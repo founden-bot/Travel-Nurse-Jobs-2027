@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maryland (2027)"
-description: "595 open travel nurse jobs in Maryland, at Skyline Med Staff, Amare Medical Network, Prime Time Healthcare and others, with the pay each posting states. Updated every day."
+description: "595 open travel nurse jobs in Maryland, at Amare Medical Network, Prime Time Healthcare, Skyline Med Staff and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maryland (2027)
@@ -10,6 +10,10 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Maryland by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=MD&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [16 RN contracts starting Jan 25, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&state=MD&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,180/week across 16 distinct rates
 
 By city: [Baltimore](../cities/baltimore-md.md) (30), [Randallstown](../cities/randallstown-md.md) (7), [Frederick](../cities/frederick-md.md) (6)
 

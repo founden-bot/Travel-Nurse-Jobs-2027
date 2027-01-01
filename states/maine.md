@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maine (2027)"
-description: "434 open travel nurse jobs in Maine, at Prime Time Healthcare, Openwork Health, Health Carousel Travel Nursing and others, with the pay each posting states. Updated every day."
+description: "434 open travel nurse jobs in Maine, at Prime Time Healthcare, Health Carousel Travel Nursing, Openwork Health and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maine (2027)
@@ -10,6 +10,11 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Maine by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=ME&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [17 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=ME&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,362/week across 17 distinct rates
+- [1 LPN contract starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-04&hours=36&state=ME&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Lewiston](../cities/lewiston-me.md) (34), [Bangor](../cities/bangor-me.md) (7), [Portland](../cities/portland-me.md) (7), [Bridgton](../cities/bridgton-me.md) (5), [Presque Isle](../cities/presque-isle-me.md) (5)
 

@@ -19,6 +19,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+from collections import Counter
 
 SITE = "https://nursingjobs.now"
 OWNER = "founden-bot"
@@ -352,7 +353,9 @@ def main():
 
     for s in ordered:
         many, said = sum(g["open"] for g in s["groups"]), []
-        biggest = sorted({j["employer"] for g in s["groups"] for j in g["jobs"]}, key=lambda n: -sum(j["employer"] == n for g in s["groups"] for j in g["jobs"]))
+        # A tie must not change the page description with Python's set order.
+        counts = Counter(j["employer"] for g in s["groups"] for j in g["jobs"])
+        biggest = sorted(counts, key=lambda name: (-counts[name], name))
         for g in s["groups"]:
             if len(s["groups"]) > 1:
                 said += [f"## {g['label']}", ""]

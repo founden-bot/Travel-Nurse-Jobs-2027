@@ -11,6 +11,10 @@ Contracts that have already started are left out. The newest come first, with a 
 
 [New travel nurse jobs in West Virginia by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WV&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
+## Travel contracts by start date
+
+- [16 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=WV&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,306/week across 16 distinct rates
+
 By city: [Charleston](../cities/charleston-wv.md) (29), [Morgantown](../cities/morgantown-wv.md) (20), [Martinsburg](../cities/martinsburg-wv.md) (5)
 
 ## RNs and LPNs

@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Indiana (2027)"
-description: "957 open travel nurse jobs in Indiana, at TotalMed, Prime Time Healthcare, THP Healthcare Staffing and others, with the pay each posting states. Updated every day."
+description: "957 open travel nurse jobs in Indiana, at Prime Time Healthcare, THP Healthcare Staffing, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Indiana (2027)
@@ -10,6 +10,10 @@ Contracts that have already started are left out. The newest come first, with a 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 [New travel nurse jobs in Indiana by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=IN&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+## Travel contracts by start date
+
+- [33 RN contracts starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&state=IN&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,095/week across 33 distinct rates
 
 By city: [Evansville](../cities/evansville-in.md) (16), [Indianapolis](../cities/indianapolis-in.md) (14), [Fort Wayne](../cities/fort-wayne-in.md) (13), [Newburgh](../cities/newburgh-in.md) (7)
 

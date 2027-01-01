@@ -212,6 +212,69 @@ def main():
         base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
         return f"{base}{'&' if '?' in base else '?'}utm_source=github&utm_medium={me['tag']}{'#' + section if section else ''}"
 
+    def tagged(url, campaign):
+        return link(url + ("&" if "?" in url else "?") + "utm_campaign=" + campaign)
+
+    def schedule_table():
+        """Use the date finder's own group counts and pay, never the sample of jobs below."""
+        if kind not in ("rn", "lpn", "travel-jobs"):
+            return []
+        rows = [r for r in doc.get("travel_schedules", []) if r["day"] >= doc["read"]]
+        if not rows:
+            return []
+        # The site orders each license by number of openings. Keep the table short
+        # and show the actual dates in calendar order, including smaller LPN groups.
+        choices = [item for license in ("rn", "lpn") for item in [r for r in rows if r["license"] == license][:6]]
+        table = ["## Compare travel contracts with the same weekly hours", "",
+                 "The busiest schedules in the start date search, including jobs outside this list. Open a date to choose a state or shift and save a contract.", "",
+                 "| First day | License | Hours a week | Open contracts | Median weekly package |",
+                 "|---|---|---:|---:|---:|"]
+        for r in sorted(choices, key=lambda x: (x["day"], x["license"], x["hours"])):
+            url = tagged(r["url"], "travel-hours") + "#results"
+            when = day(r["day"], year=True)
+            sources = "agency" if r["agencies"] == 1 else "agencies"
+            package = f"{r['weekly']} ({r['rates']} rates, {r['agencies']} {sources})" if r.get("weekly") else ""
+            label = r["license"].upper()
+            table.append(f"| [{when}]({url}) | {label} | {r['hours']} | {r['count']:,} | {package} |")
+        return [*table, "", "Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.", ""]
+
+    def travel_dates(state=None):
+        if kind not in ("rn", "lpn"):
+            return []
+        license_name = "RN" if kind == "rn" else "LPN and LVN"
+        windows = [w for w in doc.get("travel_windows", []) if w.get("state") == state and w["to"] >= doc["read"]]
+        if not windows:
+            if state or "travel_windows" in doc:
+                return []
+            finder = tagged("/nursing-jobs-by-start-date?type=travel&license=" + kind, "license-starts")
+            return [f"[Find travel {license_name} contracts by start date]({finder})", ""]
+        heading = f"## Travel {license_name} starts" + (" in " + state if state else "")
+        result = [heading, "", "Choose a first day of work. Confirm the onboarding deadline with the agency.", ""]
+        for window in windows[:4]:
+            start, end = max(window["from"], doc["read"]), window["to"]
+            dates = day(end, year=True) if start == end else f"{day(start)} to {day(end, year=True)}"
+            count = window["count"]
+            label = f"{count:,} contract" + ("s" if count != 1 else "")
+            result.append(f"- [{dates}]({tagged(window['url'], 'license-starts')}) · {label}")
+        return [*result, ""]
+
+    def remote_projects():
+        if kind not in ("rn", "lpn", "np"):
+            return []
+        projects = doc.get("projects") or []
+        hub = tagged("/remote-clinical-ai-jobs", "us-clinical-openings")
+        if not projects:
+            return [f"[Check remote clinical AI projects by nursing license]({hub})", ""]
+        result = ["## Remote clinical AI projects", "",
+                  "Open to US applicants. Check each listing for required experience, state restrictions and hours.", ""]
+        for project in projects:
+            name = text(project["title"])
+            company = text(project["platform"])
+            url = tagged(project["url"], "us-clinical-openings")
+            pay = text(project["pay"]) or "Rate not listed"
+            result.append(f"- [{name}]({url}) · {company} · {pay}")
+        return [*result, "", f"[Compare the posted rates and estimate income for your hours]({hub})", ""]
+
     # One state holds one entry per group (nursing assistants and patient care technicians are two).
     states, jobs = {}, {}
     for g in doc["groups"]:
@@ -290,7 +353,7 @@ def main():
         if its:
             said = ["By city: " + ", ".join(its), "", *said]
         page(f"states/{s['slug']}.md", f"{me['short']} in {s['name']} (2027)", f"{many:,} open {me['what']} in {s['name']}, at {names(biggest, 3)}, with the pay each posting states. Updated every day.",
-             [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *said])
+             [order, "", note, "", f"{alert} · {back} · [Other states](../README.md#by-state)", "", *travel_dates(s["code"]), *said])
     of_code = {s["code"]: s for s in ordered}
     for (key, t, code), some in cities:
         s = of_code[code]
@@ -348,10 +411,10 @@ def main():
         f"# {me['title']}", "", me["intro"], "",
         f"**{total:,} open {me['what']} in {across([s['code'] for s in ordered])}. Updated {read}.** This list holds {len(everyone):,} of them, {paid:,} with the pay in the posting: open your state for its jobs.", "",
         f"[NursingJobs.Now]({link('/')}) reads the {'agencies' + chr(39) if travel else 'employers' + chr(39)} own job sites every night, and this list follows once a day. A job leaves it when the {boss} takes it down.", "",
-        *by_date, f"> {note}", "", me["before"], "",
+        *schedule_table(), *by_date, f"> {note}", "", me["before"], "",
         "Jump to: " + ", ".join(["[by state](#by-state)"] + (["[by city](#by-city)"] if cities else []) + (["[by specialty](#by-specialty)"] if specialties else []) + (["[by start month](#by-start-month)"] if starts else [])
                                 + [f"[by {boss}](#by-{boss})", "[jobs](#jobs)"]), "",
-        "## By state", "",
+        *travel_dates(), *remote_projects(), "## By state", "",
     ]
     two = [g["name"] for g in doc["groups"]] if len(doc["groups"]) > 1 and not travel else None
     of = lambda s, g: next((x for x in s["groups"] if x["group"] == g["group"]), None)

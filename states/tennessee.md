@@ -13,7 +13,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 ## Travel contracts by start date
 
-- [23 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=TN&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,021/week across 23 distinct rates
+- [22 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=TN&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,021/week across 22 distinct rates
 - [1 LPN contract starting Jan 18, 2027 at 48 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=48&state=TN&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Nashville](../cities/nashville-tn.md) (29), [Maryville](../cities/maryville-tn.md) (9), [Chattanooga](../cities/chattanooga-tn.md) (7), [Knoxville](../cities/knoxville-tn.md) (6), [Dickson](../cities/dickson-tn.md) (5), [Memphis](../cities/memphis-tn.md) (5)

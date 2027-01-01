@@ -18,12 +18,12 @@ The busiest schedules in the start date search, including jobs outside this list
 | [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 36 | 14 | $1,490 (14 rates, 2 agencies) |
 | [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 40 | 10 | $1,681 (10 rates, 2 agencies) |
 | [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 682 | $2,181 (682 rates, 5 agencies) |
-| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 40 | 213 | $2,444 (213 rates, 4 agencies) |
+| [Jan 11, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-11&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 40 | 211 | $2,444 (211 rates, 4 agencies) |
 | [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 36 | 11 | $1,429 (11 rates, 4 agencies) |
 | [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | LPN | 40 | 11 | $1,638 (11 rates, 2 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 809 | $2,179 (809 rates, 6 agencies) |
-| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 40 | 224 | $2,536 (224 rates, 5 agencies) |
-| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 569 | $2,143 (559 rates, 6 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 806 | $2,180 (806 rates, 6 agencies) |
+| [Jan 18, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=40&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 40 | 221 | $2,543 (221 rates, 5 agencies) |
+| [Jan 25, 2027](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-25&hours=36&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) | RN | 36 | 568 | $2,143 (559 rates, 6 agencies) |
 
 Each agency, job title and weekly rate counts once. Ranges count at their midpoint. Blank cells mean too few rates. Packages may include stipends. Check each start and the onboarding deadline with the agency.
 
@@ -71,6 +71,7 @@ Only contracts whose posting gives a start day are counted here.
 ## Before you apply
 
 - [What travel nurses earn, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list)
+- [Travel contract vs. permanent hospital staff pay by state](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=travel-jobs-list)
 - [Is this offer fair? Check it against its state and specialty](https://nursingjobs.now/travel-nurse-offer-check?utm_source=github&utm_medium=travel-jobs-list)
 - [Travel nurse agencies compared](https://nursingjobs.now/travel-nurse-agencies?utm_source=github&utm_medium=travel-jobs-list)
 - [What the housing and meal money can be, by place](https://nursingjobs.now/travel-nurse-stipends?utm_source=github&utm_medium=travel-jobs-list)
@@ -87,6 +88,7 @@ Only contracts whose posting gives a start day are counted here.
 - [Per Diem and PRN Nurse Jobs by State](https://github.com/founden-bot/Per-Diem-PRN-Nurse-Jobs-2027)
 - [LPN and LVN Jobs by State](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
 - [CNA and Patient Care Technician Jobs by State](https://github.com/founden-bot/CNA-and-Patient-Care-Tech-Jobs-2027)
+- [Travel vs. staff hospital wages across all 5 licenses (RN, LPN, NP, CRNA, CNA)](https://github.com/founden-bot/Travel-to-Staff-Nurse-Jobs-2027)
 - [Nurse sign-on bonuses, with the amount and how long you must stay](https://github.com/founden-bot/Nurse-Sign-On-Bonuses-by-State-2027)
 - [New grad nurse jobs and residencies](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - [Nurse externships and student nurse jobs](https://github.com/founden-bot/Summer-2027-Nurse-Externships)

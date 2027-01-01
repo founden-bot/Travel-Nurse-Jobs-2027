@@ -14,7 +14,6 @@ Contracts that have already started are left out. The newest come first, with a 
 ## Travel contracts by start date
 
 - [29 RN contracts starting Jan 18, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-18&hours=36&state=NH&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,305/week across 29 distinct rates
-- [1 LPN contract starting Jan 26, 2027 at 40 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-26&hours=40&state=NH&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
 By city: [Manchester](../cities/manchester-nh.md) (14), [Keene](../cities/keene-nh.md) (10), [Lebanon](../cities/lebanon-nh.md) (10), [Nashua](../cities/nashua-nh.md) (10), [Littleton](../cities/littleton-nh.md) (5), [New London](../cities/new-london-nh.md) (5), [Peterborough](../cities/peterborough-nh.md) (5)
 

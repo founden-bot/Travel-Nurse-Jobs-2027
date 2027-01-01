@@ -56,6 +56,8 @@ LISTS = {
         "before": "LPN and LVN are the same license under two names. It has to be valid where the patients are: a compact (multistate) license covers the compact states. Read the posting for the shift, IV certification and the experience it asks for.",
         "alert": "alert=licensed-practical-nurse%2Frole", "wages": ("What LPNs and LVNs earn, state by state", "/salaries/licensed-practical-nurse"),
         "guides": [
+            ("2027 LPN travel pay, hospital wages and bonuses", "/2027/lpn-travel-and-staff-pay-2027"),
+            ("Travel contract or staff job: what each pays", "/travel-or-staff"),
             ("Hospitals that hire LPNs", "/hospitals-hiring-lpns"),
             ("Agencies with travel contracts for LPNs", "/lpn-travel-agencies"),
             ("Free NCLEX-PN practice test, every answer explained", "/nclex-pn-practice-test"),
@@ -70,6 +72,8 @@ LISTS = {
         "before": "What a nurse practitioner may do without a doctor's agreement differs from state to state, and so does the license: the nurse license compact covers your RN license, never the NP one. Many postings ask for a board certification (FNP, PMHNP, AGACNP) and a DEA registration, so read which.",
         "alert": "alert=nurse-practitioner%2Frole", "wages": ("What nurse practitioners earn, state by state", "/salaries/nurse-practitioner"),
         "guides": [
+            ("CRNA jobs and locum anesthesia hourly pay ($175/hr median)", "/locum-crna-jobs"),
+            ("CRNA posted hourly pay by state", "/occupations/crna"),
             ("Fellowships for new nurse practitioners", "/nurse-practitioner-and-pa-fellowships"),
             ("Travel contract or staff job: what each pays a nurse practitioner", "/travel-or-staff/nurse-practitioners"),
             ("Sign-on bonuses compared, with what you pay back if you leave", "/sign-on-bonus-comparison"),
@@ -83,6 +87,7 @@ LISTS = {
         "before": "A CNA certificate is kept on one state's nurse aide registry, and most states let you move it to theirs. Many hospitals hire patient care technicians who are in nursing school or train them on the job, so read what the posting asks for.",
         "alert": "kind=nursing-assistants", "wages": ("What nursing assistants earn, state by state", "/salaries/certified-nursing-assistant"),
         "guides": [
+            ("2027 CNA and healthcare minimum wage raises by state (including CA SB 525)", "/nursing-minimum-wage-2027"),
             ("No certificate yet? Employers that train you and pay you meanwhile", "/paid-training-healthcare-jobs/nursing-assistants"),
             ("Hospitals that hire nursing assistants", "/hospitals-hiring-cnas"),
             ("How to get your CNA certificate, state by state", "/cna-certification-by-state"),
@@ -115,6 +120,7 @@ LISTS = {
         "before": "A weekly figure is the gross an agency posts: taxable hourly pay plus money for housing and meals, which is tax-free only for a nurse who keeps and pays for a home elsewhere. Compare contracts by what an hour worked pays, since $2,600 for 48 hours is less an hour than $2,200 for 36.",
         "alert": "alert=travel", "wages": ("What travel nurses earn, state by state", "/travel-nurse-pay"),
         "guides": [
+            ("Travel contract vs. permanent hospital staff pay by state", "/travel-or-staff"),
             ("Is this offer fair? Check it against its state and specialty", "/travel-nurse-offer-check"),
             ("Travel nurse agencies compared", "/travel-nurse-agencies"),
             ("What the housing and meal money can be, by place", "/travel-nurse-stipends"),
@@ -126,6 +132,7 @@ LISTS = {
 }
 OTHERS = [
     ("rn", None), ("np", None), ("travel-jobs", None), ("per-diem", None), ("lpn", None), ("cna", None),
+    (None, ("Travel vs. staff hospital wages across all 5 licenses (RN, LPN, NP, CRNA, CNA)", "Travel-to-Staff-Nurse-Jobs-2027")),
     (None, ("Nurse sign-on bonuses, with the amount and how long you must stay", "Nurse-Sign-On-Bonuses-by-State-2027")),
     (None, ("New grad nurse jobs and residencies", "2027-New-Grad-Nurse-Jobs")), (None, ("Nurse externships and student nurse jobs", "Summer-2027-Nurse-Externships")),
     (None, ("Paid RN training programs (Periop 101, ICU, ER)", "RN-Specialty-Training-Programs-2027")), (None, ("Paid CNA training", "Paid-CNA-Training-by-State-2027")), (None, ("Remote nursing jobs", "Remote-Nursing-Jobs")), (None, ("Nurse hiring events and job fairs", "Nurse-Hiring-Events")),

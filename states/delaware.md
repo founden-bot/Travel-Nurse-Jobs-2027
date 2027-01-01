@@ -1,13 +1,13 @@
 ---
 title: "Travel Nurse Jobs in Delaware (2027)"
-description: "54 open travel nurse jobs in Delaware, at Triage Staffing, Cross Country Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
+description: "55 open travel nurse jobs in Delaware, at Triage Staffing, Cross Country Healthcare, TotalMed and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Delaware (2027)
 
 Contracts that have already started are left out. The newest come first, with a few from each agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New travel nurse jobs in Delaware by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -15,24 +15,26 @@ Contracts that have already started are left out. The newest come first, with a 
 
 - [2 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=DE&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
-By city: [Wilmington](../cities/wilmington-de.md) (22), [Newark](../cities/newark-de.md) (11), [Lewes](../cities/lewes-de.md) (10)
+By city: [Wilmington](../cities/wilmington-de.md) (21), [Newark](../cities/newark-de.md) (12), [Lewes](../cities/lewes-de.md) (11)
 
-**54 open in Delaware. Updated Dec 31, 2026.** The 54 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
+**55 open in Delaware. Updated Jan 1, 2027.** The 55 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
+| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 207 more | $2,408-$5,132/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Intensive Care (ICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-intensive-care-icu?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 194 more | $2,409-$5,078/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/totalmed/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 167 more | $2,409-$4,385/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Neonatal ICU (NICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-neonatal-icu-nicu?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 38 more | $2,410-$4,002/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 13 more | $2,449-$3,763/wk |  |  | Jan 1 |
+| THP Healthcare Staffing | [Travel RN - Operating Room](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-operating-room?utm_source=github&utm_medium=travel-jobs-list) | Lewes, DE and 57 more | $1,783-$3,341/wk |  |  | Jan 1 |
+| OneStaff Medical | [Travel Registered Nurse RN Telemetry - Milford, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-milford-de?utm_source=github&utm_medium=travel-jobs-list) | Milford, DE | $2,326/wk |  |  | Jan 1 |
+| Trustaff | [Travel Emergency Room RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-newark-de?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE | $2,718-$2,969/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN ICU - Lewes, DE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | Lewes, DE | $2,141-$2,393/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Sterile Processing - Lewes, DE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-sterile-processing-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | Lewes, DE | $2,232-$2,495/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 53 more | $2,422-$3,588/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 83 more | $2,419-$4,583/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Emergency Room (ER)](https://nursingjobs.now/jobs/totalmed/travel-rn-emergency-room-er?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 209 more | $2,401-$5,132/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Labor & Delivery](https://nursingjobs.now/jobs/totalmed/travel-rn-labor-delivery?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 170 more | $2,409-$4,385/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Neonatal ICU (NICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-neonatal-icu-nicu?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 38 more | $2,407-$4,002/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 12 more | $2,449-$3,763/wk |  |  | Dec 31 |
-| Prime Healthcare Staffing | [Travel RN - LTACH](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-ltach?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 30 more | $1,866-$2,905/wk |  |  | Dec 30 |
+| TotalMed | [Travel RN - Cardiovascular ICU (CVICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-icu-cvicu?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 50 more | $2,422-$3,588/wk |  |  | Dec 31 |
+| TotalMed | [Travel RN - Cardiovascular OR (CVOR)](https://nursingjobs.now/jobs/totalmed/travel-rn-cardiovascular-or-cvor?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE and 80 more | $2,419-$4,583/wk |  |  | Dec 31 |
 | Trustaff | [Travel Operating Room - CVOR RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-operating-room-cvor-rn-newark-de?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE | $3,693/wk |  | 14 weeks, 40 hours a week, days | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Emergency Room ER - Dover, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-emergency-room-er-dover-de?utm_source=github&utm_medium=travel-jobs-list) | Dover, DE | $2,216-$2,437/wk |  |  | Dec 29 |
-| OneStaff Medical | [Travel Registered Nurse RN Telemetry - Milford, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-milford-de?utm_source=github&utm_medium=travel-jobs-list) | Milford, DE | $2,326/wk |  |  | Dec 29 |
 | Trustaff | [Travel ICU RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-icu-rn-newark-de?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE | $2,691/wk |  | 9 weeks, 36 hours a week, days | Dec 29 |
 | Trinity Health | [Travel Registered Nurse, RN, ED](https://nursingjobs.now/jobs/trinity-health/travel-registered-nurse-rn-ed?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE and 7 more |  |  |  | Dec 29 |
 | Trustaff | [Travel Labor & Delivery RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-labor-delivery-rn-newark-de?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE | $2,897/wk |  | 14 weeks, 36 hours a week, nights | Dec 28 |
@@ -66,7 +68,6 @@ By city: [Wilmington](../cities/wilmington-de.md) (22), [Newark](../cities/newar
 | Trustaff | [Travel Stepdown - General RN - Wilmington, DE](https://nursingjobs.now/jobs/trustaff/travel-stepdown-general-rn-wilmington-de?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE | $1,949/wk |  | 13 weeks, 36 hours a week, nights | Dec 8 |
 | Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - Lewes, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | Lewes, DE | $2,085/wk | Jan 25 | 13 weeks, 36 hours a week, rotating | Dec 6 |
 | Cross Country Healthcare | [Travel Registered Nurse - Pediatric Floor - Wilmington, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-floor-wilmington-de?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE | $2,784/wk |  |  | Dec 5 |
-| Trustaff | [Travel Emergency Room RN - Newark, DE](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-newark-de?utm_source=github&utm_medium=travel-jobs-list) | Newark, DE | $2,718-$2,969/wk |  |  | Dec 3 |
 | Cross Country Healthcare | [Travel Registered Nurse - Intensive Care Unit - Lewes, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | Lewes, DE | $2,265/wk | Jan 25 | 13 weeks, 36 hours a week, nights | Nov 28 |
 | OneStaff Medical | [Travel Registered Nurse RN Pediatrics - Wilmington, DE](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatrics-wilmington-de?utm_source=github&utm_medium=travel-jobs-list) | Wilmington, DE | $2,548/wk |  |  | Nov 25 |
 | Nomad Health | [Travel Nurse - Emergency Room $3,269/wk - Dover, DE](https://nursingjobs.now/jobs/nomad-health/travel-nurse-emergency-room-3-269-wk-dover-de?utm_source=github&utm_medium=travel-jobs-list) | Dover, DE | $3,269/wk |  |  | Nov 24 |

@@ -5,9 +5,9 @@ description: "8 open travel nurse jobs in Gillette, Wyoming, with the pay each p
 
 # Travel Nurse Jobs in Gillette, WY (2027)
 
-**8 open travel nurse jobs in Gillette, WY, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
+**8 open travel nurse jobs in Gillette, WY, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Wyoming, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Wyoming](../states/wyoming.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 

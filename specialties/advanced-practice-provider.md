@@ -5,9 +5,9 @@ description: "21 open travel contracts whose title says advanced practice provid
 
 # Travel Advanced Practice Provider (APP) Jobs (2027)
 
-**21 open jobs whose title names this work, in 16 states. Updated Dec 31, 2026.**
+**21 open jobs whose title names this work, in 16 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Advanced practice provider (APP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 

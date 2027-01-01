@@ -1,20 +1,19 @@
 ---
 title: "Travel Nurse Practitioner (NP) Jobs (2027)"
-description: "51 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
+description: "49 open travel contracts whose title says nurse practitioner (NP), with the place and the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Practitioner (NP) Jobs (2027)
 
-**51 open jobs whose title names this work, in 29 states. Updated Dec 31, 2026.**
+**49 open jobs whose title names this work, in 28 states. Updated Jan 1, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [Nurse practitioner (NP) pay, state by state](https://nursingjobs.now/travel-nurse-pay?utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
 | Astrya Global | [Travel Advanced Practice - Rheumatology Nurse Practitioner](https://nursingjobs.now/jobs/astrya-global/travel-advanced-practice-rheumatology-nurse-practitioner?utm_source=github&utm_medium=travel-jobs-list) | Fontana, CA | $172-$177/hr | Feb 1 | 52 weeks | Dec 30 |
-| Astrya Global | [Travel Advanced Practice - Surgical Nurse Practitioner (SNP)](https://nursingjobs.now/jobs/astrya-global/travel-advanced-practice-surgical-nurse-practitioner-snp?utm_source=github&utm_medium=travel-jobs-list) | San Diego, CA | $172-$177/hr | Jan 4 | 26 weeks | Dec 30 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Orient, OH](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-orient-oh?utm_source=github&utm_medium=travel-jobs-list) | Orient, OH | $2,252-$2,464/wk |  |  | Dec 30 |
 | Talent4Health | [Travel Nurse Practitioner - General Surgery Nurse Practitioner](https://nursingjobs.now/jobs/talent4health/travel-nurse-practitioner-general-surgery-nurse-practitioner?utm_source=github&utm_medium=travel-jobs-list) | Brooklyn, NY | $665-$700/wk | Jan 18 | 13 weeks | Dec 30 |
 | UnitedHealth Group | [Nurse Practitioner - Dual Statewide Traveler MD & PA - HouseCalls](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-dual-statewide-traveler-md-pa-housecalls?utm_source=github&utm_medium=travel-jobs-list) | Philadelphia, PA |  |  |  | Dec 30 |
@@ -51,7 +50,6 @@ description: "51 open travel contracts whose title says nurse practitioner (NP),
 | GHR Healthcare | [Travel NP Primary Care- Tacoma, Washington - Tacoma, WA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-primary-care-tacoma-washington-tacoma-wa?utm_source=github&utm_medium=travel-jobs-list) | Tacoma, WA | $140,000-$160,000/yr |  |  | Dec 17 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Caldwell, OH](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-caldwell-oh?utm_source=github&utm_medium=travel-jobs-list) | Caldwell, OH | $2,252-$2,429/wk |  | 25 weeks | Dec 17 |
 | UnitedHealth Group | [Nurse Practitioner - House Calls - Statewide Traveler - GA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-house-calls-statewide-traveler-ga?utm_source=github&utm_medium=travel-jobs-list) | Atlanta, GA |  |  |  | Dec 17 |
-| Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Central City, KY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-central-city-ky?utm_source=github&utm_medium=travel-jobs-list) | Central City, KY | $3,444-$3,627/wk |  | 13 weeks | Dec 15 |
 | UnitedHealth Group | [Nurse Practitioner - Care at Home - South Carolina Statewide Traveler](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-care-at-home-south-carolina-statewide-traveler?utm_source=github&utm_medium=travel-jobs-list) | Columbia, SC |  |  |  | Dec 15 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Buena Vista, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-buena-vista-co?utm_source=github&utm_medium=travel-jobs-list) | Buena Vista, CO | $3,108-$3,279/wk |  | 13 weeks | Dec 14 |
 | Mosaic Health | [Nurse Practitioner Traveler, Primary Care – IMA / Millennium Physician Group in Kissimmee, FL](https://nursingjobs.now/jobs/mosaic-health/nurse-practitioner-traveler-primary-care-ima-millennium-physician-group-in-kissimmee-fl?utm_source=github&utm_medium=travel-jobs-list) | FL | $97,619-$146,428/yr |  |  | Dec 11 |

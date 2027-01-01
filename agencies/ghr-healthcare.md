@@ -5,15 +5,15 @@ description: "Open travel nurse jobs at GHR Healthcare, with the pay each postin
 
 # GHR Healthcare: travel nurse jobs (2027)
 
-**89 open travel nurse jobs at GHR Healthcare, from its own job site. Updated Dec 31, 2026.** [GHR Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/ghr-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**89 open travel nurse jobs at GHR Healthcare, from its own job site. Updated Jan 1, 2027.** [GHR Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/ghr-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All travel nurse jobs](../README.md)
 
 | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| [Travel RN Med/Surg- Lewiston, Idaho - Lewiston, ID](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-lewiston-idaho-lewiston-id?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ID | $1,800-$1,890/wk | Jan 4 | 13 weeks | Dec 30 |
+| [Travel RN Med/Surg- Foley, Alabama - Foley, AL](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-med-surg-foley-alabama-foley-al?utm_source=github&utm_medium=travel-jobs-list) | Foley, AL | $1,570-$1,650/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 31 |
 | [Travel CRNA General- Cumberland, Maryland - Cumberland, MD](https://nursingjobs.now/jobs/ghr-healthcare/travel-crna-general-cumberland-maryland-cumberland-md?utm_source=github&utm_medium=travel-jobs-list) | Cumberland, MD | $6,190-$6,520/wk |  | 36 hours a week | Dec 29 |
 | [Travel CRNA General- Flagstaff, Arizona - Flagstaff, AZ](https://nursingjobs.now/jobs/ghr-healthcare/travel-crna-general-flagstaff-arizona-flagstaff-az?utm_source=github&utm_medium=travel-jobs-list) | Flagstaff, AZ | $6,770-$7,140/wk |  |  | Dec 29 |
 | [Travel CRNA General- Huntington, Indiana - Huntington, IN](https://nursingjobs.now/jobs/ghr-healthcare/travel-crna-general-huntington-indiana-huntington-in?utm_source=github&utm_medium=travel-jobs-list) | Huntington, IN |  |  |  | Dec 29 |

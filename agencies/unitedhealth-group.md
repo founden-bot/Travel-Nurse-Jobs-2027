@@ -5,9 +5,9 @@ description: "Open travel nurse jobs at UnitedHealth Group, with the pay each po
 
 # UnitedHealth Group: travel nurse jobs (2027)
 
-**31 open travel nurse jobs at UnitedHealth Group, from its own job site. Updated Dec 31, 2026.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**31 open travel nurse jobs at UnitedHealth Group, from its own job site. Updated Jan 1, 2027.** [UnitedHealth Group on NursingJobs.Now](https://nursingjobs.now/employers/unitedhealth-group?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [All travel nurse jobs](../README.md)
 

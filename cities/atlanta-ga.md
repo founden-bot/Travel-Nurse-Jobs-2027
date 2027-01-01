@@ -1,50 +1,45 @@
 ---
 title: "Travel Nurse Jobs in Atlanta, GA (2027)"
-description: "35 open travel nurse jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
+description: "30 open travel nurse jobs in Atlanta, Georgia, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Atlanta, GA (2027)
 
-**35 open travel nurse jobs in Atlanta, GA, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/travel-healthcare-jobs/georgia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Atlanta](https://nursingjobs.now/travel-nurse-pay/georgia/atlanta?utm_source=github&utm_medium=travel-jobs-list): $1,991 a week in the middle of 357 open postings, by specialty and by agency.
+**30 open travel nurse jobs in Atlanta, GA, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Georgia, with filters](https://nursingjobs.now/travel-healthcare-jobs/georgia?utm_source=github&utm_medium=travel-jobs-list). [What travel nurses are paid in Atlanta](https://nursingjobs.now/travel-nurse-pay/georgia/atlanta?utm_source=github&utm_medium=travel-jobs-list): $1,991 a week in the middle of 377 open postings, by specialty and by agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Georgia](../states/georgia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=GA&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| ARMStaffing | [Travel LPN LTC - Atlanta, GA - $1197 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-lpn-ltc-atlanta-ga-1197-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,198/wk |  | 13 weeks, days | Dec 31 |
-| ARMStaffing | [Travel RN MedSurg - Atlanta, GA - $1708 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-atlanta-ga-1708-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,708/wk |  |  | Dec 31 |
-| ARMStaffing | [Travel RN MedSurg - Atlanta, GA - $1955 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-medsurg-atlanta-ga-1955-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,955/wk |  |  | Dec 31 |
-| ARMStaffing | [Travel RN NICU - Atlanta, GA - $1723 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-nicu-atlanta-ga-1723-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,724/wk |  | 13 weeks | Dec 31 |
-| ARMStaffing | [Travel RN OR - Atlanta, GA - $2473 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-atlanta-ga-2473-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,474/wk |  | 13 weeks, rotating | Dec 31 |
-| ARMStaffing | [Travel RN OR - Atlanta, GA - $2479 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-or-atlanta-ga-2479-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,480/wk |  | 13 weeks, days | Dec 31 |
-| ARMStaffing | [Travel RN Oncology - Atlanta, GA - $2097 Est. Wkly - Atlanta, GA](https://nursingjobs.now/jobs/armstaffing/travel-rn-oncology-atlanta-ga-2097-est-wkly-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,097/wk |  | 13 weeks, days | Dec 31 |
-| Advantis Medical | [NICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/nicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,210-$3,227/wk |  |  | Dec 31 |
-| Advantis Medical | [Operating Room Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/operating-room-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,319-$3,294/wk |  |  | Dec 31 |
-| Advantis Medical | [PCU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/pcu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | $1,641-$3,447/wk |  |  | Dec 31 |
-| OneStaff Medical | [Travel Registered Nurse RN Pediatric Intensive Care Unit PICU - Atlanta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-pediatric-intensive-care-unit-picu-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,656/wk |  |  | Dec 31 |
-| OneStaff Medical | [Travel Registered Nurse RN Progressive Care Unit PCU - Atlanta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-progressive-care-unit-pcu-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,469-$2,002/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN Hem/Onc/BMT - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hem-onc-bmt-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,458-$2,319/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN ICU - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,866-$2,245/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN Interventional Radiology - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-interventional-radiology-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,549-$2,495/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN Med Surg - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,709-$2,317/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN Step Down/PCU/IMC - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-step-down-pcu-imc-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,010-$2,317/wk |  |  | Dec 31 |
-| Prime Time Healthcare | [Travel RN Telemetry - Atlanta, GA](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-telemetry-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,073-$2,317/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Pediatric ICU (PICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatric-icu-picu?utm_source=github&utm_medium=travel-jobs-list) | $2,409-$4,406/wk |  |  | Dec 31 |
-| American Traveler | [Travel RN - Med/Surg - Atlanta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,549-$2,154/wk |  |  | Dec 30 |
-| American Traveler | [Travel RN - Med/Surg Tele - Atlanta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-med-surg-tele-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,000-$2,356/wk |  |  | Dec 30 |
-| American Traveler | [Travel RN - Telemetry - Atlanta, GA](https://nursingjobs.now/jobs/american-traveler/travel-rn-telemetry-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,354-$2,403/wk |  |  | Dec 30 |
-| Cross Country Healthcare | [Travel Registered Nurse - Operating Room - Atlanta, GA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-operating-room-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $2,053-$2,758/wk |  |  | Dec 30 |
-| OneStaff Medical | [Travel Licensed Practical Nurse LPN Skilled Nursing - Atlanta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-licensed-practical-nurse-lpn-skilled-nursing-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,061/wk |  |  | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Mother Baby - Atlanta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-mother-baby-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,332-$1,516/wk |  |  | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Oncology - Atlanta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-oncology-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,466-$2,018/wk |  |  | Dec 30 |
-| OneStaff Medical | [Travel Registered Nurse RN Telemetry - Atlanta, GA](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-telemetry-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,496-$2,002/wk |  |  | Dec 30 |
-| Soliant Health | [Travel Registered Nurse - Operating Room / Atlanta, Georgia - Atlanta, GA](https://nursingjobs.now/jobs/soliant-health/travel-registered-nurse-operating-room-atlanta-georgia-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 30 |
-| Supplemental Health Care | [Travel NICU RN - Registered Nurse - Atlanta, GA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-nicu-rn-registered-nurse-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,478-$2,092/wk |  |  | Dec 30 |
-| Supplemental Health Care | [Travel Operating Room Registered Nurse - Atlanta, GA](https://nursingjobs.now/jobs/supplemental-healthcare/travel-operating-room-registered-nurse-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,717-$2,480/wk |  |  | Dec 30 |
-| TRS Healthcare | [Travel Registered Nurse - Progressive Care Unit - Atlanta, GA](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-progressive-care-unit-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,865-$2,288/wk |  |  | Dec 30 |
-| Trustaff | [Travel Med Surgical RN - Atlanta, GA](https://nursingjobs.now/jobs/trustaff/travel-med-surgical-rn-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,741-$2,076/wk |  |  | Dec 30 |
-| Trustaff | [Travel Med Surgical Tele RN - Atlanta, GA](https://nursingjobs.now/jobs/trustaff/travel-med-surgical-tele-rn-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,741-$2,269/wk |  |  | Dec 30 |
-| Trustaff | [Travel NICU RN - Atlanta, GA](https://nursingjobs.now/jobs/trustaff/travel-nicu-rn-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) | $1,767-$1,981/wk |  |  | Dec 30 |
+| Converdia Health Staffing | [Travel LPN - LTC](https://nursingjobs.now/jobs/converdia-health-staffing/travel-lpn-ltc?utm_source=github&utm_medium=travel-jobs-list) | $1,030-$2,229/wk |  |  | Jan 1 |
+| Converdia Health Staffing | [Travel RN - Case Manager](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-case-manager?utm_source=github&utm_medium=travel-jobs-list) | $1,747-$3,290/wk |  |  | Jan 1 |
+| Converdia Health Staffing | [Travel RN - NICU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $1,529-$3,243/wk |  |  | Jan 1 |
+| Converdia Health Staffing | [Travel RN - Oncology](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-oncology?utm_source=github&utm_medium=travel-jobs-list) | $1,694-$3,127/wk |  |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - Med Surg](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | $1,807-$2,485/wk |  |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - Med Surg/Telemetry](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-med-surg-telemetry?utm_source=github&utm_medium=travel-jobs-list) | $1,585-$3,130/wk |  |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - NICU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $1,711-$4,005/wk |  |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - PACU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-pacu?utm_source=github&utm_medium=travel-jobs-list) | $1,587-$2,687/wk |  |  | Jan 1 |
+| Convergence Medical Staffing | [Travel RN - PICU](https://nursingjobs.now/jobs/convergence-medical-staffing/travel-rn-picu?utm_source=github&utm_medium=travel-jobs-list) | $1,718-$2,993/wk |  |  | Jan 1 |
+| Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Atlanta, GA - Atlanta, GA](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-atlanta-ga-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Jan 1 |
+| Gifted Healthcare | [Travel Local NICU Registered Nurse (RN) job in Atlanta, GA - Atlanta, GA](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-nicu-registered-nurse-rn-job-in-atlanta-ga-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Jan 1 |
+| Gifted Healthcare | [Travel NICU Registered Nurse (RN) job in Atlanta, GA - Atlanta, GA](https://nursingjobs.now/jobs/gifted-healthcare/travel-nicu-registered-nurse-rn-job-in-atlanta-ga-atlanta-ga?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - Case Management](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-case-management?utm_source=github&utm_medium=travel-jobs-list) | $1,811-$3,380/wk |  |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - LTACH](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-ltach?utm_source=github&utm_medium=travel-jobs-list) | $1,866-$2,905/wk |  |  | Jan 1 |
+| TGL MedStaff | [Travel LVN/LPN - LVN/LPN-LPN - Clinic](https://nursingjobs.now/jobs/tgl-medstaff/travel-lvn-lpn-lvn-lpn-lpn-clinic?utm_source=github&utm_medium=travel-jobs-list) | $677-$1,906/wk |  |  | Jan 1 |
+| TGL MedStaff | [Travel RN - Case Manager](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-case-manager?utm_source=github&utm_medium=travel-jobs-list) | $1,495-$3,428/wk |  |  | Jan 1 |
+| TGL MedStaff | [Travel RN - Clinic](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-clinic?utm_source=github&utm_medium=travel-jobs-list) | $1,151-$3,176/wk |  |  | Jan 1 |
+| TGL MedStaff | [Travel RN - ICU](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | $1,049-$3,083/wk |  |  | Jan 1 |
+| THP Healthcare Staffing | [Travel RN - Case Manager](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-case-manager?utm_source=github&utm_medium=travel-jobs-list) | $1,892-$3,174/wk |  |  | Jan 1 |
+| THP Healthcare Staffing | [Travel RN - NICU](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $1,698-$2,847/wk |  |  | Jan 1 |
+| Talent4Health | [Travel RN - Emergency Department](https://nursingjobs.now/jobs/talent4health/travel-rn-emergency-department?utm_source=github&utm_medium=travel-jobs-list) | $1,882-$3,815/wk |  |  | Jan 1 |
+| Talent4Health | [Travel RN - ICU - Intensive Care Unit](https://nursingjobs.now/jobs/talent4health/travel-rn-icu-intensive-care-unit?utm_source=github&utm_medium=travel-jobs-list) | $1,797-$3,272/wk |  |  | Jan 1 |
+| Talent4Health | [Travel RN - MICU](https://nursingjobs.now/jobs/talent4health/travel-rn-micu?utm_source=github&utm_medium=travel-jobs-list) | $1,900-$2,608/wk |  |  | Jan 1 |
+| Talent4Health | [Travel RN - Med Surg RN](https://nursingjobs.now/jobs/talent4health/travel-rn-med-surg-rn?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Jan 1 |
+| Talent4Health | [Travel RN - NICU](https://nursingjobs.now/jobs/talent4health/travel-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $1,708-$2,926/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - CathLab](https://nursingjobs.now/jobs/totalmed/travel-rn-cathlab?utm_source=github&utm_medium=travel-jobs-list) | $2,418-$3,788/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Electrophysiology Lab](https://nursingjobs.now/jobs/totalmed/travel-rn-electrophysiology-lab?utm_source=github&utm_medium=travel-jobs-list) | $2,470-$3,456/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Pediatric ICU (PICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatric-icu-picu?utm_source=github&utm_medium=travel-jobs-list) | $2,409-$4,406/wk |  |  | Jan 1 |
+| Voca Healthcare | [Travel RN - NICU](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-nicu?utm_source=github&utm_medium=travel-jobs-list) | $50.64-$82.08/hr |  |  | Jan 1 |
 | UnitedHealth Group | [Nurse Practitioner - House Calls - Statewide Traveler - GA](https://nursingjobs.now/jobs/unitedhealth-group/nurse-practitioner-house-calls-statewide-traveler-ga?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 17 |

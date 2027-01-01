@@ -1,21 +1,20 @@
 ---
 title: "Travel Nurse Jobs in Wilmington, DE (2027)"
-description: "22 open travel nurse jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
+description: "21 open travel nurse jobs in Wilmington, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wilmington, DE (2027)
 
-**22 open travel nurse jobs in Wilmington, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
+**21 open travel nurse jobs in Wilmington, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
-| TotalMed | [Travel RN - Neonatal ICU (NICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-neonatal-icu-nicu?utm_source=github&utm_medium=travel-jobs-list) | $2,407-$4,002/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | $2,449-$3,763/wk |  |  | Dec 31 |
-| Prime Healthcare Staffing | [Travel RN - LTACH](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-ltach?utm_source=github&utm_medium=travel-jobs-list) | $1,866-$2,905/wk |  |  | Dec 30 |
+| TotalMed | [Travel RN - Neonatal ICU (NICU)](https://nursingjobs.now/jobs/totalmed/travel-rn-neonatal-icu-nicu?utm_source=github&utm_medium=travel-jobs-list) | $2,410-$4,002/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Pediatrics](https://nursingjobs.now/jobs/totalmed/travel-rn-pediatrics?utm_source=github&utm_medium=travel-jobs-list) | $2,449-$3,763/wk |  |  | Jan 1 |
 | Trinity Health | [Travel Registered Nurse, RN, ED](https://nursingjobs.now/jobs/trinity-health/travel-registered-nurse-rn-ed?utm_source=github&utm_medium=travel-jobs-list) |  |  |  | Dec 29 |
 | Cross Country Healthcare | [Travel Registered Nurse - Pediatric Intensive Care Unit - Wilmington, DE](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-pediatric-intensive-care-unit-wilmington-de?utm_source=github&utm_medium=travel-jobs-list) | $3,287/wk |  |  | Dec 28 |
 | Triage Staffing | [Travel Registered Nurse NICU RN - Wilmington, DE](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-nicu-rn-wilmington-de?utm_source=github&utm_medium=travel-jobs-list) | $2,900/wk |  | 13 weeks | Dec 24 |

@@ -1,13 +1,13 @@
 ---
 title: "Travel Nurse Jobs in Wyoming (2027)"
-description: "127 open travel nurse jobs in Wyoming, at Prime Time Healthcare, Triage Staffing, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
+description: "129 open travel nurse jobs in Wyoming, at Prime Time Healthcare, Triage Staffing, Gifted Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Wyoming (2027)
 
 Contracts that have already started are left out. The newest come first, with a few from each agency.
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [New travel nurse jobs in Wyoming by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=WY&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -16,43 +16,43 @@ Contracts that have already started are left out. The newest come first, with a 
 - [9 RN contracts starting Jan 4, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-04&hours=36&state=WY&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,089/week across 9 distinct rates
 - [1 LPN contract starting Jan 11, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=lpn&from=2027-01-11&hours=36&state=WY&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results)
 
-By city: [Lander](../cities/lander-wy.md) (23), [Cody](../cities/cody-wy.md) (15), [Cheyenne](../cities/cheyenne-wy.md) (10), [Casper](../cities/casper-wy.md) (9), [Gillette](../cities/gillette-wy.md) (8), [Rock Springs](../cities/rock-springs-wy.md) (5)
+By city: [Lander](../cities/lander-wy.md) (26), [Cody](../cities/cody-wy.md) (16), [Casper](../cities/casper-wy.md) (10), [Gillette](../cities/gillette-wy.md) (8), [Cheyenne](../cities/cheyenne-wy.md) (7), [Worland](../cities/worland-wy.md) (5)
 
 ## RNs and LPNs
 
 What travel nurses are paid by city, the middle of the open postings: [Lander, WY](https://nursingjobs.now/travel-nurse-pay/wyoming/lander?utm_source=github&utm_medium=travel-jobs-list) ($2,045 a week).
 
-**126 open in Wyoming. Updated Dec 31, 2026.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
+**128 open in Wyoming. Updated Jan 1, 2027.** The 80 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
+| Talent4Health | [Travel RN - Infusion](https://nursingjobs.now/jobs/talent4health/travel-rn-infusion?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY and 9 more | $1,930-$3,560/wk |  |  | Jan 1 |
+| TGL MedStaff | [Travel RN - CCU](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-ccu?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 3 more | $1,277-$2,624/wk |  |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - ER](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-er?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 161 more | $1,572-$2,983/wk |  |  | Jan 1 |
+| Prime Healthcare Staffing | [Travel RN - Med Surg](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-med-surg?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 99 more | $1,373-$3,050/wk |  |  | Jan 1 |
+| Clear Choice Resources | [Travel RN - ICU](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 28 more | $1,515-$3,151/wk |  |  | Jan 1 |
+| Openwork Health | [Travel RN - Long Term Care](https://nursingjobs.now/jobs/openwork-health/travel-rn-long-term-care?utm_source=github&utm_medium=travel-jobs-list) | Pinedale, WY and 14 more | $1,048-$2,610/wk |  |  | Jan 1 |
+| Advantis Medical | [Admin/Mgmt Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/admin-mgmt-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 20 more | $1,005-$3,224/wk |  |  | Jan 1 |
+| Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 59 more | $1,009-$3,158/wk |  |  | Dec 31 |
+| Anders Group | [Travel CCU Nurse](https://nursingjobs.now/jobs/anders-group/travel-ccu-nurse?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 8 more |  |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN ICU - Cheyenne, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,278-$2,546/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Med Surg - Casper, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY | $1,936-$2,164/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN NICU - Gillette, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-nicu-gillette-wy?utm_source=github&utm_medium=travel-jobs-list) | Gillette, WY | $2,262-$2,528/wk |  |  | Dec 31 |
-| Advantis Medical | [CVICU Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/cvicu-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 56 more | $1,009-$3,158/wk |  |  | Dec 30 |
 | Converdia Health Staffing | [Travel RN - CCU](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-ccu?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 2 more | $1,599-$2,423/wk |  |  | Dec 30 |
-| Talent4Health | [Travel RN - Infusion](https://nursingjobs.now/jobs/talent4health/travel-rn-infusion?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY and 6 more | $1,930-$3,560/wk |  |  | Dec 30 |
 | Converdia Health Staffing | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/converdia-health-staffing/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 2 more | $1,977-$2,642/wk |  |  | Dec 30 |
 | Modern Healthcare Solutions | [Travel RN - CCU](https://nursingjobs.now/jobs/modern-healthcare-solutions/travel-rn-ccu?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY | $2,422/wk | Jan 11 | 13 weeks, 36 hours a week | Dec 30 |
-| TGL MedStaff | [Travel RN - CCU](https://nursingjobs.now/jobs/tgl-medstaff/travel-rn-ccu?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 3 more | $1,277-$2,624/wk |  |  | Dec 30 |
 | Prime Healthcare Staffing | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/prime-healthcare-staffing/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,095/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |
 | Skyline Med Staff | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/skyline-med-staff/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 2 more | $2,041-$2,670/wk |  |  | Dec 30 |
 | THP Healthcare Staffing | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,149/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 30 |
-| Clear Choice Resources | [Travel RN - ICU](https://nursingjobs.now/jobs/clear-choice-resources/travel-rn-icu?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 28 more | $1,515-$3,151/wk |  |  | Dec 30 |
 | Openwork Health | [Travel RN - House Supervisor](https://nursingjobs.now/jobs/openwork-health/travel-rn-house-supervisor?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 5 more | $2,113-$2,886/wk |  |  | Dec 30 |
-| Anders Group | [Travel CCU Nurse](https://nursingjobs.now/jobs/anders-group/travel-ccu-nurse?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY and 6 more |  |  |  | Dec 30 |
 | Ventura MedStaff | [Travel LPN - Worland, WY](https://nursingjobs.now/jobs/ventura-medstaff/travel-lpn-worland-wy?utm_source=github&utm_medium=travel-jobs-list) | Worland, WY | $1,401/wk |  |  | Dec 30 |
-| Advantis Medical | [Admin/Mgmt Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/admin-mgmt-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY and 19 more | $1,005-$3,224/wk |  |  | Dec 29 |
-| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Worland, WY and 56 more | $1,051-$1,977/wk |  |  | Dec 29 |
+| Advantis Medical | [LPN LPN Travel](https://nursingjobs.now/jobs/advantis-medical/lpn-lpn-travel?utm_source=github&utm_medium=travel-jobs-list) | Worland, WY and 54 more | $1,051-$1,977/wk |  |  | Dec 29 |
 | Nomad Health | [Travel Nurse - Medical ICU (MICU) $2,005/wk - Casper, WY](https://nursingjobs.now/jobs/nomad-health/travel-nurse-medical-icu-micu-2-005-wk-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY | $2,005/wk |  |  | Dec 29 |
 | Health Carousel Travel Nursing | [Travel Registered Nurse - Infusion](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-infusion?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY and 10 more | $2,335-$2,766/wk |  |  | Dec 28 |
-| OneStaff Medical | [Travel Registered Nurse RN Infusion - Cheyenne, WY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-infusion-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,333/wk |  |  | Dec 28 |
 | Cross Country Healthcare | [Travel Registered Nurse - Infusion - Cheyenne, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-infusion-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,529/wk | Jan 25 | 13 weeks, 36 hours a week, days | Dec 28 |
 | Prime Time Healthcare | [Travel RN ICU - Casper, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY | $2,050-$2,291/wk |  |  | Dec 27 |
-| TRS Healthcare | [Travel Registered Nurse - Infusion Therapy - Cheyenne, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-infusion-therapy-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,494/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 26 |
 | Prime Time Healthcare | [Travel RN L&D - Lander, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-l-d-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,392-$2,673/wk |  |  | Dec 25 |
 | Prime Time Healthcare | [Travel RN Med Surg - Lander, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-surg-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $1,936-$2,164/wk |  |  | Dec 25 |
-| Triage Staffing | [Travel Registered Nurse Oncology RN - Cheyenne, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-oncology-rn-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $2,409/wk |  | 13 weeks | Dec 25 |
 | Gifted Healthcare | [Travel CCU Registered Nurse (RN) job in Cody, WY - Cody, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-ccu-registered-nurse-rn-job-in-cody-wy-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY |  |  |  | Dec 24 |
 | Triage Staffing | [Travel Licensed Practical/Vocational Nurse LPN/LVN - Gillette, WY](https://nursingjobs.now/jobs/triage-staffing/travel-licensed-practical-vocational-nurse-lpn-lvn-gillette-wy?utm_source=github&utm_medium=travel-jobs-list) | Gillette, WY | $1,439/wk |  | 13 weeks | Dec 24 |
 | Supplemental Health Care | [Travel ICU Registered Nurse - Cody, WY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-icu-registered-nurse-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY | $1,989-$2,190/wk |  |  | Dec 23 |
@@ -62,6 +62,7 @@ What travel nurses are paid by city, the middle of the open postings: [Lander, W
 | Trustaff | [Travel ICU RN - Cody, WY](https://nursingjobs.now/jobs/trustaff/travel-icu-rn-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY | $2,331/wk |  | 13 weeks, 36 hours a week, nights | Dec 23 |
 | TRS Healthcare | [Travel Registered Nurse - Intensive Care Unit - Cody, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-intensive-care-unit-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY | $2,340/wk | Jan 11 | 13 weeks, 36 hours a week | Dec 23 |
 | Prime Time Healthcare | [Travel RN ICU - Lander, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,050-$2,291/wk |  |  | Dec 23 |
+| ProCare USA | [Travel ICU RN - Cody, WY](https://nursingjobs.now/jobs/procare-usa/travel-icu-rn-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY | $2,196/wk |  | 13 weeks | Dec 23 |
 | Tact Medical Staffing | [Travel Registered Nurse – ICU - Cody, WY](https://nursingjobs.now/jobs/tact-medical-staffing/travel-registered-nurse-icu-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY | $2,326/wk |  |  | Dec 23 |
 | Triage Staffing | [Travel Registered Nurse ICU RN - Cody, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-icu-rn-cody-wy?utm_source=github&utm_medium=travel-jobs-list) | Cody, WY |  |  | 13 weeks | Dec 23 |
 | Ventura MedStaff | [Travel Registered Nurse - SNF - Pinedale, WY](https://nursingjobs.now/jobs/ventura-medstaff/travel-registered-nurse-snf-pinedale-wy?utm_source=github&utm_medium=travel-jobs-list) | Pinedale, WY | $2,069/wk |  |  | Dec 22 |
@@ -72,10 +73,14 @@ What travel nurses are paid by city, the middle of the open postings: [Lander, W
 | Cross Country Healthcare | [Travel Registered Nurse - Medical Surgical Floor - Lander, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-floor-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,045/wk |  |  | Dec 21 |
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Lander, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,010/wk |  |  | Dec 21 |
 | TRS Healthcare | [Travel Licensed Practical/Vocational Nurse - LTC/SNF/Rehab - Gillette, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-licensed-practical-vocational-nurse-ltc-snf-rehab-gillette-wy?utm_source=github&utm_medium=travel-jobs-list) | Gillette, WY | $1,509/wk | Jan 11 | 13 weeks, 36 hours a week | Dec 21 |
+| Gifted Healthcare | [Travel ICU Registered Nurse (RN) job in Casper, WY - Casper, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-icu-registered-nurse-rn-job-in-casper-wy-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY |  |  |  | Dec 21 |
 | Gifted Healthcare | [Travel Local MedSurg Registered Nurse (RN) job in Casper, WY - Casper, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-medsurg-registered-nurse-rn-job-in-casper-wy-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY |  |  |  | Dec 21 |
+| Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Worland, WY - Worland, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-worland-wy-worland-wy?utm_source=github&utm_medium=travel-jobs-list) | Worland, WY |  |  |  | Dec 21 |
+| Gifted Healthcare | [Travel Local ICU Registered Nurse (RN) job in Casper, WY - Casper, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-icu-registered-nurse-rn-job-in-casper-wy-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY |  |  |  | Dec 21 |
 | Gifted Healthcare | [Travel Telemetry Registered Nurse (RN) job in Casper, WY - Casper, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-telemetry-registered-nurse-rn-job-in-casper-wy-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY |  |  |  | Dec 21 |
 | Gifted Healthcare | [Travel Local Telemetry Registered Nurse (RN) job in Casper, WY - Casper, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-local-telemetry-registered-nurse-rn-job-in-casper-wy-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY |  |  |  | Dec 21 |
 | Gifted Healthcare | [Travel MedSurg Registered Nurse (RN) job in Casper, WY - Casper, WY](https://nursingjobs.now/jobs/gifted-healthcare/travel-medsurg-registered-nurse-rn-job-in-casper-wy-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY |  |  |  | Dec 21 |
+| ProCare USA | [Travel Med Surg RN - Lander, WY](https://nursingjobs.now/jobs/procare-usa/travel-med-surg-rn-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,017/wk |  |  | Dec 21 |
 | Triage Staffing | [Travel Registered Nurse ER RN - Powell, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-er-rn-powell-wy?utm_source=github&utm_medium=travel-jobs-list) | Powell, WY | $2,281/wk |  | 13 weeks | Dec 21 |
 | Triage Staffing | [Travel Registered Nurse Med Surg RN - Lander, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY |  |  |  | Dec 21 |
 | Prime Time Healthcare | [Travel LPN LTC - Gillette, WY](https://nursingjobs.now/jobs/prime-time-healthcare/travel-lpn-ltc-gillette-wy?utm_source=github&utm_medium=travel-jobs-list) | Gillette, WY | $1,481-$1,655/wk |  |  | Dec 20 |
@@ -86,6 +91,7 @@ What travel nurses are paid by city, the middle of the open postings: [Lander, W
 | Triage Staffing | [Travel Registered Nurse L&D RN - Rock Springs, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-l-d-rn-rock-springs-wy?utm_source=github&utm_medium=travel-jobs-list) | Rock Springs, WY | $2,894/wk |  | 13 weeks | Dec 20 |
 | Triage Staffing | [Travel Registered Nurse Med Surg RN - Casper, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY | $2,139/wk |  | 13 weeks | Dec 20 |
 | Triage Staffing | [Travel Registered Nurse Med Surg RN - Torrington, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-torrington-wy?utm_source=github&utm_medium=travel-jobs-list) | Torrington, WY | $2,139/wk |  | 13 weeks | Dec 20 |
+| Triage Staffing | [Travel Registered Nurse Med Surg RN - Worland, WY](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-med-surg-rn-worland-wy?utm_source=github&utm_medium=travel-jobs-list) | Worland, WY | $2,019/wk |  | 13 weeks | Dec 20 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Manager (RN) - Cheyenne, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-manager-rn-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $3,547/wk | Jan 4 | 25 weeks, 40 hours a week, days | Dec 19 |
 | OneStaff Medical | [Travel Registered Nurse RN Skilled Nursing - Pinedale, WY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-skilled-nursing-pinedale-wy?utm_source=github&utm_medium=travel-jobs-list) | Pinedale, WY | $1,888/wk |  |  | Dec 19 |
 | Supplemental Health Care | [Travel Med Surg Registered Nurse - RN - Lander, WY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-med-surg-registered-nurse-rn-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $1,757-$1,924/wk |  |  | Dec 19 |
@@ -100,16 +106,10 @@ What travel nurses are paid by city, the middle of the open postings: [Lander, W
 | Trustaff | [Travel Emergency Room RN - Lander, WY](https://nursingjobs.now/jobs/trustaff/travel-emergency-room-rn-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,070-$2,188/wk |  |  | Dec 17 |
 | TRS Healthcare | [Travel Registered Nurse - Nurse Management - Lander, WY](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-nurse-management-lander-wy?utm_source=github&utm_medium=travel-jobs-list) | Lander, WY | $2,144/wk | Jan 18 | 13 weeks, 36 hours a week | Dec 17 |
 | GHR Healthcare | [Travel LPN-Homecare-Riverton, WY - Riverton, WY](https://nursingjobs.now/jobs/ghr-healthcare/travel-lpn-homecare-riverton-wy-riverton-wy?utm_source=github&utm_medium=travel-jobs-list) | Riverton, WY |  |  |  | Dec 16 |
-| OneStaff Medical | [Travel Registered Nurse RN OR Scrub & Circulate - Rock Springs, WY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-or-scrub-circulate-rock-springs-wy?utm_source=github&utm_medium=travel-jobs-list) | Rock Springs, WY | $2,221/wk |  |  | Dec 15 |
-| Cross Country Healthcare | [Travel Registered Nurse - Operating Room - Rock Springs, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-operating-room-rock-springs-wy?utm_source=github&utm_medium=travel-jobs-list) | Rock Springs, WY | $2,503/wk | Jan 11 | 13 weeks, 36 hours a week, days | Dec 15 |
-| Trustaff | [Travel Operating Room RN - Rock Springs, WY](https://nursingjobs.now/jobs/trustaff/travel-operating-room-rn-rock-springs-wy?utm_source=github&utm_medium=travel-jobs-list) | Rock Springs, WY | $2,749/wk |  | 13 weeks, 40 hours a week, days | Dec 15 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Med/Surg-Hosp](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-med-surg-hosp?utm_source=github&utm_medium=travel-jobs-list) | Torrington, WY and 2 more | $1,857-$2,111/wk |  |  | Dec 15 |
-| Supplemental Health Care | [Travel Registered Nurse – Intensive Care Unit And Cardiac/coronary Care Unit - Casper, WY](https://nursingjobs.now/jobs/supplemental-healthcare/travel-registered-nurse-intensive-care-unit-and-cardiac-coronary-care-unit-casper-wy?utm_source=github&utm_medium=travel-jobs-list) | Casper, WY | $1,973-$2,264/wk |  |  | Dec 14 |
-| OneStaff Medical | [Travel Registered Nurse RN Labor and Delivery L&D - Rock Springs, WY](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-labor-and-delivery-l-d-rock-springs-wy?utm_source=github&utm_medium=travel-jobs-list) | Rock Springs, WY | $2,621/wk |  |  | Dec 13 |
 
 ## Nurse practitioners
 
-**1 open in Wyoming. Updated Dec 31, 2026.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
+**1 open in Wyoming. Updated Jan 1, 2027.** The 1 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/wyoming?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|

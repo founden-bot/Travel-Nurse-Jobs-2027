@@ -1,18 +1,19 @@
 ---
 title: "Travel Nurse Jobs in Lewes, DE (2027)"
-description: "10 open travel nurse jobs in Lewes, Delaware, with the pay each posting states. Updated every day."
+description: "11 open travel nurse jobs in Lewes, Delaware, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Lewes, DE (2027)
 
-**10 open travel nurse jobs in Lewes, DE, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
+**11 open travel nurse jobs in Lewes, DE, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in Delaware, with filters](https://nursingjobs.now/travel-healthcare-jobs/delaware?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in Delaware](../states/delaware.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DE&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
+| THP Healthcare Staffing | [Travel RN - Operating Room](https://nursingjobs.now/jobs/thp-healthcare-staffing/travel-rn-operating-room?utm_source=github&utm_medium=travel-jobs-list) | $1,783-$3,341/wk |  |  | Jan 1 |
 | Prime Time Healthcare | [Travel RN ICU - Lewes, DE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-icu-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | $2,141-$2,393/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Sterile Processing - Lewes, DE](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-sterile-processing-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | $2,232-$2,495/wk |  |  | Dec 31 |
 | ARMStaffing | [Travel RN PCU - Lewes, DE - $2040 Est. Wkly - Lewes, DE](https://nursingjobs.now/jobs/armstaffing/travel-rn-pcu-lewes-de-2040-est-wkly-lewes-de?utm_source=github&utm_medium=travel-jobs-list) | $2,041/wk |  |  | Dec 27 |

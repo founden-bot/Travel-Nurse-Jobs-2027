@@ -5,14 +5,18 @@ description: "80 open travel nurse jobs in Washington, District of Columbia, wit
 
 # Travel Nurse Jobs in Washington, DC (2027)
 
-**80 open travel nurse jobs in Washington, DC, are on this list. Updated Dec 31, 2026.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/travel-healthcare-jobs/district-of-columbia?utm_source=github&utm_medium=travel-jobs-list).
+**80 open travel nurse jobs in Washington, DC, are on this list. Updated Jan 1, 2027.** It holds some of each state's jobs: [all of them in District of Columbia, with filters](https://nursingjobs.now/travel-healthcare-jobs/district-of-columbia?utm_source=github&utm_medium=travel-jobs-list).
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
 [This list in District of Columbia](../states/district-of-columbia.md) · [New ones by email, three times a week](https://nursingjobs.now/job-alerts?alert=travel&state=DC&utm_source=github&utm_medium=travel-jobs-list) · [All travel nurse jobs](../README.md)
 
 | Agency | Job | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|
+| Talent4Health | [Travel RN - Clinical RN](https://nursingjobs.now/jobs/talent4health/travel-rn-clinical-rn?utm_source=github&utm_medium=travel-jobs-list) | $1,945-$3,394/wk |  |  | Jan 1 |
+| Talent4Health | [Travel RN - PCU - Progressive Care Unit](https://nursingjobs.now/jobs/talent4health/travel-rn-pcu-progressive-care-unit?utm_source=github&utm_medium=travel-jobs-list) | $1,767-$3,249/wk |  |  | Jan 1 |
+| TotalMed | [Travel RN - Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | $2,408-$3,871/wk |  |  | Jan 1 |
+| Voca Healthcare | [Travel RN - Med Surg / Telemetry](https://nursingjobs.now/jobs/voca-healthcare/travel-rn-med-surg-telemetry?utm_source=github&utm_medium=travel-jobs-list) | $51.65-$74.93/hr |  |  | Jan 1 |
 | Prime Time Healthcare | [Travel RN Case Manager - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-case-manager-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,839-$2,056/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN ER - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-er-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,050-$2,419/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Hospital - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-hospital-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,822-$2,037/wk |  |  | Dec 31 |
@@ -21,11 +25,12 @@ description: "80 open travel nurse jobs in Washington, District of Columbia, wit
 | Prime Time Healthcare | [Travel RN Med Tele - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-med-tele-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,822-$2,153/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN PACU - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-pacu-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,818-$2,037/wk |  |  | Dec 31 |
 | Prime Time Healthcare | [Travel RN Step Down/PCU/IMC - Washington, DC](https://nursingjobs.now/jobs/prime-time-healthcare/travel-rn-step-down-pcu-imc-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,753-$2,291/wk |  |  | Dec 31 |
+| Supplemental Health Care | [Travel Operating Room Registered Nurse - Washington, DC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-operating-room-registered-nurse-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,044-$2,249/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Infusion / PICC](https://nursingjobs.now/jobs/totalmed/travel-rn-infusion-picc?utm_source=github&utm_medium=travel-jobs-list) | $2,423-$3,490/wk |  |  | Dec 31 |
-| TotalMed | [Travel RN - Progressive Care (PCU)](https://nursingjobs.now/jobs/totalmed/travel-rn-progressive-care-pcu?utm_source=github&utm_medium=travel-jobs-list) | $2,401-$5,017/wk |  |  | Dec 31 |
 | TotalMed | [Travel RN - Wound Care](https://nursingjobs.now/jobs/totalmed/travel-rn-wound-care?utm_source=github&utm_medium=travel-jobs-list) | $2,429-$3,121/wk |  |  | Dec 31 |
 | American Traveler | [Travel RN - Case Management/Utilization Review - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-case-management-utilization-review-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,367/wk |  | 13 weeks, 40 hours a week | Dec 30 |
 | American Traveler | [Travel RN - Cath Lab - Electrophysiology (EP) - Washington, DC](https://nursingjobs.now/jobs/american-traveler/travel-rn-cath-lab-electrophysiology-ep-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,528/wk |  | 13 weeks, 36 hours a week | Dec 30 |
+| Health Carousel Travel Nursing | [Travel Registered Nurse - EP Lab](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-ep-lab?utm_source=github&utm_medium=travel-jobs-list) | $2,318-$2,878/wk |  |  | Dec 30 |
 | Health Carousel Travel Nursing | [Travel Registered Nurse - PICU](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-picu?utm_source=github&utm_medium=travel-jobs-list) | $2,306-$3,918/wk |  |  | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Case Manager - Washington, DC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-case-manager-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,892/wk |  |  | Dec 30 |
 | OneStaff Medical | [Travel Registered Nurse RN Cath Lab - Washington, DC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-cath-lab-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,080/wk |  |  | Dec 30 |
@@ -33,9 +38,6 @@ description: "80 open travel nurse jobs in Washington, District of Columbia, wit
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - MS/Tele](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-ms-tele?utm_source=github&utm_medium=travel-jobs-list) | $1,465-$2,849/wk |  |  | Dec 30 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Oncology](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-oncology?utm_source=github&utm_medium=travel-jobs-list) | $1,143-$3,454/wk |  |  | Dec 30 |
 | Stone Harbor Staffing Group (Tidepoint) | [Travel RN - PACU](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-pacu?utm_source=github&utm_medium=travel-jobs-list) | $1,395-$3,543/wk |  |  | Dec 30 |
-| Talent4Health | [Travel RN - Clinical RN](https://nursingjobs.now/jobs/talent4health/travel-rn-clinical-rn?utm_source=github&utm_medium=travel-jobs-list) | $1,945-$3,394/wk |  |  | Dec 30 |
-| Talent4Health | [Travel RN - PCU - Progressive Care Unit](https://nursingjobs.now/jobs/talent4health/travel-rn-pcu-progressive-care-unit?utm_source=github&utm_medium=travel-jobs-list) | $1,767-$3,249/wk |  |  | Dec 30 |
-| TotalMed | [Travel RN - Radiology](https://nursingjobs.now/jobs/totalmed/travel-rn-radiology?utm_source=github&utm_medium=travel-jobs-list) | $2,408-$3,871/wk |  |  | Dec 30 |
 | Triage Staffing | [Travel Case Management Case Manager RN - Washington, DC](https://nursingjobs.now/jobs/triage-staffing/travel-case-management-case-manager-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,193/wk |  | 13 weeks | Dec 30 |
 | Triage Staffing | [Travel Registered Nurse EP RN - Washington, DC](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-ep-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,274/wk |  | 13 weeks | Dec 30 |
 | Trustaff | [Travel EP Lab RN - Washington, DC](https://nursingjobs.now/jobs/trustaff/travel-ep-lab-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,335/wk |  | 13 weeks, 36 hours a week, days | Dec 30 |
@@ -80,7 +82,6 @@ description: "80 open travel nurse jobs in Washington, District of Columbia, wit
 | Supplemental Health Care | [Travel Nurse Manager Registered Nurse - Washington, DC](https://nursingjobs.now/jobs/supplemental-healthcare/travel-nurse-manager-registered-nurse-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,531-$2,826/wk |  |  | Dec 23 |
 | Trustaff | [Travel Stepdown - General RN - Washington, DC](https://nursingjobs.now/jobs/trustaff/travel-stepdown-general-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,859-$2,355/wk |  |  | Dec 23 |
 | OneStaff Medical | [Travel Registered Nurse RN Psychiatric - Washington, DC](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-psychiatric-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,750/wk |  |  | Dec 22 |
-| Health Carousel Travel Nursing | [Travel Registered Nurse - Pediatric OR](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-pediatric-or?utm_source=github&utm_medium=travel-jobs-list) | $2,379-$2,680/wk |  |  | Dec 21 |
 | Triage Staffing | [Travel Registered Nurse CVICU RN - Washington, DC](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-cvicu-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,329/wk |  |  | Dec 20 |
 | Triage Staffing | [Travel Registered Nurse ER RN - Washington, DC](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-er-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,294/wk |  |  | Dec 20 |
 | Triage Staffing | [Travel Registered Nurse ICU RN - Washington, DC](https://nursingjobs.now/jobs/triage-staffing/travel-registered-nurse-icu-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,145-$2,974/wk |  |  | Dec 20 |
@@ -91,5 +92,4 @@ description: "80 open travel nurse jobs in Washington, District of Columbia, wit
 | GHR Healthcare | [Travel RN Wound Care- Washington, District Of Columbia - Washington, DC](https://nursingjobs.now/jobs/ghr-healthcare/travel-rn-wound-care-washington-district-of-columbia-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $1,780-$1,870/wk |  |  | Dec 17 |
 | Trustaff | [Travel Nurse Manager - Washington, DC](https://nursingjobs.now/jobs/trustaff/travel-nurse-manager-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $4,417/wk |  | 9 weeks, 36 hours a week, nights | Dec 17 |
 | Trustaff | [Travel PACU RN - Washington, DC](https://nursingjobs.now/jobs/trustaff/travel-pacu-rn-washington-dc?utm_source=github&utm_medium=travel-jobs-list) | $2,074-$2,173/wk |  |  | Dec 17 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - Medical Oncology](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-medical-oncology?utm_source=github&utm_medium=travel-jobs-list) | $2,512-$2,762/wk | Jan 25 | 13 weeks | Dec 15 |
-| Stone Harbor Staffing Group (Tidepoint) | [Travel RN - PREOP](https://nursingjobs.now/jobs/stone-harbor-staffing/travel-rn-preop?utm_source=github&utm_medium=travel-jobs-list) | $2,075-$2,325/wk | Jan 18 | 13 weeks | Dec 15 |
+| Health Carousel Travel Nursing | [Travel Registered Nurse - Pediatric OR](https://nursingjobs.now/jobs/health-carousel/travel-registered-nurse-pediatric-or?utm_source=github&utm_medium=travel-jobs-list) | $2,379-$2,680/wk |  |  | Dec 16 |

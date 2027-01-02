@@ -5,7 +5,7 @@ description: "Open travel nurse jobs at Cross Country Healthcare, with the pay e
 
 # Cross Country Healthcare: travel nurse jobs (2027)
 
-**58 open travel nurse jobs at Cross Country Healthcare, from its own job site. Updated Jan 1, 2027.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**59 open travel nurse jobs at Cross Country Healthcare, from its own job site. Updated Jan 1, 2027.** [Cross Country Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/cross-country-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -42,6 +42,7 @@ description: "Open travel nurse jobs at Cross Country Healthcare, with the pay e
 | [Travel Registered Nurse - Emergency Room - Vernal, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-vernal-ut?utm_source=github&utm_medium=travel-jobs-list) | Vernal, UT | $1,910/wk | Jan 4 | 13 weeks, 36 hours a week, nights | Dec 30 |
 | [Travel Registered Nurse - Labor And Delivery Department - Hilo, HI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-labor-and-delivery-department-hilo-hi?utm_source=github&utm_medium=travel-jobs-list) | Hilo, HI | $2,140/wk | Jan 25 | 13 weeks, 36 hours a week, rotating | Dec 30 |
 | [Travel Registered Nurse - Medical Surgical With Telemetry - Alexandria, LA](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-medical-surgical-with-telemetry-alexandria-la?utm_source=github&utm_medium=travel-jobs-list) | Alexandria, LA | $2,092-$3,048/wk |  |  | Dec 30 |
+| [Travel Registered Nurse - Psychiatric Unit - Westbrook, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-westbrook-me?utm_source=github&utm_medium=travel-jobs-list) | Westbrook, ME | $2,054-$2,061/wk |  |  | Dec 30 |
 | [Travel Registered Nurse - Telemetry Medical Surgical Float - Rockport, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-medical-surgical-float-rockport-me?utm_source=github&utm_medium=travel-jobs-list) | Rockport, ME | $2,326/wk | Jan 10 | 13 weeks, 36 hours a week, nights | Dec 30 |
 | [Travel Registered Nurse - Emergency Room - Fallon, NV](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-fallon-nv?utm_source=github&utm_medium=travel-jobs-list) | Fallon, NV | $2,212/wk | Jan 25 | 13 weeks, 36 hours a week, days | Dec 29 |
 | [Travel Registered Nurse - Intensive Care Unit - Vernal, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-intensive-care-unit-vernal-ut?utm_source=github&utm_medium=travel-jobs-list) | Vernal, UT | $1,910-$2,171/wk |  |  | Dec 29 |

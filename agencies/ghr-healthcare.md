@@ -5,7 +5,7 @@ description: "Open travel nurse jobs at GHR Healthcare, with the pay each postin
 
 # GHR Healthcare: travel nurse jobs (2027)
 
-**89 open travel nurse jobs at GHR Healthcare, from its own job site. Updated Jan 1, 2027.** [GHR Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/ghr-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**88 open travel nurse jobs at GHR Healthcare, from its own job site. Updated Jan 1, 2027.** [GHR Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/ghr-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -72,7 +72,6 @@ description: "Open travel nurse jobs at GHR Healthcare, with the pay each postin
 | [Travel NP Critical Care- Scranton, Pennsylvania - Scranton, PA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-critical-care-scranton-pennsylvania-scranton-pa?utm_source=github&utm_medium=travel-jobs-list) | Scranton, PA | $3,260-$3,870/wk |  |  | Dec 17 |
 | [Travel NP Emergency Medicine- Frederick, Maryland - Frederick, MD](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-emergency-medicine-frederick-maryland-frederick-md?utm_source=github&utm_medium=travel-jobs-list) | Frederick, MD | $3,260-$3,860/wk | Jan 4 | 13 weeks | Dec 17 |
 | [Travel NP Emergency Medicine- Wilkes-Barre, Pennsylvania - Wilkes-Barre, PA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-emergency-medicine-wilkes-barre-pennsylvania-wilkes-barre-pa?utm_source=github&utm_medium=travel-jobs-list) | Wilkes-Barre, PA |  |  |  | Dec 17 |
-| [Travel NP General- Englewood, Colorado - Englewood, CO](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-englewood-colorado-englewood-co?utm_source=github&utm_medium=travel-jobs-list) | Englewood, CO | $3,250-$3,850/wk | Jan 1 |  | Dec 17 |
 | [Travel NP General- Fredericksburg, Virginia - Fredericksburg, VA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-fredericksburg-virginia-fredericksburg-va?utm_source=github&utm_medium=travel-jobs-list) | Fredericksburg, VA | $3,620-$4,280/wk | Feb 2 | 40 hours a week | Dec 17 |
 | [Travel NP Homecare- Temecula, California - Temecula, CA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-homecare-temecula-california-temecula-ca?utm_source=github&utm_medium=travel-jobs-list) | Temecula, CA | $3,630-$4,300/wk |  | 13 weeks | Dec 17 |
 | [Travel NP Hospitalist- Los Angeles, California - Los Angeles, CA](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-hospitalist-los-angeles-california-los-angeles-ca?utm_source=github&utm_medium=travel-jobs-list) | Los Angeles, CA | $3,590-$4,250/wk |  | 40 hours a week | Dec 17 |

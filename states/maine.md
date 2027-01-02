@@ -1,6 +1,6 @@
 ---
 title: "Travel Nurse Jobs in Maine (2027)"
-description: "440 open travel nurse jobs in Maine, at Prime Time Healthcare, Wellspring One, TotalMed and others, with the pay each posting states. Updated every day."
+description: "440 open travel nurse jobs in Maine, at Prime Time Healthcare, Wellspring One, Cross Country Healthcare and others, with the pay each posting states. Updated every day."
 ---
 
 # Travel Nurse Jobs in Maine (2027)
@@ -69,7 +69,6 @@ What travel nurses are paid by city, the middle of the open postings: [Portland,
 | American Traveler | [Travel RN - Dialysis - Hemodialysis - Presque Isle, ME](https://nursingjobs.now/jobs/american-traveler/travel-rn-dialysis-hemodialysis-presque-isle-me?utm_source=github&utm_medium=travel-jobs-list) | Presque Isle, ME | $2,779/wk |  | 36 hours a week | Dec 31 |
 | TRS Healthcare | [Travel Registered Nurse - Medical Surgical - Ellsworth, ME](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-medical-surgical-ellsworth-me?utm_source=github&utm_medium=travel-jobs-list) | Ellsworth, ME | $2,187/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 31 |
 | Supplemental Health Care | [Travel Critical Care - Icu Registered Nurse - Bangor, ME](https://nursingjobs.now/jobs/supplemental-healthcare/travel-critical-care-icu-registered-nurse-bangor-me?utm_source=github&utm_medium=travel-jobs-list) | Bangor, ME | $2,194-$2,369/wk |  |  | Dec 31 |
-| TRS Healthcare | [Travel Registered Nurse - Behavioral Health - Westbrook, ME](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-behavioral-health-westbrook-me?utm_source=github&utm_medium=travel-jobs-list) | Westbrook, ME | $2,053/wk | Jan 1 | 13 weeks, 36 hours a week | Dec 31 |
 | Supplemental Health Care | [Travel Operating Room Registered Nurse - Ellsworth, ME](https://nursingjobs.now/jobs/supplemental-healthcare/travel-operating-room-registered-nurse-ellsworth-me?utm_source=github&utm_medium=travel-jobs-list) | Ellsworth, ME | $2,168-$2,382/wk |  | 13 weeks | Dec 31 |
 | Supplemental Health Care | [Travel Operating Room Registered Nurse - Calais, ME](https://nursingjobs.now/jobs/supplemental-healthcare/travel-operating-room-registered-nurse-calais-me?utm_source=github&utm_medium=travel-jobs-list) | Calais, ME | $2,414-$2,589/wk |  | 13 weeks | Dec 31 |
 | Supplemental Health Care | [Travel Dialysis Registered Nurse - Presque Isle, ME](https://nursingjobs.now/jobs/supplemental-healthcare/travel-dialysis-registered-nurse-presque-isle-me?utm_source=github&utm_medium=travel-jobs-list) | Presque Isle, ME | $2,530-$2,705/wk |  | 40 hours a week | Dec 31 |
@@ -106,6 +105,7 @@ What travel nurses are paid by city, the middle of the open postings: [Portland,
 | OneStaff Medical | [Travel Registered Nurse RN Medical Surgical - Lewiston, ME](https://nursingjobs.now/jobs/onestaff-medical/travel-registered-nurse-rn-medical-surgical-lewiston-me?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ME | $2,081-$2,191/wk |  |  | Dec 30 |
 | Advantis Medical | [Oncology Travel Nurse](https://nursingjobs.now/jobs/advantis-medical/oncology-travel-nurse?utm_source=github&utm_medium=travel-jobs-list) | Lewiston, ME and 45 more | $1,156-$3,399/wk |  |  | Dec 30 |
 | Cross Country Healthcare | [Travel Registered Nurse - Telemetry Medical Surgical Float - Rockport, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-telemetry-medical-surgical-float-rockport-me?utm_source=github&utm_medium=travel-jobs-list) | Rockport, ME | $2,326/wk | Jan 10 | 13 weeks, 36 hours a week, nights | Dec 30 |
+| Cross Country Healthcare | [Travel Registered Nurse - Psychiatric Unit - Westbrook, ME](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-psychiatric-unit-westbrook-me?utm_source=github&utm_medium=travel-jobs-list) | Westbrook, ME | $2,054-$2,061/wk |  |  | Dec 30 |
 
 ## Nurse practitioners
 

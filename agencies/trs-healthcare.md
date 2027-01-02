@@ -5,7 +5,7 @@ description: "Open travel nurse jobs at TRS Healthcare, with the pay each postin
 
 # TRS Healthcare: travel nurse jobs (2027)
 
-**57 open travel nurse jobs at TRS Healthcare, from its own job site. Updated Jan 1, 2027.** [TRS Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/trs-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
+**56 open travel nurse jobs at TRS Healthcare, from its own job site. Updated Jan 1, 2027.** [TRS Healthcare on NursingJobs.Now](https://nursingjobs.now/employers/trs-healthcare?utm_source=github&utm_medium=travel-jobs-list) has all of its jobs.
 
 "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
 
@@ -15,7 +15,6 @@ description: "Open travel nurse jobs at TRS Healthcare, with the pay each postin
 |---|---|---|---|---|---|
 | [Travel Registered Nurse - Behavioral Health - Bangor, ME](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-behavioral-health-bangor-me?utm_source=github&utm_medium=travel-jobs-list) | Bangor, ME | $2,160-$2,816/wk |  |  | Dec 31 |
 | [Travel Registered Nurse - Behavioral Health - Rutland, VT](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-behavioral-health-rutland-vt?utm_source=github&utm_medium=travel-jobs-list) | Rutland, VT | $2,176-$2,310/wk |  |  | Dec 31 |
-| [Travel Registered Nurse - Behavioral Health - Westbrook, ME](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-behavioral-health-westbrook-me?utm_source=github&utm_medium=travel-jobs-list) | Westbrook, ME | $2,053/wk | Jan 1 | 13 weeks, 36 hours a week | Dec 31 |
 | [Travel Registered Nurse - Cardiovascular Intensive Care Unit - Vicksburg, MS](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-cardiovascular-intensive-care-unit-vicksburg-ms?utm_source=github&utm_medium=travel-jobs-list) | Vicksburg, MS | $1,862/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 31 |
 | [Travel Registered Nurse - Emergency Room - Bemidji, MN](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-bemidji-mn?utm_source=github&utm_medium=travel-jobs-list) | Bemidji, MN | $2,507/wk | Feb 1 | 13 weeks, 36 hours a week | Dec 31 |
 | [Travel Registered Nurse - Emergency Room - Bentonville, AR](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-emergency-room-bentonville-ar?utm_source=github&utm_medium=travel-jobs-list) | Bentonville, AR | $1,702/wk | Jan 25 | 13 weeks, 36 hours a week | Dec 31 |

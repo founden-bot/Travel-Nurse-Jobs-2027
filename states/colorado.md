@@ -15,7 +15,7 @@ Contracts that have already started are left out. The newest come first, with a 
 
 - [24 RN contracts starting Jan 10, 2027 at 36 hours a week](https://nursingjobs.now/nursing-jobs-by-start-date?type=travel&license=rn&from=2027-01-10&hours=36&state=CO&utm_campaign=travel-hours&utm_source=github&utm_medium=travel-jobs-list#results) · Median package $2,177/week across 24 distinct rates
 
-By city: [Englewood](../cities/englewood-co.md) (20), [Denver](../cities/denver-co.md) (12), [Aurora](../cities/aurora-co.md) (7), [Glenwood Springs](../cities/glenwood-springs-co.md) (7), [Colorado Springs](../cities/colorado-springs-co.md) (5)
+By city: [Englewood](../cities/englewood-co.md) (19), [Denver](../cities/denver-co.md) (12), [Aurora](../cities/aurora-co.md) (7), [Glenwood Springs](../cities/glenwood-springs-co.md) (7), [Colorado Springs](../cities/colorado-springs-co.md) (5)
 
 ## RNs and LPNs
 
@@ -108,13 +108,12 @@ What travel nurses are paid by city, the middle of the open postings: [Denver, C
 
 ## Nurse practitioners
 
-**5 open in Colorado. Updated Jan 1, 2027.** The 5 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/colorado?utm_source=github&utm_medium=travel-jobs-list).
+**5 open in Colorado. Updated Jan 1, 2027.** The 4 below are some of them: [all of them, with filters](https://nursingjobs.now/travel-healthcare-jobs/colorado?utm_source=github&utm_medium=travel-jobs-list).
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Canon City, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-canon-city-co?utm_source=github&utm_medium=travel-jobs-list) | Cañon City, CO | $3,108-$3,279/wk |  | 13 weeks | Dec 26 |
 | Favorite Healthcare Staffing | [Travel Nurse Practitioner - Denver, CO](https://nursingjobs.now/jobs/favorite-healthcare-staffing/travel-nurse-practitioner-denver-co?utm_source=github&utm_medium=travel-jobs-list) | Denver, CO |  |  |  | Dec 17 |
 | GHR Healthcare | [Travel CRNA General- Brush, Colorado - Brush, CO](https://nursingjobs.now/jobs/ghr-healthcare/travel-crna-general-brush-colorado-brush-co?utm_source=github&utm_medium=travel-jobs-list) | Brush, CO | $6,360-$6,700/wk |  |  | Dec 17 |
-| GHR Healthcare | [Travel NP General- Englewood, Colorado - Englewood, CO](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-englewood-colorado-englewood-co?utm_source=github&utm_medium=travel-jobs-list) | Englewood, CO | $3,250-$3,850/wk | Jan 1 |  | Dec 17 |
 | Supplemental Health Care | [Travel Corrections Nurse Practitioner - Correctional Setting - Buena Vista, CO](https://nursingjobs.now/jobs/supplemental-healthcare/travel-corrections-nurse-practitioner-correctional-setting-buena-vista-co?utm_source=github&utm_medium=travel-jobs-list) | Buena Vista, CO | $3,108-$3,279/wk |  | 13 weeks | Dec 14 |
 

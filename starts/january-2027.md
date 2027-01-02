@@ -1,11 +1,11 @@
 ---
 title: "Travel Nurse Jobs Starting January 2027"
-description: "77 open travel nurse contracts that start in January 2027, with weekly pay, weeks and hours. Updated every day."
+description: "75 open travel nurse contracts that start in January 2027, with weekly pay, weeks and hours. Updated every day."
 ---
 
 # Travel Nurse Jobs Starting January 2027
 
-**77 open contracts in this list with a stated January 2027 start. Updated Jan 1, 2027.**
+**75 open contracts in this list with a stated January 2027 start. Updated Jan 1, 2027.**
 
 Check current RN and LPN openings by first day of work. Confirm the credentialing deadline with the recruiter.
 
@@ -18,8 +18,6 @@ Check current RN and LPN openings by first day of work. Confirm the credentialin
 
 | Agency | Job | Where | Pay in the posting | Starts | Contract | Posted on |
 |---|---|---|---|---|---|---|
-| GHR Healthcare | [Travel NP General- Englewood, Colorado - Englewood, CO](https://nursingjobs.now/jobs/ghr-healthcare/travel-np-general-englewood-colorado-englewood-co?utm_source=github&utm_medium=travel-jobs-list) | Englewood, CO | $3,250-$3,850/wk | Jan 1 |  | Dec 17 |
-| TRS Healthcare | [Travel Registered Nurse - Behavioral Health - Westbrook, ME](https://nursingjobs.now/jobs/trs-healthcare/travel-registered-nurse-behavioral-health-westbrook-me?utm_source=github&utm_medium=travel-jobs-list) | Westbrook, ME | $2,053/wk | Jan 1 | 13 weeks, 36 hours a week | Dec 31 |
 | Cross Country Healthcare | [Travel Operating Room Tech - Sterile Processing Manager (RN) - Cheyenne, WY](https://nursingjobs.now/jobs/cross-country-healthcare/travel-operating-room-tech-sterile-processing-manager-rn-cheyenne-wy?utm_source=github&utm_medium=travel-jobs-list) | Cheyenne, WY | $3,547/wk | Jan 4 | 25 weeks, 40 hours a week, days | Dec 19 |
 | Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - Vernal, UT](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-vernal-ut?utm_source=github&utm_medium=travel-jobs-list) | Vernal, UT | $1,910/wk | Jan 4 | 13 weeks, 36 hours a week, nights | Dec 30 |
 | Cross Country Healthcare | [Travel Registered Nurse - Emergency Room - Warwick, RI](https://nursingjobs.now/jobs/cross-country-healthcare/travel-registered-nurse-emergency-room-warwick-ri?utm_source=github&utm_medium=travel-jobs-list) | Warwick, RI | $2,800/wk | Jan 4 | 13 weeks, 36 hours a week, nights | Dec 17 |
